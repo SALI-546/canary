@@ -29,7 +29,7 @@ export function usePoll<T>(url: string, ms: number) {
   }, [load, ms]);
 
   const current = state.url === url;
-  return { data: current ? state.data : null, error: current ? state.error : "", now, retry: () => load() };
+  return { data: current ? state.data : null, error: current ? state.error : "", now, retry: () => load(), last: state };
 }
 
 /** The API dates the trading pool, not the token, so only call it a birth when it's recent. */

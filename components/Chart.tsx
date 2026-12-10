@@ -79,14 +79,16 @@ export function Chart({ pool, ageMin }: { pool: string; ageMin: number | null })
   const [line, setLine] = useState(true);
   const box = useRef<HTMLElement>(null);
   const [choice, setChoice] = useState<boolean | null>(null);
-  const { data, error, retry } = usePoll<Candle[]>(`/api/chart/${pool}?frame=${frame}`, 30_000);
-  const candles = data?.filter((c) => c[3] > 0);
+  const { data, error, retry, last } = usePoll<Candle[]>(`/api/chart/${pool}?frame=${frame}`, 30_000);
+  // Keep the old candles up while new ones load, but never another token's.
+  const loading = !data && last.url.startsWith(`/api/chart/${pool}?`) && !!last.data;
+  const candles = (data ?? (loading ? last.data : null))?.filter((c) => c[3] > 0);
   // A 20x range is unreadable on a linear scale.
   const wide = !!candles?.length && Math.max(...candles.map((c) => c[2])) / Math.min(...candles.map((c) => c[3])) > 20;
   const log = choice ?? wide;
 
   return (
-    <section className="panel chartpanel" aria-label="Price chart" ref={box}>
+    <section className="panel chartpanel" aria-label="Price chart" aria-busy={loading} ref={box}>
       <div className="bar">
         <div className="seg" role="group" aria-label="Candle length">
           {FRAMES.map((f) => <button key={f} aria-pressed={frame === f} onClick={() => setFrame(f)}>{f}</button>)}
@@ -97,7 +99,7 @@ export function Chart({ pool, ageMin }: { pool: string; ageMin: number | null })
         </div>
         <div className="seg"><button aria-pressed={log} onClick={() => setChoice(!log)}>Log</button><button onClick={() => (document.fullscreenElement ? document.exitFullscreen() : box.current?.requestFullscreen?.())}>Full screen</button></div></div>
       </div>
-      {candles?.length ? <Canvas key={frame} candles={candles} log={log} line={line} />
+      {candles?.length ? <Canvas key={last.url} candles={candles} log={log} line={line} />
         : error ? <div className="row"><span className="mute">{error}</span><button className="btn quiet" onClick={retry}>Try again</button></div>
         : <div className="chart" style={{ display: "grid", placeItems: "center" }}><span className="mute">{data ? "No trades at this candle length yet." : "Loading chart…"}</span></div>}
     </section>

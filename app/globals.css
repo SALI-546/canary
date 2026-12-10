@@ -322,6 +322,8 @@ html[data-side="mini"] .menu > div + div { border-top: 1px solid var(--line); pa
 .scroll { overflow-anchor: none; max-height: 520px; overflow-y: auto; }
 .addr { overflow-wrap: anywhere; font-size: .82rem; color: var(--mute); }
 .chartpanel .bar { gap: 8px; }
+.chartpanel :is(.chart, .legend) { transition: opacity .2s; }
+.chartpanel[aria-busy="true"] :is(.chart, .legend) { opacity: .45; }
 .chart { height: 420px; position: relative; }
 .chart > div { position: absolute; inset: 0; }
 .legend { display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: .84rem; color: var(--mute); min-height: 22px; margin-bottom: 4px; }
