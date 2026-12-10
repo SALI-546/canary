@@ -14,6 +14,7 @@ import { toggleSide } from "@/lib/useSide";
 import { useWatchlist } from "@/lib/useWatchlist";
 import { Bird, Mark } from "./Bird";
 import { Connect } from "./Connect";
+import { COINGECKO } from "./Source";
 import { SearchBox } from "./SearchBox";
 
 type Item = [href: string, label: string, icon: Icon];
@@ -80,7 +81,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
         </header>
         <main className="page" id="main">{children}</main>
         <footer className="strip">
-          <span><i className="live" aria-hidden="true" />Data by <a href="https://www.coingecko.com/en/api" target="_blank" rel="noreferrer">CoinGecko API</a></span>
+          <span><i className="live" aria-hidden="true" />Powered by <a href={COINGECKO} target="_blank" rel="noreferrer">CoinGecko API</a></span>
           <span>Quotes by <a href="https://jup.ag" target="_blank" rel="noreferrer">Jupiter</a></span>
           <span className="grow">Not financial advice</span>
           <Link href="/proof">Track record</Link><Link href="/privacy">Privacy and terms</Link>

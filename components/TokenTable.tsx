@@ -8,6 +8,7 @@ import { birth } from "@/lib/usePoll";
 import type { Level } from "@/lib/verdict";
 import { Pic } from "./Pic";
 import { Spark } from "./Spark";
+import { Source } from "./Source";
 import { Star } from "./Star";
 import { Chip, sentence } from "./Verdict";
 
@@ -85,6 +86,7 @@ export function TokenTable({ tokens, now, held, caption = "Tokens" }: { tokens: 
           </tr>
         ))}</tbody>
       </table>
+      <Source />
     </div>
   );
 }

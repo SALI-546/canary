@@ -1,13 +1,14 @@
 import Link from "next/link";
 import { ArrowUpRightIcon } from "@phosphor-icons/react/ssr";
 import { Mark } from "./Bird";
+import { COINGECKO } from "./Source";
 
 const COLS: [string, [string, string][]][] = [
   ["Explore", [["/explore/new", "New tokens"], ["/explore/trending", "Trending"], ["/explore/gainers", "Top gainers"], ["/explore/busiest", "Most traded"]]],
   ["Check", [["/sell", "Sell test"], ["/compare", "Compare tokens"], ["/search", "Spot copies"], ["/wallet", "Check a wallet"]]],
   ["Canary", [["/proof", "Track record"], ["/guide", "How it works"], ["/privacy", "Privacy and terms"]]],
 ];
-const SOURCES = [["https://www.coingecko.com/en/api", "CoinGecko API", "Prices, pools, owners and safety data"], ["https://jup.ag", "Jupiter", "Live sale quotes"], ["https://solana.com", "Solana", "Wallet balances and simulations"]];
+const SOURCES = [[COINGECKO, "CoinGecko API", "Prices, pools, owners and safety data"], ["https://jup.ag", "Jupiter", "Live sale quotes"], ["https://solana.com", "Solana", "Wallet balances and simulations"]];
 
 export function Footer() {
   return (

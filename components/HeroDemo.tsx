@@ -7,6 +7,7 @@ import type { Candle, Detail, ExitResult } from "@/lib/types";
 import { usePoll } from "@/lib/usePoll";
 import { Pic } from "./Pic";
 import { Roost } from "./Roost";
+import { Source } from "./Source";
 import { sentence } from "./Verdict";
 
 // Three real tokens, read live. ACR's developer emptied its pool on 9 December 2026, yet the chart still climbs.
@@ -64,6 +65,7 @@ export function HeroDemo() {
         {TOKENS.map((t, n) => <button key={t.address} aria-pressed={n === i} onClick={() => setI(n)}>{t.label}</button>)}
       </div>
       <Card key={i} demo={TOKENS[i]} />
+      <Source what="Price data by" />
     </div>
   );
 }

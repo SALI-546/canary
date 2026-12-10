@@ -5,6 +5,7 @@ import type { ExitResult, Token } from "@/lib/types";
 import { birth, usePoll } from "@/lib/usePoll";
 import { Pic } from "./Pic";
 import { paidTone } from "./SellBox";
+import { Source } from "./Source";
 import { Problem } from "./States";
 import { inPool } from "./TokenTable";
 import { LevelIcon } from "./Verdict";
@@ -46,6 +47,7 @@ export function CashOut() {
     <div className="cashout panel flush">
       <p aria-hidden="true"><span>Token</span><span>Up today</span><span>In the pool</span><span>The price says</span><span>You&apos;d get</span></p>
       <ul>{data.slice(0, 5).map((t) => <Row key={t.address} t={t} />)}</ul>
+      <Source />
     </div>
   );
 }

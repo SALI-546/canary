@@ -10,6 +10,7 @@ import { Chart } from "./Chart";
 import { Pic } from "./Pic";
 import { Roost } from "./Roost";
 import { Ladder, SellBox } from "./SellBox";
+import { COINGECKO } from "./Source";
 import { Star } from "./Star";
 import { Problem } from "./States";
 import { Chip, sentence } from "./Verdict";
@@ -63,7 +64,7 @@ export function TokenView({ address }: { address: string }) {
         <Roost level={v.level} />
         <Chip verdict={v} />
         <h1>{sentence(v.sentence)}</h1>
-        <p>Not financial advice. <a className="link" href={share} target="_blank" rel="noreferrer">Share this verdict</a></p>
+        <p>Checked with <a className="link" href={COINGECKO} target="_blank" rel="noreferrer">CoinGecko</a> data. Not financial advice. <a className="link" href={share} target="_blank" rel="noreferrer">Share this verdict</a></p>
       </article>
       {error && <p className="err" role="status">{error} Showing the last update.</p>}
 

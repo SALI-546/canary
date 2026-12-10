@@ -5,6 +5,7 @@ import type { Detail, Token } from "@/lib/types";
 import { usePoll } from "@/lib/usePoll";
 import { Pic } from "./Pic";
 import { Roost } from "./Roost";
+import { Source } from "./Source";
 import { SearchBox } from "./SearchBox";
 import { Ladder, SellBox } from "./SellBox";
 import { Problem } from "./States";
@@ -22,6 +23,7 @@ function Result({ address }: { address: string }) {
           <Chip verdict={t.verdict} /><p>{sentence(t.verdict.sentence)}</p><span className="link">See the full check on {t.name}</span>
         </Link>
         <Ladder address={address} />
+        <Source />
       </div>
     </div>
   );

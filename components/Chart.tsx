@@ -4,6 +4,7 @@ import { AreaSeries, CandlestickSeries, ColorType, createChart, HistogramSeries,
 import type { Candle } from "@/lib/types";
 import { usePoll } from "@/lib/usePoll";
 import { price, usd } from "@/lib/format";
+import { Source } from "./Source";
 
 const FRAMES = ["1m", "5m", "15m", "1h", "4h", "1d"];
 
@@ -102,6 +103,7 @@ export function Chart({ pool, ageMin }: { pool: string; ageMin: number | null })
       {candles?.length ? <Canvas key={last.url} candles={candles} log={log} line={line} />
         : error ? <div className="row"><span className="mute">{error}</span><button className="btn quiet" onClick={retry}>Try again</button></div>
         : <div className="chart" style={{ display: "grid", placeItems: "center" }}><span className="mute">{data ? "No trades at this candle length yet." : "Loading chart…"}</span></div>}
+      <Source what="Price data by" />
     </section>
   );
 }

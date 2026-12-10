@@ -8,6 +8,7 @@ import type { Detail, ExitResult } from "@/lib/types";
 import { usePoll } from "@/lib/usePoll";
 import { Pic } from "./Pic";
 import { Roost } from "./Roost";
+import { Source } from "./Source";
 import { SearchBox } from "./SearchBox";
 import { paidTone } from "./SellBox";
 import { Problem } from "./States";
@@ -48,6 +49,7 @@ export function Compare({ start, example }: { start: string[]; example: boolean 
           <div className="cmp-add"><PlusIcon size={28} aria-hidden /><b>Add a token</b><SearchBox placeholder="Name or address" onPick={(a) => { if (!list.includes(a)) save([...list, a]); }} /></div>
         )}
       </div>
+      <Source />
     </>
   );
 }
