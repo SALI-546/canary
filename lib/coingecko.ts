@@ -88,6 +88,9 @@ const LISTS: Record<View, string[]> = {
   busiest: [1, 2].map((p) => `${ACTIVE}h24_volume_usd_desc&page=${p}`),
 };
 
+// Anyone can name a token anything. These stay out of the lists we show unasked; searching still finds them.
+const RUDE = /n[i1]gg|f[a4]g+ot|\bk[i1]kes?\b|\bspics?\b|\bchinks?\b|retard|\brap(e|ist)s?\b|hitler|\bnazi|\bjews?\b|\btrann(y|ies)\b|porn|\bcum|pussy|\bcocks?\b|\bdicks?\b|penis|whore|\bsluts?\b|\bfuck|\bshit/i;
+
 /** Newborns are sampled from three ages (about 1, 4 and 9 minutes) so the feed shows how they evolve.
  *  12 per page keeps us near 40 API calls a minute while someone is watching. */
 export async function feed(mode: View): Promise<Token[]> {
@@ -102,7 +105,8 @@ export async function feed(mode: View): Promise<Token[]> {
   const infos = await Promise.all(addresses.map((a) => get(`/tokens/${a}/info`, 120).catch(() => null)));
 
   return addresses.map((address, i) =>
-    build(address, pools.get(address), infos[i]?.data?.attributes, extra.get(`solana_${address}`), extra));
+    build(address, pools.get(address), infos[i]?.data?.attributes, extra.get(`solana_${address}`), extra))
+    .filter((t) => !t.signals.nsfw && !RUDE.test(`${t.name} ${t.symbol}`));
 }
 
 /** Some names arrive with HTML entities in them. */
