@@ -20,7 +20,7 @@ function Canvas({ candles, log, line }: { candles: Candle[]; log: boolean; line:
       autoSize: true,
       layout: { background: { type: ColorType.Solid, color: "transparent" }, textColor: c("--mute"), fontFamily: getComputedStyle(document.body).fontFamily },
       grid: { vertLines: { visible: false }, horzLines: { color: c("--line") } },
-      rightPriceScale: { borderVisible: false, minimumWidth: 84 },
+      rightPriceScale: { borderVisible: false, minimumWidth: 84, entireTextOnly: true },
       timeScale: { borderVisible: false, fixLeftEdge: true, fixRightEdge: true, timeVisible: true, secondsVisible: false },
       crosshair: { mode: 0 },
       handleScroll: { vertTouchDrag: false, mouseWheel: false }, handleScale: { mouseWheel: false },
