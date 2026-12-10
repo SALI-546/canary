@@ -1,0 +1,2720 @@
+[
+ {
+  "mint": "Ai3d4T4jMLtvpJL8bXSVwEob1QXVD14KGcfacAk5pump",
+  "name": "green cat",
+  "pool": "cwZkx6JxdJfJ7YWRxSHZxbP4sPdJMRSSBbPhDvhScM4",
+  "at": "2026-12-10T15:58:20.697Z",
+  "ageMin": 3.5282666666666667,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "the price is already down 99%, and there's only $790 in the pool.",
+  "price": 1.613920171106037e-8,
+  "liquidity": 790.1552,
+  "later": {
+   "at": "2026-12-10T17:07:16.428Z",
+   "price": 2.733692246648164e-8,
+   "liquidity": 16.7336,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "BfCfBvq1La3mNGd1pmNT4yPUY4SfQvvPjL3ADkRHbHZM",
+  "name": "DOGESTAR",
+  "pool": "HnyvvH4HhsAkLsPoQwqteL2QZANEkS4d9n8fkdf1YTDk",
+  "at": "2026-12-10T15:58:21.211Z",
+  "ageMin": 3.58685,
+  "level": "amber",
+  "lead": "Risky",
+  "sentence": "there's only $1.8k in the pool.",
+  "price": 0.00016090271193177613,
+  "liquidity": 1834.6595,
+  "later": {
+   "at": "2026-12-10T17:07:16.926Z",
+   "price": 0.0001630559187607565,
+   "liquidity": 2415.1718,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "6rekGALvwC1dR8ma8RTGYRe3wfxjonDF4kJLdzAcpump",
+  "name": "Doomed Rocket",
+  "pool": "8VYKFDt3bM2SJiF6FWCLsv7eTvyjPv6FDvLgwsdFdUg7",
+  "at": "2026-12-10T15:58:21.691Z",
+  "ageMin": 3.59485,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "there's only $894 in the pool, and the price is already down 72%.",
+  "price": 4.779006068666355e-7,
+  "liquidity": 893.7203,
+  "later": {
+   "at": "2026-12-10T17:07:17.394Z",
+   "price": 4.779006068666355e-7,
+   "liquidity": 391.5504,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "9KCC45SEuxagbU8BKmH1rPF2icLztL8Xh3Dx6CZ6pump",
+  "name": "house",
+  "pool": "F9cMJhBWDNaATvgR1eeT7dg5SEJerHpEnngjtvhbMVBS",
+  "at": "2026-12-10T15:58:22.191Z",
+  "ageMin": 3.6531833333333332,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.4k in the pool, and it's only 3 minutes old.",
+  "price": 0.000001750746923000226,
+  "liquidity": 1387.7997,
+  "later": {
+   "at": "2026-12-10T17:07:17.968Z",
+   "price": 0.000001750746923000226,
+   "liquidity": 1392.0017,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "A1eCoFcJnAdv8kdXrS32ZDZNaELHHVwf2agkEvMrpump",
+  "name": "Official Gadi",
+  "pool": "5y83iGWRZ4RvWVUvZza65gG55Lxnbk228XCMLPCQhNUC",
+  "at": "2026-12-10T15:58:22.663Z",
+  "ageMin": 3.6777166666666665,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.4k in the pool, and it's only 3 minutes old.",
+  "price": 0.0000017121925212140348,
+  "liquidity": 1357.1475,
+  "later": {
+   "at": "2026-12-10T17:07:18.470Z",
+   "price": 0.0000017121925212140348,
+   "liquidity": 1361.8563,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "xp38GgTEKPqW85voFGbJkXPsTTLDnLafpHb8ZXZpump",
+  "name": "Robotaxi Miami",
+  "pool": "BaAbJcTmn1MwUGuzTVbSiPdXomGDGJeeZbW25EL2QR2B",
+  "at": "2026-12-10T15:58:23.154Z",
+  "ageMin": 3.702566666666667,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $2.5k in the pool, and it's only 3 minutes old.",
+  "price": 0.0000031453739560007195,
+  "liquidity": 2494.1688,
+  "later": {
+   "at": "2026-12-10T17:07:18.979Z",
+   "price": 0.0000031453739560007195,
+   "liquidity": 2502.8227,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "ExiFSJjitMsFwkZBXepKVG4cDpUkWh7sjnWyFsjapump",
+  "name": "VRL",
+  "pool": "GR8WgmZnucHJJB9KaEudwToaTE4DGet1ePd5qBdz2h4E",
+  "at": "2026-12-10T15:58:23.663Z",
+  "ageMin": 3.71105,
+  "level": "amber",
+  "lead": "Risky",
+  "sentence": "nobody can mint or freeze tokens, but just 2 wallets made all 15 trades.",
+  "price": 4.4968584907685075e-7,
+  "liquidity": 2257.075,
+  "later": {
+   "at": "2026-12-10T17:07:19.498Z",
+   "price": 2.497743126328857e-7,
+   "liquidity": 325.091,
+   "traders": 1
+  }
+ },
+ {
+  "mint": "FiJ2AHvy2jyapziPzNQLY5XFqPgVa5Yg9uy5QerqKD8W",
+  "name": "Sleepy Capybara",
+  "pool": "GzZVcMQYerQyW9i5yePZ9ov5cChsmUu2SK77m9FabFSc",
+  "at": "2026-12-10T15:58:24.196Z",
+  "ageMin": 3.7699333333333334,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "the price is already down 92%, and there's only $98 in the pool.",
+  "price": 2.415660374926959e-9,
+  "liquidity": 98.4912,
+  "later": {
+   "at": "2026-12-10T17:07:19.985Z",
+   "price": 2.1818503601158717e-9,
+   "liquidity": 3.0096,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "L5bYHtwdjYFZH5rTfpVV7A6jpCtx9uwvrHRdAmcpump",
+  "name": "QPILLY",
+  "pool": "GWxXQv5bF4uSqZT58Q8PuGYT47pfvz9MicWP6zMDGD73",
+  "at": "2026-12-10T15:58:24.705Z",
+  "ageMin": 3.7950666666666666,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "the price is already down 84%, and there's only $214 in the pool.",
+  "price": 2.6559899182909955e-7,
+  "liquidity": 213.7234,
+  "later": {
+   "at": "2026-12-10T17:07:20.478Z",
+   "price": 2.6559899182909955e-7,
+   "liquidity": 214.465,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "Aoq46GQ3ee5VR6giHT1aMgLBy2LpkJy2L6yZYz7Ypump",
+  "name": "Memecoin.com",
+  "pool": "n9sKZLUQ8bAWUYhEMaSfe3KqKL8WEpRLUkDnirR5KpX",
+  "at": "2026-12-10T15:58:25.234Z",
+  "ageMin": 3.8205666666666667,
+  "level": "amber",
+  "lead": "Risky",
+  "sentence": "nobody can mint or freeze tokens, but the price is already down 59%.",
+  "price": 0.0000020754272847291467,
+  "liquidity": 3176.1765,
+  "later": {
+   "at": "2026-12-10T17:07:20.975Z",
+   "price": 0.0000017260699408712457,
+   "liquidity": 1370.658,
+   "traders": 1
+  }
+ },
+ {
+  "mint": "4n89M8U1oZKL6wZvqkDLu16puvTPxoF2G8D3MVnCpump",
+  "name": "attention",
+  "pool": "5JGU5oNVy5ait9k9e1cqzQLESxpitujgAVyM8TLR48CH",
+  "at": "2026-12-10T15:58:25.839Z",
+  "ageMin": 3.8473166666666665,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $2.2k in the pool, and it's only 3 minutes old.",
+  "price": 0.0000027679541499984515,
+  "liquidity": 2188.7268,
+  "later": {
+   "at": "2026-12-10T17:07:21.484Z",
+   "price": 0.0000027679541499984515,
+   "liquidity": 2195.354,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "AvLQQxj6DSs5iCTKrd1YcPHKE5aFTCddw1orVZeVpump",
+  "name": "Albert",
+  "pool": "CzCD4q3GV3PxjasBFdW278wg1o9yqD3RnM5BLiP1H2UP",
+  "at": "2026-12-10T15:58:26.337Z",
+  "ageMin": 3.8722833333333333,
+  "level": "amber",
+  "lead": "Risky",
+  "sentence": "nobody can mint or freeze tokens, but just 2 wallets made all 13 trades.",
+  "price": 0.000004817992858028199,
+  "liquidity": 3808.5881,
+  "later": {
+   "at": "2026-12-10T17:07:22.020Z",
+   "price": 0.000004817992858028199,
+   "liquidity": 3819.4481,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "AGsxjsej3T7hq1nNzj6Ztb9Uw4KfqDqwYREZqyLgpump",
+  "name": "The real Prince",
+  "pool": "DwgvMD7nxsCFVqjcC7WLUQSPeYZnqqL5znS1sRmQMBP9",
+  "at": "2026-12-10T15:58:27.213Z",
+  "ageMin": 3.8868833333333335,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "there's only $862 in the pool, and just 3 wallets made all 42 trades.",
+  "price": 0.000001089995920245409,
+  "liquidity": 862.3378,
+  "later": {
+   "at": "2026-12-10T17:07:22.478Z",
+   "price": 0.000001089995920245409,
+   "liquidity": 864.0078,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "Gk6W2VBFzjUtMyhLZMmdGLnh1UAcsqLdeaHisT7spump",
+  "name": "Milfcoin",
+  "pool": "Agaja46Bb9DQgDcFWbh5Lenjq8CsmZHUhgW9XxRtwuHz",
+  "at": "2026-12-10T15:58:27.718Z",
+  "ageMin": 3.91195,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.9k in the pool, and it's flagged as not safe for work.",
+  "price": 0.0000017215436870828417,
+  "liquidity": 1867.4197,
+  "later": {
+   "at": "2026-12-10T17:07:22.948Z",
+   "price": 0.0000017140681296066502,
+   "liquidity": 1362.3419,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "5XCNZURRZs26DJyHfZWigdPKN7qMcigDA1sCEwfNpump",
+  "name": "Suits",
+  "pool": "CngHKmZwR6FL68rwke691EY7zfkgncvXuyd1Wy1oKNpH",
+  "at": "2026-12-10T15:58:28.228Z",
+  "ageMin": 3.970466666666667,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "there's only $468 in the pool, and the price is already down 71%.",
+  "price": 5.781718099373303e-7,
+  "liquidity": 468.3448,
+  "later": {
+   "at": "2026-12-10T17:07:23.421Z",
+   "price": 5.781718099373303e-7,
+   "liquidity": 469.9698,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "EG6W1UofgK9ca5T3B7eAs8CWg975gBDgHow3ocx7JUps",
+  "name": "派只小羊来告诉你2027你会一切顺利",
+  "pool": "7uLXQbJ9v6CPQ73P4ZVB4Ryf2sPd3rvJGKCsxpbS91fo",
+  "at": "2026-12-10T15:58:28.737Z",
+  "ageMin": 4.012283333333333,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "it's only 4 minutes old.",
+  "price": 0.000016683327596959325,
+  "liquidity": 26897.7338,
+  "later": {
+   "at": "2026-12-10T17:07:23.932Z",
+   "price": 7.291866786905046e-7,
+   "liquidity": 0.00006054010027,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "9VQ4axKik9XsFUzqRTYoTRxN8NVsDTSLJB4ovvnrpump",
+  "name": "house",
+  "pool": "48NRxU8hyaCfC3vk34GaSmzxDZ2VpnpavWJR4x4E7PH5",
+  "at": "2026-12-10T15:58:29.235Z",
+  "ageMin": 4.053916666666667,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $3.6k in the pool, and it's only 4 minutes old.",
+  "price": 0.000004491407967631253,
+  "liquidity": 3550.9105,
+  "later": {
+   "at": "2026-12-10T17:07:24.421Z",
+   "price": 0.000004491407967631253,
+   "liquidity": 3563.2311,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "J6g35yZtceohtyRAqtqrdcuc6SqgpE6Roo7ooeQ5pump",
+  "name": "purple",
+  "pool": "71x2rKWgsVu4AvfdAVa86voLgk5zWc6D89UJfgJKDFX7",
+  "at": "2026-12-10T15:58:29.742Z",
+  "ageMin": 4.0957,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "there's only $296 in the pool, and the price is already down 73%.",
+  "price": 6.246218098968212e-7,
+  "liquidity": 295.6537,
+  "later": {
+   "at": "2026-12-10T17:07:24.904Z",
+   "price": 6.246218098968212e-7,
+   "liquidity": 477.7287,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "B5KbFhLm5SrgFq4uSxonoMmvXNvojbYoQNdqqq4Lpump",
+  "name": "Chibelle",
+  "pool": "CW8VZmeWGuffggeYRB6H5Lkk4zBcCkBm8efjLKtu1LnB",
+  "at": "2026-12-10T15:58:30.303Z",
+  "ageMin": 4.10505,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "there's only $478 in the pool, and the price is already down 64%.",
+  "price": 6.070382727884598e-7,
+  "liquidity": 478.3651,
+  "later": {
+   "at": "2026-12-10T17:07:25.446Z",
+   "price": 6.070382727884598e-7,
+   "liquidity": 479.0593,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "EMRfQhKjDYvVsVvaiujf1T1EJRAz1qRPwb1uFbhipump",
+  "name": "The Big Eisenkot",
+  "pool": "FCESZB12yqbDWAQQBsLd5LdtdMYW8VBXxZMyvntMgwoC",
+  "at": "2026-12-10T15:58:31.137Z",
+  "ageMin": 4.1356166666666665,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.4k in the pool, and the developer still holds 13%.",
+  "price": 0.0000018110552621122533,
+  "liquidity": 1436.37,
+  "later": {
+   "at": "2026-12-10T17:07:25.944Z",
+   "price": 0.0000016609287449812457,
+   "liquidity": 1319.284,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "GfosKe4jaK3fU5ShcXETwkKHFoZJKQACHYHLhehqpump",
+  "name": "HANS",
+  "pool": "55VhAEbmhpPMYnwYg6XYRo6FMrdUcEZxHfm7CQzBG6Ac",
+  "at": "2026-12-10T15:58:32.337Z",
+  "ageMin": 6.338933333333333,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "there's only $453 in the pool, and the price is already down 65%.",
+  "price": 3.679554113641078e-7,
+  "liquidity": 452.8772,
+  "later": {
+   "at": "2026-12-10T17:07:26.456Z",
+   "price": 4.117480620195432e-7,
+   "liquidity": 338.625,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "6hkdJgpcbK8Qaxvxc2z3rj3yBnGo9bTi17dfa726pump",
+  "name": "lock in",
+  "pool": "81RAivGhjuqFHLT1YbF6WbqALPTbrXbCe2nALtdKKuzK",
+  "at": "2026-12-10T15:58:32.855Z",
+  "ageMin": 6.380916666666667,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "there's only $1 in the pool, and it's only 6 minutes old.",
+  "price": 0.0000074097786993834955,
+  "liquidity": 1.0726,
+  "later": {
+   "at": "2026-12-10T17:07:26.920Z",
+   "price": 0.000003819957638130242,
+   "liquidity": 0.8032,
+   "traders": 1
+  }
+ },
+ {
+  "mint": "D1y4De1oVRTj5Q4JDT3nVJ4KNTSUPwoqs3jueog2pump",
+  "name": "copycat",
+  "pool": "7TQoa1TuaJgR39GqPkZq1DJ8cEiktKtUDfz5xBLrss75",
+  "at": "2026-12-10T15:58:33.345Z",
+  "ageMin": 6.40575,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $2.7k in the pool, and the price is already down 36%.",
+  "price": 0.000003364539025455934,
+  "liquidity": 2661.094,
+  "later": {
+   "at": "2026-12-10T17:07:27.418Z",
+   "price": 0.000003176791350744912,
+   "liquidity": 2629.2408,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "671oct3qJ6BTvN4RWLUjz2h1VPjoFLEhukoED3zvmPoS",
+  "name": "LASTBULLCAT",
+  "pool": "EHH4LN43HTicUgYi8xezVkE7ZcuLrVpZQyesPtVKmPr3",
+  "at": "2026-12-10T15:58:33.831Z",
+  "ageMin": 6.41385,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "it's only 6 minutes old.",
+  "price": 0.0011849246043011104,
+  "liquidity": 0,
+  "later": {
+   "at": "2026-12-10T17:07:28.447Z",
+   "price": 0.0011849246043011104,
+   "liquidity": 0,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "7sUAFkeVnbSEVfMEq2sN71RMBB41vDJAu6HRFUEXpump",
+  "name": "FreakHouse",
+  "pool": "BEuLuvF5KLcKdQG32MVGURzVe2dvtqJeM6K5VRCi5xpo",
+  "at": "2026-12-10T15:58:34.323Z",
+  "ageMin": 6.455383333333334,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "the price is already down 94%, and there's only $98 in the pool.",
+  "price": 9.170977475563325e-8,
+  "liquidity": 97.6541,
+  "later": {
+   "at": "2026-12-10T17:07:29.014Z",
+   "price": 9.170977475563325e-8,
+   "liquidity": 72.1218,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "Bjs9naJJJYmzZ1g9HhduVZJk5PqrpP5A7zJ2PLjwpump",
+  "name": "DOGE PAID",
+  "pool": "D7Zsz5q6T2XM281Y69DDMZSmzbwwf4fzQUqpJUUgPtx4",
+  "at": "2026-12-10T15:58:34.827Z",
+  "ageMin": 6.497116666666667,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "there's only $570 in the pool, and the price is already down 56%.",
+  "price": 7.291707144128828e-7,
+  "liquidity": 569.8896,
+  "later": {
+   "at": "2026-12-10T17:07:29.486Z",
+   "price": 7.291707144128828e-7,
+   "liquidity": 571.0751,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "4SRwESQnDL2rtNwQKwbKgfYB4SaMBkDjYJQqo2UZCqWV",
+  "name": "AGENT47",
+  "pool": "5Y2dGo34Az8QMGsxNV9yvTbty69pNH39CN1MSxWbVY9U",
+  "at": "2026-12-10T15:58:35.337Z",
+  "ageMin": 6.522283333333333,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $3.0k in the pool, and it's only 6 minutes old.",
+  "price": 0.000007509017576558091,
+  "liquidity": 3044.6483,
+  "later": {
+   "at": "2026-12-10T17:07:29.969Z",
+   "price": 0.000005570869289841863,
+   "liquidity": 4033.572,
+   "traders": 48
+  }
+ },
+ {
+  "mint": "2257uns1dBRgiX9iqD7g8mS67zSo8NxoLw2v9BHdpump",
+  "name": "LMAO",
+  "pool": "89FPDQptECnAnpRdgWFc5FpAq3iu1k2kULRZhoikGxrV",
+  "at": "2026-12-10T15:58:35.836Z",
+  "ageMin": 6.563933333333333,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $2.2k in the pool, and it's only 6 minutes old.",
+  "price": 0.0000027680435119707565,
+  "liquidity": 2191.8942,
+  "later": {
+   "at": "2026-12-10T17:07:30.448Z",
+   "price": 0.0000027680435119707565,
+   "liquidity": 2195.5696,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "EFn88CiiFHhihqdr1Y11XBDxbbYarBf1ij92DsrigYwR",
+  "name": "No Risk No Rari",
+  "pool": "8Sbju5ENhUrxuTXTEz1Ws4ybCMcCPnHuJi8tWFFfW92A",
+  "at": "2026-12-10T15:58:36.361Z",
+  "ageMin": 6.606016666666667,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "there's only $110 in the pool, and the top 10 wallets hold 49%.",
+  "price": 0.0000563350500052177,
+  "liquidity": 110.257,
+  "later": {
+   "at": "2026-12-10T17:07:30.906Z",
+   "price": 0.000056964880120278224,
+   "liquidity": 111.5799,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "4NUEFcZsxQWY1hik4MFNviTaLrF8vPV4s8c2k6Pqpump",
+  "name": "Haaland Hair",
+  "pool": "Em193aCQMQdFn7eeQKJe9ZMuB2GEv1zgNrUTntYUvSVQ",
+  "at": "2026-12-10T15:58:36.902Z",
+  "ageMin": 6.6317,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "the price is already down 97%, and there's only $46 in the pool.",
+  "price": 5.3044112819608506e-8,
+  "liquidity": 45.5134,
+  "later": {
+   "at": "2026-12-10T17:07:31.364Z",
+   "price": 5.3044112819608506e-8,
+   "liquidity": 45.6648,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "4ocUvZ8dcTCayECnj7k7xwsGdx5EDhdiRae81TUjpump",
+  "name": "falling guy",
+  "pool": "DkfHAuHxXP29MHFMjQNTUkFWDZ7UcSSZ2ZXsvd2z9xSD",
+  "at": "2026-12-10T15:58:37.379Z",
+  "ageMin": 6.656316666666667,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "the price is already down 84%, and there's only $208 in the pool.",
+  "price": 2.618888516679696e-7,
+  "liquidity": 208.2074,
+  "later": {
+   "at": "2026-12-10T17:07:31.941Z",
+   "price": 2.618888516679696e-7,
+   "liquidity": 208.6406,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "5ZKrNefJNR7LpQgaiKxZXy5JSf2ZfKCyn7qCPNAGpump",
+  "name": "MoonaLisa",
+  "pool": "BGJpShGrjsNmipMxoXRYeR3xRmKZo6jSak2MAsyVaeS7",
+  "at": "2026-12-10T15:58:37.902Z",
+  "ageMin": 6.6817,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "the price is already down 87%, and there's only $175 in the pool.",
+  "price": 2.1837017504646025e-7,
+  "liquidity": 175.2117,
+  "later": {
+   "at": "2026-12-10T17:07:32.496Z",
+   "price": 2.1837017504646025e-7,
+   "liquidity": 175.7017,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "9mz6x3VYXazocAvdu8PiJCKdadwDUPujZuipaZqbpump",
+  "name": "YUMMY Inu",
+  "pool": "7e6TYf1eLRvFLezbRAbRmt1mDQECbJug9QV5ULT4U4XR",
+  "at": "2026-12-10T15:58:38.400Z",
+  "ageMin": 6.70665,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "the price is already down 100%, and there's only $6 in the pool.",
+  "price": 4.005863001594923e-9,
+  "liquidity": 6.3187,
+  "later": {
+   "at": "2026-12-10T17:07:32.952Z",
+   "price": 1.8821096969826413e-9,
+   "liquidity": 3.3855,
+   "traders": 1
+  }
+ },
+ {
+  "mint": "7mVjn3kS3BfSwu8AM1pW2r5ngYghgeuQvaqXCCYypump",
+  "name": "FreakHouse",
+  "pool": "9UKQ2mkzbbRV8yqxjaGton9CoAWnLT4gnrqrTnUaMsgu",
+  "at": "2026-12-10T15:58:38.941Z",
+  "ageMin": 6.73235,
+  "level": "amber",
+  "lead": "Risky",
+  "sentence": "nobody can mint or freeze tokens, but just 3 wallets made all 12 trades.",
+  "price": 0.000001876690536911549,
+  "liquidity": 1565.4897,
+  "later": {
+   "at": "2026-12-10T17:07:33.466Z",
+   "price": 0.000001876690536911549,
+   "liquidity": 1569.8679,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "7HgQwRyhD4LZpFoN2GEQLyCX7GUrc4BNd7R4rGbspump",
+  "name": "Etchy Inu",
+  "pool": "DH5LxrurDrMa3SjnPGz91NsJa4rWzM1tfpj8M9y2kVSW",
+  "at": "2026-12-10T15:58:39.492Z",
+  "ageMin": 6.741533333333333,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "there's only $378 in the pool, and the price is already down 79%.",
+  "price": 3.5029719191493845e-7,
+  "liquidity": 378.3518,
+  "later": {
+   "at": "2026-12-10T17:07:33.939Z",
+   "price": 3.5029719191493845e-7,
+   "liquidity": 280.0785,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "BWFquKq2CPK842U2RMaUsLWwBd7HoJHRWyc5kNFUpump",
+  "name": "Chibelle",
+  "pool": "486FbiXgVv2fsDPDDE2qn34ZuZU9vJgHjcoCDwk3jBSS",
+  "at": "2026-12-10T15:58:39.978Z",
+  "ageMin": 6.7663,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.3k in the pool, and it's only 6 minutes old.",
+  "price": 0.0000016604058390511308,
+  "liquidity": 1318.169,
+  "later": {
+   "at": "2026-12-10T17:07:34.428Z",
+   "price": 0.0000016604058390511308,
+   "liquidity": 1320.3793,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "D1WpTmgcPkVETrLzNSe5F3LT9S7SEnpoQHqJeJRRpump",
+  "name": "You only have to get rich once",
+  "pool": "HKo2hdqvHPRqVRxqG82qq3HWpYze26jqD6fFCDdbU4cg",
+  "at": "2026-12-10T15:58:40.511Z",
+  "ageMin": 6.84185,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.3k in the pool, and it's only 6 minutes old.",
+  "price": 0.000001661477388637608,
+  "liquidity": 1317.6545,
+  "later": {
+   "at": "2026-12-10T17:07:34.912Z",
+   "price": 0.000001661477388637608,
+   "liquidity": 1319.9631,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "937tCeeq69qGp4riuFyH6u9S94vtWnyXf4mXZKfzpump",
+  "name": "he knows",
+  "pool": "MhgZKgWfDoaPhhmrTTw2Ukw1voAkSuvb346LSr5zE8D",
+  "at": "2026-12-10T15:58:41.023Z",
+  "ageMin": 6.850383333333333,
+  "level": "amber",
+  "lead": "Risky",
+  "sentence": "nobody can mint or freeze tokens, but just 3 wallets made all 34 trades.",
+  "price": 0.0000024441259885914974,
+  "liquidity": 1394.043,
+  "later": {
+   "at": "2026-12-10T17:07:35.413Z",
+   "price": 0.0000024441259885914974,
+   "liquidity": 1934.9012,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "9wrAP9ZjmqjJ98ioFco2LLMNcDm1hCZJJzDdT2hEpump",
+  "name": "MOONCOIN",
+  "pool": "A6prSrioKXdRPNgseWFvHFWqUgwG2qXSVi5ZXwocFjMw",
+  "at": "2026-12-10T15:58:41.576Z",
+  "ageMin": 6.976266666666667,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "the price is already down 93%, and there's only $92 in the pool.",
+  "price": 1.1165566644189093e-7,
+  "liquidity": 91.776,
+  "later": {
+   "at": "2026-12-10T17:07:35.884Z",
+   "price": 1.1165566644189093e-7,
+   "liquidity": 92.0195,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "wcp3qmTF1CasQdwfDJtL6m4UaLzq62qE7JYKzwMpump",
+  "name": "MoonaLisa",
+  "pool": "7BcV3sgj16nHPeobyMU9LYdvdJUSb14CgbiRcHWxNnEz",
+  "at": "2026-12-10T15:58:42.119Z",
+  "ageMin": 7.0019833333333334,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $2.0k in the pool, and it's only 7 minutes old.",
+  "price": 0.0000018720858205038462,
+  "liquidity": 2017.1326,
+  "later": {
+   "at": "2026-12-10T17:07:36.353Z",
+   "price": 0.0000018720858205038462,
+   "liquidity": 2021.9195,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "FjQKCCUewepfzi33GZEtFy9xVxChs957zMMRxY6apump",
+  "name": "HANS",
+  "pool": "A9qhks2jaWCJNeZRLegfSrmKUj7BPG9ZQ1kxAmQZ45n8",
+  "at": "2026-12-10T16:01:13.521Z",
+  "ageMin": 1.5420166666666666,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.8k in the pool, and it's only 1 minute old.",
+  "price": 0.000002255324705160134,
+  "liquidity": 1779.3979,
+  "later": {
+   "at": "2026-12-10T17:07:36.833Z",
+   "price": 0.000002255324705160134,
+   "liquidity": 1785.1927,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "3iWKwDChgo6k5W4mbB4xnW7buDmCfGFPoBrMPEcPpump",
+  "name": "Solana Queen",
+  "pool": "Fhk2Gz2NZ2DfoZQs5zUzHTgxh6a4Nu3j9QC8H8BHuk7W",
+  "at": "2026-12-10T16:01:14.057Z",
+  "ageMin": 1.5842666666666667,
+  "level": "amber",
+  "lead": "Risky",
+  "sentence": "nobody can mint or freeze tokens, but there's only $956 in the pool.",
+  "price": 0.0000012033648400939556,
+  "liquidity": 955.8076,
+  "later": {
+   "at": "2026-12-10T17:07:37.301Z",
+   "price": 0.0000012033648400939556,
+   "liquidity": 960.6772,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "4jJgNQD7oSS1UcmRHNsQndW5oNfCj2ceBHEqGh8auwSR",
+  "name": "DRIP",
+  "pool": "CDi4Jh82t9dc7hqnKeXGgAP42atfLP5e233Fwe96DDsA",
+  "at": "2026-12-10T16:01:14.564Z",
+  "ageMin": 1.5927333333333333,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $2.1k in the pool, and it's only 1 minute old.",
+  "price": 0.0000023145353756564943,
+  "liquidity": 2133.65,
+  "later": {
+   "at": "2026-12-10T17:07:38.584Z",
+   "price": 0.0000016731619758786276,
+   "liquidity": 1331.6284,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "EKKEtdf1XyPJesPzsWcMY8VkkGHPx2PSw4nJJ1L8pump",
+  "name": "Doge",
+  "pool": "DxFtcRcoYdm4Vt187XxbmxgpkCEmJmhm3XiJTsmsN9C5",
+  "at": "2026-12-10T16:01:15.414Z",
+  "ageMin": 1.6235666666666666,
+  "level": "amber",
+  "lead": "Risky",
+  "sentence": "nobody can mint or freeze tokens, but there's only $855 in the pool.",
+  "price": 0.000001078782186073903,
+  "liquidity": 855.4148,
+  "later": {
+   "at": "2026-12-10T17:07:39.062Z",
+   "price": 0.000001078782186073903,
+   "liquidity": 859.837,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "Ep9Jxr5Nk3MrghB7FcacfRrZ1U2egDnrp2v1iidpump",
+  "name": "STARSHIP",
+  "pool": "9TUpfv99VoZYJKSnetMtDMg84bKt6sUZAbxK6suc2WLC",
+  "at": "2026-12-10T16:01:16.002Z",
+  "ageMin": 1.6833666666666667,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.3k in the pool, and it's only 1 minute old.",
+  "price": 0.000001654052329411944,
+  "liquidity": 1312.08680189757,
+  "later": {
+   "at": "2026-12-10T17:07:39.664Z",
+   "price": 0.000001654052329411944,
+   "liquidity": 1316.5633,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "3ohsm1X4duUa2D2C3vuWUDUAn4As5q9RRDnfToEfpump",
+  "name": "PumpFun Faucet",
+  "pool": "9ox3YDz3BnGU3sXss822bZa98Z4yQmsyZMCBiCo3eHRw",
+  "at": "2026-12-10T16:01:16.496Z",
+  "ageMin": 1.7082666666666666,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.4k in the pool, and it's only 1 minute old.",
+  "price": 0.0000017102854193159434,
+  "liquidity": 1355.0743,
+  "later": {
+   "at": "2026-12-10T17:07:40.182Z",
+   "price": 0.0000017102854193159434,
+   "liquidity": 1363.3418,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "J6PnsnYkmTGeduwiycJJBY58yw4URPXpM5GAfsd5DMWd",
+  "name": "Bye Bye Bibi Sahur",
+  "pool": "3WbYPhmk4H642nHRRYsE67u7ZuxHnGJ2aXrzEuVz9qTg",
+  "at": "2026-12-10T16:01:16.991Z",
+  "ageMin": 1.7331833333333333,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "there's no money left in the pool, and it's only 1 minute old.",
+  "price": 0.000004483265292230104,
+  "liquidity": 0.595399889929955,
+  "later": {
+   "at": "2026-12-10T17:07:40.669Z",
+   "price": 0.0000021842491594142668,
+   "liquidity": 0.8568,
+   "traders": 2
+  }
+ },
+ {
+  "mint": "GBhe6jz8hfpJoTgTkvrWXSLtuJUufuYSWh8oumZspump",
+  "name": "SUPER PRESIDENT",
+  "pool": "qezJANRWZM59RoGwQGCsXMCFyrPtjdsf5bzQWWoUFhV",
+  "at": "2026-12-10T16:01:17.599Z",
+  "ageMin": 1.77665,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.6k in the pool, and it's only 1 minute old.",
+  "price": 0.0000019930627143031333,
+  "liquidity": 1562.8926,
+  "later": {
+   "at": "2026-12-10T17:07:41.161Z",
+   "price": 0.000001751286766935002,
+   "liquidity": 1334.6265,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "HZQJd5wv2eHsADZPmugJL1a19niL7E84HvUidQe4pump",
+  "name": "Bibicоin",
+  "pool": "4t7QZBFE1ddxLMmiLekpFHBooNy6SkBWzicqrH32Yuu8",
+  "at": "2026-12-10T16:01:18.138Z",
+  "ageMin": 1.7856333333333334,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $2.6k in the pool, and it's only 1 minute old.",
+  "price": 0.0000033423220944505856,
+  "liquidity": 2641.6276,
+  "later": {
+   "at": "2026-12-10T17:07:42.183Z",
+   "price": 0.0000031842449301549283,
+   "liquidity": 2526.2726,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "FvwLRRoWPqq1LTsshcJ9fBVktbgVKaYBg6C6rQdpump",
+  "name": "QPILLY",
+  "pool": "d18LWR1DnsdbYNvTUXACiUm66D5MGpxjtCppjyxKXGA",
+  "at": "2026-12-10T16:01:18.652Z",
+  "ageMin": 1.8108666666666666,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "there's only $598 in the pool, and the price is already down 54%.",
+  "price": 7.688677174474139e-7,
+  "liquidity": 597.6142,
+  "later": {
+   "at": "2026-12-10T17:07:42.762Z",
+   "price": 7.688677174474139e-7,
+   "liquidity": 599.2926,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "5zqQviJ5J2ZXZ3EMKhsgXcmmxoRoeRvHkiWfFLV4pump",
+  "name": "Super Cat",
+  "pool": "8XCN1kcHmBJoXb7U9wQrpFVK78QaCpyNWesyXuvJVxXR",
+  "at": "2026-12-10T16:01:19.279Z",
+  "ageMin": 1.8379833333333333,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.3k in the pool, and it's only 1 minute old.",
+  "price": 0.0000016576187750788537,
+  "liquidity": 1314.8684,
+  "later": {
+   "at": "2026-12-10T17:07:43.273Z",
+   "price": 0.0000016576187750788537,
+   "liquidity": 1318.4628,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "EZ5sNFQ2WfsBCG2WNHF6qdeQHZXuSsBS22vNtZXVpump",
+  "name": "wind",
+  "pool": "4sXHeNSobx1yKsqV9RsH4crpxnN6Zzt2BtWHQv5zZdCn",
+  "at": "2026-12-10T16:01:19.797Z",
+  "ageMin": 1.8466166666666666,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.6k in the pool, and it's only 1 minute old.",
+  "price": 0.000002054657723160543,
+  "liquidity": 1616.7900017779,
+  "later": {
+   "at": "2026-12-10T17:07:43.771Z",
+   "price": 0.000002054657723160543,
+   "liquidity": 1623.6444,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "aasgkTGu2RgXN9EgfcjJ7ZoiRCGa3RFPM3nnt3Apump",
+  "name": "STARSHIP",
+  "pool": "A7sdaPysN7MXYrJQbxzj6KwtwMURkRGmDjNW2EZg7Fng",
+  "at": "2026-12-10T16:01:20.313Z",
+  "ageMin": 1.9218833333333334,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.3k in the pool, and it's only 1 minute old.",
+  "price": 0.0000016537111148021915,
+  "liquidity": 1311.65235562689,
+  "later": {
+   "at": "2026-12-10T17:07:44.476Z",
+   "price": 0.0000016537111148021915,
+   "liquidity": 1316.3911,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "ErTWn1sek7Vx4vekYHG1XnxwsYTeRisnN6sSortKpump",
+  "name": "dex,unbonded Satoshi 5M ETCHY",
+  "pool": "4UqGvmuxiwHKZGS6pWxyJmdQU3e7VhaGkc1NEQsuFLwc",
+  "at": "2026-12-10T16:01:20.927Z",
+  "ageMin": 1.9321166666666667,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.3k in the pool, and it's only 1 minute old.",
+  "price": 0.0000016539836629753567,
+  "liquidity": 1311.77444316491,
+  "later": {
+   "at": "2026-12-10T17:07:44.954Z",
+   "price": 0.0000016539836629753567,
+   "liquidity": 1316.2546,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "HXYkWjUL8MddMRVwmEbaakaBdQVytGAc2NokASJRpump",
+  "name": "HANS",
+  "pool": "8Q41UeHhuMGFsQFY74jtXXDcUvjgyF29LFHjwuxqgYdm",
+  "at": "2026-12-10T16:01:21.526Z",
+  "ageMin": 1.9587666666666668,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $2.2k in the pool, and it's only 1 minute old.",
+  "price": 0.0000027642031552618935,
+  "liquidity": 2188.92223935634,
+  "later": {
+   "at": "2026-12-10T17:07:45.434Z",
+   "price": 0.0000027642031552618935,
+   "liquidity": 2196.7949,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "Fws3UEkN2BbJofkS5jTZYend4tyA2YH9uSXKYtU7pump",
+  "name": "falling guy",
+  "pool": "NsyV7bqnpZYTzo9XNSUS6eakHadxeTWAgsKHTiohU58",
+  "at": "2026-12-10T16:01:21.992Z",
+  "ageMin": 1.9832,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "the price is already down 88%, and there's only $191 in the pool.",
+  "price": 2.39447011280262e-7,
+  "liquidity": 191.46887,
+  "later": {
+   "at": "2026-12-10T17:07:45.919Z",
+   "price": 2.39447011280262e-7,
+   "liquidity": 192.1246,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "251SAXoe4iCLQrBkZLXbhFRSPhyGzWFq4HVN1KAqpump",
+  "name": "The real Prince",
+  "pool": "AE7CxbKAgyh1QsvtiU4wqGPu9sZ7ob791zMd2ySuQDVW",
+  "at": "2026-12-10T16:01:22.498Z",
+  "ageMin": 1.9916333333333334,
+  "level": "amber",
+  "lead": "Risky",
+  "sentence": "nobody can mint or freeze tokens, but just 3 wallets made all 23 trades.",
+  "price": 0.000005546257961881081,
+  "liquidity": 4369.83247687535,
+  "later": {
+   "at": "2026-12-10T17:07:46.410Z",
+   "price": 0.000005546257961881081,
+   "liquidity": 4386.4489,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "HyApGzY25bJWcewrEn2Xd6GJkRDuMG9memFdzmiQpump",
+  "name": "8008135",
+  "pool": "9xk4hRK4i3Rx5jVoCKgmUFxWpLBch5nUcAHQUGWUCCEa",
+  "at": "2026-12-10T16:01:23.040Z",
+  "ageMin": 2.034,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "the price is already down 99%, and there's only $15 in the pool.",
+  "price": 3.0426665560394775e-8,
+  "liquidity": 14.7278,
+  "later": {
+   "at": "2026-12-10T17:07:46.873Z",
+   "price": 1.663125831507061e-8,
+   "liquidity": 13.7181,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "5JrTfeWm2KVxFtNNkodJoL72eH6cem14PB7ssbS2pump",
+  "name": "MoonaLisa",
+  "pool": "5E5nnUPbXRt753ei16dhVyg9yUwhBriHA9tYBTzQDeu1",
+  "at": "2026-12-10T16:01:23.552Z",
+  "ageMin": 2.0592,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.2k in the pool, and it's only 2 minutes old.",
+  "price": 0.0000014750768089721169,
+  "liquidity": 1158.2712,
+  "later": {
+   "at": "2026-12-10T17:07:47.343Z",
+   "price": 0.0000014750768089721169,
+   "liquidity": 1161.4378,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "6FMiJAmEucwmzGb6nppFQQpH3aeMn2mjJmMEAP2dpump",
+  "name": "bbCоin",
+  "pool": "9DKTY445B8KDvoHRRqg6PcCAp9Qqm9ocZJ1trT3uYcZa",
+  "at": "2026-12-10T16:01:24.059Z",
+  "ageMin": 2.0843166666666666,
+  "level": "amber",
+  "lead": "Risky",
+  "sentence": "nobody can mint or freeze tokens, but the price is already down 53%.",
+  "price": 0.0000019960158629017836,
+  "liquidity": 1515.4882,
+  "later": {
+   "at": "2026-12-10T17:07:48.263Z",
+   "price": 0.000001869831471297855,
+   "liquidity": 1358.0025,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "CqJg8Ri5XgzjHjsFJ4f8N287P5hbZoF3PN5tyXa6pump",
+  "name": "Chaotic Rocket",
+  "pool": "2g4KBcKtYVn3mUnvzfxX39TpVTmVTstygLvUifKcRJfT",
+  "at": "2026-12-10T16:01:25.218Z",
+  "ageMin": 4.1536333333333335,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.3k in the pool, and it's only 4 minutes old.",
+  "price": 0.0000016647330964041187,
+  "liquidity": 1300.2518,
+  "later": {
+   "at": "2026-12-10T17:07:48.780Z",
+   "price": 0.0000016647330964041187,
+   "liquidity": 1304.1095,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "2vapREacV1JqFRsR12Nx7RwpUF7dNWZtnr9PW9mKpump",
+  "name": "goat coin",
+  "pool": "63zWb2MDCe9jgWfCPuJ5k8fFTrkPGiiMLExhv8LPDNdq",
+  "at": "2026-12-10T16:01:25.790Z",
+  "ageMin": 4.1965,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.8k in the pool, and it's only 4 minutes old.",
+  "price": 0.0000022754113026601847,
+  "liquidity": 1801.72578903092,
+  "later": {
+   "at": "2026-12-10T17:07:49.241Z",
+   "price": 0.0000022754113026601847,
+   "liquidity": 1805.0427,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "B6rSxwVsRruRTsEEQKgZGtk7x3oMM4KPNq1K8gvapump",
+  "name": "DOG BOSS",
+  "pool": "4TJAkaaFevvzL8foqgk8TLteLt5qMUoLQpJfyNmm3cuf",
+  "at": "2026-12-10T16:01:26.334Z",
+  "ageMin": 4.2389,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.6k in the pool, and it's only 4 minutes old.",
+  "price": 0.0000019864572480250267,
+  "liquidity": 1556.8194,
+  "later": {
+   "at": "2026-12-10T17:07:49.737Z",
+   "price": 0.000002016059379836166,
+   "liquidity": 1656.5521,
+   "traders": 9
+  }
+ },
+ {
+  "mint": "4yNUMgVTynWHa2RTMEA2KjzhNJr37AP3yRqNtSPb9cdv",
+  "name": "Starknet",
+  "pool": "6cWd8JZTVReEe7SH3V3hiX5YkrtiCU66coXdmNdYyyrp",
+  "at": "2026-12-10T16:01:26.856Z",
+  "ageMin": 4.264266666666667,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $5.0k in the pool, and it's only 4 minutes old.",
+  "price": 0.00002019661521824336,
+  "liquidity": 4963.0247,
+  "later": {
+   "at": "2026-12-10T17:07:50.218Z",
+   "price": 0.000019724210886180046,
+   "liquidity": 4978.7724,
+   "traders": 23
+  }
+ },
+ {
+  "mint": "3KHoSwoMkifXSUM5PTVkvJpWUwoxUK63Y85TKckbpump",
+  "name": "MoonaLisa",
+  "pool": "38Lk2udkg338FGcntwQKbhsG2QWFvyyZBh9mkqti6sMB",
+  "at": "2026-12-10T16:01:27.548Z",
+  "ageMin": 4.2758,
+  "level": "amber",
+  "lead": "Risky",
+  "sentence": "nobody can mint or freeze tokens, but just 3 wallets made all 31 trades.",
+  "price": 0.0000016631632618343743,
+  "liquidity": 1583.1888,
+  "later": {
+   "at": "2026-12-10T17:07:50.704Z",
+   "price": 0.0000016631632618343743,
+   "liquidity": 1587.886,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "BKBCxqMDbJ9RWprGwbL39Ph5sf7LBzMsehAutKerpump",
+  "name": "ByeByeBibi",
+  "pool": "7AbPg6Tt1tLs2sc6AoSKnsTNsBkAopSGucSH82PXuMju",
+  "at": "2026-12-10T16:01:28.070Z",
+  "ageMin": 4.3345,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "there's no money left in the pool, and it's only 4 minutes old.",
+  "price": 0.000003558284969172325,
+  "liquidity": 0.592994737434007,
+  "later": {
+   "at": "2026-12-10T17:07:51.239Z",
+   "price": 0.0000020852292440949894,
+   "liquidity": 0.946,
+   "traders": 1
+  }
+ },
+ {
+  "mint": "2tWzDCmGWSho56LLQsf4FRkqk3BNGEkDNtyCN4Qopump",
+  "name": "he knows",
+  "pool": "GjPJX6akJKgFnjw4GKGHA6bGfMGscbfSVac7FNrfCEuM",
+  "at": "2026-12-10T16:01:28.550Z",
+  "ageMin": 4.359166666666667,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "the price is already down 98%, and there's only $25 in the pool.",
+  "price": 2.5968225822405584e-8,
+  "liquidity": 25.1238,
+  "later": {
+   "at": "2026-12-10T17:07:52.557Z",
+   "price": 2.5968225822405584e-8,
+   "liquidity": 25.1983,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "48tZhZxaZ6YTwB9vMg7MLoX4MjotDrLrmQPCNGKbpump",
+  "name": "Digital Shekel",
+  "pool": "3ENjY4RVP57dDQHsU9JbnbK4ePorWszGfQXb1tfuW9fc",
+  "at": "2026-12-10T16:01:29.049Z",
+  "ageMin": 4.38415,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.4k in the pool, and it's only 4 minutes old.",
+  "price": 0.0000017099511119864765,
+  "liquidity": 1357.8632,
+  "later": {
+   "at": "2026-12-10T17:07:53.080Z",
+   "price": 0.0000016595901670966869,
+   "liquidity": 1322.9236,
+   "traders": 2
+  }
+ },
+ {
+  "mint": "FXJAEj8h2nZ6yhq8M7Gm2GfiQMiYstkcSDiLtJrFpump",
+  "name": "Get Rich Once",
+  "pool": "3dTXq1nKWWwx2ETWibxKFb8L8XHKHarr7bLYMetokJ1y",
+  "at": "2026-12-10T16:01:29.553Z",
+  "ageMin": 4.39255,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.4k in the pool, and it's only 4 minutes old.",
+  "price": 0.0000018224210316724803,
+  "liquidity": 1449.7448,
+  "later": {
+   "at": "2026-12-10T17:07:53.626Z",
+   "price": 0.0000016983934460542811,
+   "liquidity": 1351.8226,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "6LFpmmztpGEjtHU67f7JdeSMVq3Q73bCerh6ffRLpump",
+  "name": "AURACOIN",
+  "pool": "6kCEuFXJGDxY6SBKGU1S6QTq3kAYyhscXA7b44vFGrUD",
+  "at": "2026-12-10T16:01:30.041Z",
+  "ageMin": 4.4340166666666665,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "the price is already down 86%, and there's only $480 in the pool.",
+  "price": 2.3570051740668047e-7,
+  "liquidity": 480.0092,
+  "later": {
+   "at": "2026-12-10T17:07:54.086Z",
+   "price": 2.3570051740668047e-7,
+   "liquidity": 196.0364,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "9uj7tQ3J3nSKge8QK6ky55QAdQu5MXqn3P8PUwUspump",
+  "name": "FSD Is Insane!",
+  "pool": "96K9o7vEJCw6RXnysFZERrAWnvzvjDngJDq3u7Jwm3Aw",
+  "at": "2026-12-10T16:01:30.687Z",
+  "ageMin": 4.4447833333333335,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.6k in the pool, and it's only 4 minutes old.",
+  "price": 0.000002046618305752768,
+  "liquidity": 1597.7603,
+  "later": {
+   "at": "2026-12-10T17:07:54.615Z",
+   "price": 0.000002052799287208816,
+   "liquidity": 1608.6295,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "EMmwxRvrgvLjs72ivx8Kf2PAmFj2LtT9Ngs5Esffpump",
+  "name": "Longevity",
+  "pool": "J8ZPUQzPU1bWpHZiM9rkWtRHZqCoqWcuo1kLevs8tAPq",
+  "at": "2026-12-10T16:01:31.225Z",
+  "ageMin": 4.45375,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.3k in the pool, and the price is already down 33%.",
+  "price": 0.0000016702746052207353,
+  "liquidity": 1323.1146,
+  "later": {
+   "at": "2026-12-10T17:07:55.109Z",
+   "price": 0.0000016608013989275092,
+   "liquidity": 1324.0779,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "MGxkgoovHFAg3FG9yrQ44VzRNnc1jP2ZpMk7kHJpump",
+  "name": "La Misery",
+  "pool": "3Zv4ZkCHKCovbTYovBmFuNjsJECnaShCz4LTqg6U1FE2",
+  "at": "2026-12-10T16:01:31.842Z",
+  "ageMin": 4.4807,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "there's only $490 in the pool, and the price is already down 63%.",
+  "price": 6.16421456829666e-7,
+  "liquidity": 489.7305,
+  "later": {
+   "at": "2026-12-10T17:07:55.638Z",
+   "price": 6.16421456829666e-7,
+   "liquidity": 491.8451,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "D4S3inZLougWLCubJuivdsc7RaKMByeriypo2jmDpump",
+  "name": "Smiling Dolphin",
+  "pool": "6U6aH9QnRFjfyNaucxpuZdgTrZ9zad7vBWmZna6zPvjo",
+  "at": "2026-12-10T16:01:32.412Z",
+  "ageMin": 4.523533333333333,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "there's only $559 in the pool, and the price is already down 58%.",
+  "price": 7.027997612035827e-7,
+  "liquidity": 558.9494,
+  "later": {
+   "at": "2026-12-10T17:07:56.128Z",
+   "price": 7.027997612035827e-7,
+   "liquidity": 560.6077,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "8AG9486TKo2zsdf4tPFSn7fLHwrNrSkvxG59LMCYpump",
+  "name": "house",
+  "pool": "9upTbpzrUmTbpjNKfNcVP1VWhxWST7vfJCRfxq8zdYM7",
+  "at": "2026-12-10T16:01:32.917Z",
+  "ageMin": 4.548616666666667,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "the price is already down 88%, and there's only $164 in the pool.",
+  "price": 2.0242399907331857e-7,
+  "liquidity": 164.3906,
+  "later": {
+   "at": "2026-12-10T17:07:56.612Z",
+   "price": 2.0242399907331857e-7,
+   "liquidity": 164.8783,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "HH5czWbszdyWoP6r3xAnuYLshW9reXs7xdLaQ757pump",
+  "name": "Savage Piranha",
+  "pool": "BppjqrXS9G6T6xEVACFtXYSNFXk6YeargmEgnHt1jZcY",
+  "at": "2026-12-10T16:01:33.415Z",
+  "ageMin": 4.573583333333334,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.5k in the pool, and it's only 4 minutes old.",
+  "price": 0.0000018846819958332233,
+  "liquidity": 1494.13597694809,
+  "later": {
+   "at": "2026-12-10T17:07:57.091Z",
+   "price": 0.0000018846819958332233,
+   "liquidity": 1497.1186,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "psZQvFc1Pqnhu5JZAc5PG6EPWDMRhXuFZSVYxzhpump",
+  "name": "STARSHIP",
+  "pool": "29pFogUUb16yX3JSATD4pYsPzXnxB1bCZqm8m6spk7Mp",
+  "at": "2026-12-10T16:01:33.949Z",
+  "ageMin": 4.59915,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.3k in the pool, and it's only 4 minutes old.",
+  "price": 0.0000016591494130057777,
+  "liquidity": 1313.162,
+  "later": {
+   "at": "2026-12-10T17:07:57.908Z",
+   "price": 0.0000016591494130057777,
+   "liquidity": 1318.0651,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "EGKV2sTNhsuAZTPjhchp51ZfF4jYwMvS7NLqpSakpump",
+  "name": "Bow Out Dancing",
+  "pool": "12QueDaaBWWJJBVrPhY1wHEJ68Lst61hCSJq2WXJ78tw",
+  "at": "2026-12-10T16:01:34.459Z",
+  "ageMin": 4.674316666666667,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.4k in the pool, and it's only 4 minutes old.",
+  "price": 0.0000017573751608411776,
+  "liquidity": 1392.7711,
+  "later": {
+   "at": "2026-12-10T17:07:58.388Z",
+   "price": 0.0000018513853260966483,
+   "liquidity": 1468.1447,
+   "traders": 1
+  }
+ },
+ {
+  "mint": "2VcQDXD6xswxgWhhvzUqEnJpSwENmx4HVzt9TC5Xpump",
+  "name": "dog wif cap",
+  "pool": "JEBfbSGchMEvyEESGH7vkaykyu55hDybC2ZxGTHXWHAv",
+  "at": "2026-12-10T16:01:35.059Z",
+  "ageMin": 4.7343166666666665,
+  "level": "amber",
+  "lead": "Risky",
+  "sentence": "nobody can mint or freeze tokens, but just 3 wallets made all 23 trades.",
+  "price": 0.0000033034176049329817,
+  "liquidity": 2605.2104,
+  "later": {
+   "at": "2026-12-10T17:07:58.867Z",
+   "price": 0.0000033034176049329817,
+   "liquidity": 2613.7099,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "9zNvoCQcXFpwbe4wPuYM2V9rhgscQShuRUP7nBKnpump",
+  "name": "The real Prince",
+  "pool": "EpRBkQvDfhjeMKik2nZQDaYrvsk27dEUm2rMpy48Peqi",
+  "at": "2026-12-10T16:01:35.609Z",
+  "ageMin": 4.76015,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $2.9k in the pool, and it's only 4 minutes old.",
+  "price": 0.0000036873983151187074,
+  "liquidity": 2900.3259,
+  "later": {
+   "at": "2026-12-10T17:07:59.345Z",
+   "price": 0.0000036873983151187074,
+   "liquidity": 2908.9309,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "3eCCMMHxi6WteeJ6cRHYU9ibJj7mc67g3NYekRDtpump",
+  "name": "togi Coin",
+  "pool": "21pgcfnhSzDv5XdbqEZrsLkGrrrfdUZJbsBQbit38qFz",
+  "at": "2026-12-10T16:04:07.268Z",
+  "ageMin": 1.5044666666666666,
+  "level": "amber",
+  "lead": "Risky",
+  "sentence": "nobody can mint or freeze tokens, but there's only $611 in the pool.",
+  "price": 9.870615658817345e-7,
+  "liquidity": 611.2015,
+  "later": {
+   "at": "2026-12-10T17:07:59.842Z",
+   "price": 9.870615658817345e-7,
+   "liquidity": 612.4349,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "4Ye7JUnQJ1ZjE5NPoY5DrWgvP9srZKknyY5TXrBGpump",
+  "name": "Megan Fox",
+  "pool": "739WCBR44VtZr7Us7JvrZ7DDywe6pWR4EAEUoMA8jU8Z",
+  "at": "2026-12-10T16:04:07.783Z",
+  "ageMin": 1.51305,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.5k in the pool, and it's only 1 minute old.",
+  "price": 0.000001846080668264675,
+  "liquidity": 1461.8163,
+  "later": {
+   "at": "2026-12-10T17:08:00.308Z",
+   "price": 0.000001846080668264675,
+   "liquidity": 1465.4441,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "Hd2MSLoaA7mwRMz1PDmeLgu4c4nZwemXKDL2x4G2pump",
+  "name": "CIES",
+  "pool": "BXUe6bnkqKhzzDQGnXygfq9APvQxwra4dXcoP15RZMby",
+  "at": "2026-12-10T16:04:08.342Z",
+  "ageMin": 1.5723666666666667,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.3k in the pool, and it's only 1 minute old.",
+  "price": 0.0000016550130957554426,
+  "liquidity": 1313.6615,
+  "later": {
+   "at": "2026-12-10T17:08:00.860Z",
+   "price": 0.0000016550130957554426,
+   "liquidity": 1317.1331,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "ABQpAFBQ42ocm2VHR2whEnxru8ev7A6fDMYBjERYpump",
+  "name": "P E N N IS",
+  "pool": "2tpTMpKmCwf7r1aUpGAjv6kSVpEjXVyoTztT7JSF9bLw",
+  "at": "2026-12-10T16:04:08.827Z",
+  "ageMin": 1.58045,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "there's only $464 in the pool, and the price is already down 66%.",
+  "price": 5.682917648727763e-7,
+  "liquidity": 463.7984,
+  "later": {
+   "at": "2026-12-10T17:08:01.374Z",
+   "price": 5.682917648727763e-7,
+   "liquidity": 464.8007,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "GjMbD8EBaS7uc9HA1GNG31FNWnhyb22qxkz4NSNwpump",
+  "name": "BIBI",
+  "pool": "9QLn5GQTSnrfrfiTokKWcdVpPBbFCd64uJLvEPpxeNsG",
+  "at": "2026-12-10T16:04:09.395Z",
+  "ageMin": 1.6232333333333333,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.4k in the pool, and the price is already down 29%.",
+  "price": 0.0000017963338204680572,
+  "liquidity": 1422.7898,
+  "later": {
+   "at": "2026-12-10T17:08:01.864Z",
+   "price": 0.000001985944740930355,
+   "liquidity": 1671.1384,
+   "traders": 8
+  }
+ },
+ {
+  "mint": "ZRZ39mqsT9hg7UketZVvAinADCnMiKpUuoYPX48pump",
+  "name": "STARSHIP",
+  "pool": "2Eq967iG1v4CnWutDooghxebfMUCCCNpdtwdjoxSkvJZ",
+  "at": "2026-12-10T16:04:09.928Z",
+  "ageMin": 1.6321333333333334,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.3k in the pool, and it's only 1 minute old.",
+  "price": 0.0000016543201005707812,
+  "liquidity": 1313.1323,
+  "later": {
+   "at": "2026-12-10T17:08:02.395Z",
+   "price": 0.0000016543201005707812,
+   "liquidity": 1316.3911,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "9ES6eHL1puUep9mLvu7Y5vqhEXGrFtvL18Y3edsZpump",
+  "name": "MONEYY",
+  "pool": "FxzHRJ92WYuxWaejb9WgLzkApFhWJ5g2urwUD7MA19ue",
+  "at": "2026-12-10T16:04:10.536Z",
+  "ageMin": 1.6922666666666666,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.0k in the pool, and it's only 1 minute old.",
+  "price": 0.0000013081767119778935,
+  "liquidity": 1043.1524,
+  "later": {
+   "at": "2026-12-10T17:08:02.910Z",
+   "price": 0.0000013081767119778935,
+   "liquidity": 1043.126,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "6hmF6Hg1mxdCUQrDBscpyf8ryeSWuW4trEY1J6pVpump",
+  "name": "Quantum Coin",
+  "pool": "EqqAWKVov72epwveQD5zyqFeynvzNQ3Dwh8mNcnhfD1f",
+  "at": "2026-12-10T16:04:11.082Z",
+  "ageMin": 1.7013666666666667,
+  "level": "amber",
+  "lead": "Risky",
+  "sentence": "there's only $693 in the pool.",
+  "price": 8.732242097687508e-7,
+  "liquidity": 692.554120767596,
+  "later": {
+   "at": "2026-12-10T17:08:03.409Z",
+   "price": 8.732242097687508e-7,
+   "liquidity": 696.046,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "38fTcQwrTNhaLdaCXQLrXRYsS9zYLjsiDuduNxkKpump",
+  "name": "CRYPTOMAXXING",
+  "pool": "HxrbysVwvDvdoyH8krtwU7bJbXhDh7ky31zSW7KcqSxk",
+  "at": "2026-12-10T16:04:11.556Z",
+  "ageMin": 1.7259333333333333,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "there's only $395 in the pool, and the price is already down 71%.",
+  "price": 4.798795783758557e-7,
+  "liquidity": 395.3526,
+  "later": {
+   "at": "2026-12-10T17:08:03.867Z",
+   "price": 4.798795783758557e-7,
+   "liquidity": 390.7825,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "3UWzpeysn7PvQpR28KLewouybQ6i81foJMJTbxeypump",
+  "name": "crest",
+  "pool": "FicdvgBVhMtfzJYcqkXnCrPRUpd2e3wKAHUsLCY6etDn",
+  "at": "2026-12-10T16:04:12.290Z",
+  "ageMin": 1.7548333333333332,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $2.6k in the pool, and it's only 1 minute old.",
+  "price": 0.0000033171245301614515,
+  "liquidity": 2646.7095,
+  "later": {
+   "at": "2026-12-10T17:08:04.399Z",
+   "price": 0.0000034655167790412074,
+   "liquidity": 2746.5803,
+   "traders": 1
+  }
+ },
+ {
+  "mint": "2PWwMtqGeRaN7P9TCEaFTM6Em9ZFqfpBkdF426dFFs7d",
+  "name": "FRONTPAGE",
+  "pool": "Dhr2Jt4x3GdiVhaLcvKsix38cKP9VeT1igZ2d4J9u9Wt",
+  "at": "2026-12-10T16:04:12.782Z",
+  "ageMin": 1.7797,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $4.3k in the pool, and it's only 1 minute old.",
+  "price": 0.0000075272615406125435,
+  "liquidity": 4252.9023,
+  "later": {
+   "at": "2026-12-10T17:08:04.879Z",
+   "price": 0.0000037592086886061,
+   "liquidity": 2935.6971,
+   "traders": 14
+  }
+ },
+ {
+  "mint": "FR1z8XmEc6T4RgK79uKtqrNVfPbBhHT2yuSngLg7pump",
+  "name": "67%",
+  "pool": "41MjhW4Bg5conH1azuF5FuyPXawxfHzzeyXZs7UD6ix1",
+  "at": "2026-12-10T16:04:13.284Z",
+  "ageMin": 1.8880666666666666,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $3.7k in the pool, and it's only 1 minute old.",
+  "price": 0.000004249017682536592,
+  "liquidity": 3718.8052,
+  "later": {
+   "at": "2026-12-10T17:08:05.349Z",
+   "price": 0.000004249017682536592,
+   "liquidity": 3319.7236,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "sWBKr93GxecTfnvBZmxQ49Mij54hgkdamHyzs3opump",
+  "name": "BIBI",
+  "pool": "E1Tsxjy8Ku4Ui9DBoEz7savjqRhB5DA9uFSKutte3kAY",
+  "at": "2026-12-10T16:04:13.794Z",
+  "ageMin": 1.9299,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $2.7k in the pool, and it's only 1 minute old.",
+  "price": 0.0000033545708341393783,
+  "liquidity": 2654.7208,
+  "later": {
+   "at": "2026-12-10T17:08:06.011Z",
+   "price": 0.000003117890796679132,
+   "liquidity": 2481.9016,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "7S5vPNThmg1GLpZgsZ3QEJi1dbWDETjCzCWXhUEzpump",
+  "name": "wrappedape",
+  "pool": "yBGYSWg35FsqRMvb89r381nD4PyiVVVSSu1d7nzwnqf",
+  "at": "2026-12-10T16:04:14.309Z",
+  "ageMin": 1.95515,
+  "level": "amber",
+  "lead": "Risky",
+  "sentence": "nobody can mint or freeze tokens, but just 3 wallets made all 31 trades.",
+  "price": 0.0000028038420600809906,
+  "liquidity": 2436.1506,
+  "later": {
+   "at": "2026-12-10T17:08:06.484Z",
+   "price": 0.0000028038420600809906,
+   "liquidity": 2011.5738,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "6jmxbWmR6h8UrZsGJJesFPqxkELo8xHdP9sBiztppump",
+  "name": "HANS",
+  "pool": "9D1mUMBvm4yzSGYzePFe46fsYL3KZ8vLNVvKfz1CNYf5",
+  "at": "2026-12-10T16:04:14.775Z",
+  "ageMin": 1.9629166666666666,
+  "level": "amber",
+  "lead": "Risky",
+  "sentence": "just 3 wallets made all 13 trades.",
+  "price": 0.000006594581875100946,
+  "liquidity": 5195.9259,
+  "later": {
+   "at": "2026-12-10T17:08:07.172Z",
+   "price": 0.000006594581875100946,
+   "liquidity": 5224.1086,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "GH5MSokAv5yMsNYPtaBpue5NwZiQX2TyCi3iunGJpump",
+  "name": "Lady Inu",
+  "pool": "AqBHUfgXEGEU6X35yU9exjQuZiSZt5GAuri5iEaHtJ3h",
+  "at": "2026-12-10T16:04:15.335Z",
+  "ageMin": 1.9889166666666667,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.4k in the pool, and it's only 1 minute old.",
+  "price": 0.0000017051966047679768,
+  "liquidity": 1351.6077,
+  "later": {
+   "at": "2026-12-10T17:08:07.725Z",
+   "price": 0.0000017031652025733892,
+   "liquidity": 1365.936,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "4V1DJJbcX7ffABdGnzyt5sswU4Z4FcM3chm9FePTpump",
+  "name": "Angry Dog",
+  "pool": "GKCMcHbrCuFUpFkrxwT13A3226APg84LHr7UkH5MQDnX",
+  "at": "2026-12-10T16:04:15.899Z",
+  "ageMin": 2.03165,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.3k in the pool, and it's only 2 minutes old.",
+  "price": 0.000001657376170962123,
+  "liquidity": 1320.3582,
+  "later": {
+   "at": "2026-12-10T17:08:08.207Z",
+   "price": 0.000001657376170962123,
+   "liquidity": 1320.4068,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "EEjkVquVxTMZ4zb3cYUVi16K4cmtmVR36PA11inGbAqq",
+  "name": "DOGESTAR",
+  "pool": "4kpops4a2a3YxtvPYC5UkbcYUJ1q5J9V4D4CyDoMFjkD",
+  "at": "2026-12-10T16:04:16.389Z",
+  "ageMin": 2.07315,
+  "level": "amber",
+  "lead": "Risky",
+  "sentence": "there's only $3.7k in the pool.",
+  "price": 0.00011249546151752473,
+  "liquidity": 3698.3164,
+  "later": {
+   "at": "2026-12-10T17:08:08.902Z",
+   "price": 0.0001371737246152311,
+   "liquidity": 4155.5902,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "DxgT78Q1UNmqSqZmpiBV4HGNvqJ8ytkc2SNvRW4Vpump",
+  "name": "makemerich",
+  "pool": "5ABT6oa7MgAdZqWHaSuuQytoLtAU6pg1NYSjgxf5jTu1",
+  "at": "2026-12-10T16:04:16.876Z",
+  "ageMin": 2.1146,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "the price is already down 85%, and there's only $271 in the pool.",
+  "price": 1.195814134351541e-7,
+  "liquidity": 271.0192,
+  "later": {
+   "at": "2026-12-10T17:08:09.389Z",
+   "price": 3.6955780330811364e-8,
+   "liquidity": 28.7741,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "2q34VixgP3GiaKDwwuvP4qCeMWiynfPzskEn8g5kb6LP",
+  "name": "Dug",
+  "pool": "7JvmG8HvjoYTs3ysjU8jbWePU8DpUNG1DoUVXKah6NYZ",
+  "at": "2026-12-10T16:04:17.377Z",
+  "ageMin": 2.1562833333333336,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.5k in the pool, and it's only 2 minutes old.",
+  "price": 0.000001903910671629956,
+  "liquidity": 1500.9343,
+  "later": {
+   "at": "2026-12-10T17:08:10.081Z",
+   "price": 0.000001777756493117274,
+   "liquidity": 1414.0237,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "CDLbALZJiC71Huk91xU1rVVfGJp8RmcoHrbVN6bCpump",
+  "name": "bbCоin",
+  "pool": "5GexpyEzaS1sBNpRBJnjsNYy4JVYoShaxqVyHN8qymNh",
+  "at": "2026-12-10T16:04:18.581Z",
+  "ageMin": 4.343016666666666,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $2.7k in the pool, and the price is already down 30%.",
+  "price": 0.00000343925538708994,
+  "liquidity": 2715.9319,
+  "later": {
+   "at": "2026-12-10T17:08:10.687Z",
+   "price": 0.0000031371627648350574,
+   "liquidity": 2612.206,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "BZsFQCXbeSL86vzCXWXasuG6ZsvMtTgGyF7vct33pump",
+  "name": "QPILLY",
+  "pool": "GCGyVmHsuySSyoqtwHKeG4mSvtRsrvtYEzGRVZ8rcLrF",
+  "at": "2026-12-10T16:04:19.050Z",
+  "ageMin": 4.3675,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "there's only $528 in the pool, and just 3 wallets made all 22 trades.",
+  "price": 0.0000010526445200578899,
+  "liquidity": 527.785,
+  "later": {
+   "at": "2026-12-10T17:08:11.155Z",
+   "price": 0.0000010526445200578899,
+   "liquidity": 531.1246,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "8BLA1gBxQJGp74d7YF5GbVrD63raRh54bGJpZ71Dpump",
+  "name": "Baby Solana",
+  "pool": "J5RsSz9RBW8zpcEbJGBgjkEspqJUQH2epPStmW2sdivr",
+  "at": "2026-12-10T16:04:19.535Z",
+  "ageMin": 4.39225,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.3k in the pool, and it's only 4 minutes old.",
+  "price": 0.0000016552815741287978,
+  "liquidity": 1312.80381644155,
+  "later": {
+   "at": "2026-12-10T17:08:11.656Z",
+   "price": 0.0000012462857553157717,
+   "liquidity": 1321.6027,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "AZtntpeaApqSZoW94cgeBcsxC9aSjYuNSGLzYeZqpump",
+  "name": "67%",
+  "pool": "9CBBTPeWFUequTdX3i5iN6YA8HmUHumgmi2TWsoA7GG9",
+  "at": "2026-12-10T16:04:20.119Z",
+  "ageMin": 4.401983333333333,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "there's only $867 in the pool, and just 3 wallets made all 19 trades.",
+  "price": 0.0000013078583431692528,
+  "liquidity": 866.5902,
+  "later": {
+   "at": "2026-12-10T17:08:12.361Z",
+   "price": 0.0000013078583431692528,
+   "liquidity": 1031.2379,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "BRyxtR2DDMuM8LBVHKdVWXZ7sASHDS1KepLsFsVtpump",
+  "name": "Crazy Christmas Rough",
+  "pool": "4pAqpNGqXdkXLmPZ2u8134wbxLPFxMjEWLbRPNg1FNNt",
+  "at": "2026-12-10T16:04:20.611Z",
+  "ageMin": 4.42685,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "the price is already down 94%, and there's only $97 in the pool.",
+  "price": 1.003553834862565e-7,
+  "liquidity": 97.0582,
+  "later": {
+   "at": "2026-12-10T17:08:12.834Z",
+   "price": 1.003553834862565e-7,
+   "liquidity": 80.646,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "DCspYjMkKpx77w2G62JW3WCZqdiuqWSjNH2KP9kQpump",
+  "name": "trench life",
+  "pool": "DxnkhBvE7wxfpk47xgAhUQ4D2sAccf3xHsQxP5wMKjhE",
+  "at": "2026-12-10T16:04:21.171Z",
+  "ageMin": 4.45285,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.3k in the pool, and it's only 4 minutes old.",
+  "price": 0.0000016788566875346964,
+  "liquidity": 1331.6865,
+  "later": {
+   "at": "2026-12-10T17:08:13.335Z",
+   "price": 0.0000016586117495059472,
+   "liquidity": 1320.4425,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "DP9R3F85pCHWqa72GECgF1wn3hTMvn25EVgak8Lepump",
+  "name": "Bibicоin",
+  "pool": "CMgtojaiugMACtekjwgcmQsaqeKfj4Yrnfz8txJ1vtEo",
+  "at": "2026-12-10T16:04:21.688Z",
+  "ageMin": 4.4948,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.3k in the pool, and it's only 4 minutes old.",
+  "price": 0.000001657894180097384,
+  "liquidity": 1315.4384,
+  "later": {
+   "at": "2026-12-10T17:08:13.794Z",
+   "price": 0.000001657894180097384,
+   "liquidity": 1320.6745,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "FiKMWyknrDUgAPJJGCv6zCabEkg4At4HwxPs8t1npump",
+  "name": "MoonaLisa",
+  "pool": "351NTpb1CTJjGW49EEhtZrZ4KSyK3CU4khxiP5aCK8Mo",
+  "at": "2026-12-10T16:04:22.222Z",
+  "ageMin": 4.5370333333333335,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "the price is already down 88%, and there's only $354 in the pool.",
+  "price": 2.0810183207415902e-7,
+  "liquidity": 353.7496,
+  "later": {
+   "at": "2026-12-10T17:08:14.287Z",
+   "price": 2.0602403209358687e-7,
+   "liquidity": 163.5172,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "GTMfcA1Vi4F1bCSLPZfEMiagTXukMUUyH795ftqbpump",
+  "name": "MoonChacha",
+  "pool": "Fq76vFAtagdi7cEtNbUP4sv2E58nw5fw5EoxV6zpXx5q",
+  "at": "2026-12-10T16:04:22.753Z",
+  "ageMin": 4.56255,
+  "level": "amber",
+  "lead": "Risky",
+  "sentence": "nobody can mint or freeze tokens, but just 2 wallets made all 22 trades.",
+  "price": 0.000003318603075378918,
+  "liquidity": 2048.9517,
+  "later": {
+   "at": "2026-12-10T17:08:14.764Z",
+   "price": 0.000003318603075378918,
+   "liquidity": 2061.9166,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "61bhgq53JDABcxyEJEmjLpVpcuQMDE7Qjr17TKV7pump",
+  "name": "FourStrangers",
+  "pool": "868Phin3XvhXWiRY6rBBsR8hwXy7XMcrHL7zuyhagLCY",
+  "at": "2026-12-10T16:04:23.327Z",
+  "ageMin": 4.60545,
+  "level": "amber",
+  "lead": "Risky",
+  "sentence": "nobody can mint or freeze tokens, but the price is already down 53%.",
+  "price": 0.0000016941706242119719,
+  "liquidity": 1405.1341,
+  "later": {
+   "at": "2026-12-10T17:08:15.257Z",
+   "price": 0.0000016941706242119719,
+   "liquidity": 1411.2629,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "XDzTwRC8tEyxCkDiBfDBK7PzLDrVBekSQdruq7wpump",
+  "name": "STARSHIP",
+  "pool": "8Cg497EKskg4HAkQrjGrjJ1tLX32MgJbmxGPtSY694bM",
+  "at": "2026-12-10T16:04:23.812Z",
+  "ageMin": 4.6302,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.3k in the pool, and it's only 4 minutes old.",
+  "price": 0.0000016527403338909308,
+  "liquidity": 1312.0353,
+  "later": {
+   "at": "2026-12-10T17:08:15.773Z",
+   "price": 0.0000016527403338909308,
+   "liquidity": 1316.308,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "BQzptsRWqTTX9mijBRdZrZbzYukoxEdpZigqwKH7LxNE",
+  "name": "AU79",
+  "pool": "AkGPcV2T8vy5JLoQXo7uepJpubjHNkxzoWrLBmwKBqYF",
+  "at": "2026-12-10T16:04:24.326Z",
+  "ageMin": 4.638766666666666,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "the price is already down 100%, and liquidity is thin ($21k).",
+  "price": 2.135873555274634e-9,
+  "liquidity": 20980.949,
+  "later": {
+   "at": "2026-12-10T17:08:16.249Z",
+   "price": 2.135873555274634e-9,
+   "liquidity": 0.000120622037971786,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "9AG2r5UvtKDxLMY9AcaFZGNrzhUKJDnVGpSRNKRrpump",
+  "name": "The Nietzschean Trader",
+  "pool": "7c4zF1U8q4dnXyzD74tDkVz3SmJDJxELgd7A64sqda22",
+  "at": "2026-12-10T16:04:24.775Z",
+  "ageMin": 4.662916666666667,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.7k in the pool, and it's only 4 minutes old.",
+  "price": 0.0000016605353639281506,
+  "liquidity": 1687.6349,
+  "later": {
+   "at": "2026-12-10T17:08:16.733Z",
+   "price": 0.0000016605353639281506,
+   "liquidity": 1698.3135,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "FFfqA6fRi4bpZojbsKeE51v9H18AQVSwqiwJ1waxKnxg",
+  "name": "USELESS COIN",
+  "pool": "DjVSqcZEmE4BQJ8d7rno4rmP1waPmKh5eFsjx8R4fjE5",
+  "at": "2026-12-10T16:04:25.341Z",
+  "ageMin": 4.6723333333333334,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "there's only $38 in the pool, and the price is already down 76%.",
+  "price": 1.9854608572101573e-8,
+  "liquidity": 37.9244,
+  "later": {
+   "at": "2026-12-10T17:08:17.225Z",
+   "price": 1.9854608572101573e-8,
+   "liquidity": 35.7531,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "4UraVyc5mzc7AZoyYnM8r31yQ79rPbbwBm8FsuYSpump",
+  "name": "goat coin",
+  "pool": "Gfj1QqCcBFX4mtbuechBXyd9ENP16bV5oJ6BWSFjqdcn",
+  "at": "2026-12-10T16:06:56.695Z",
+  "ageMin": 1.5115833333333333,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "the price is already down 100%, and there's only $7 in the pool.",
+  "price": 7.111122105355236e-9,
+  "liquidity": 7.4905,
+  "later": {
+   "at": "2026-12-10T17:08:18.013Z",
+   "price": 7.111122105355236e-9,
+   "liquidity": 7.5208,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "6riuHaEWs7FyCQFGSKgDvdmZcCTEegmZcNGGR2ACpump",
+  "name": "Kitler",
+  "pool": "GEZ1wV8ttu79YR6fm9FmnqFfAYvMby8c8nbagEzzJLBF",
+  "at": "2026-12-10T16:06:56.969Z",
+  "ageMin": 1.5328166666666667,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $2.3k in the pool, and it's only 1 minute old.",
+  "price": 0.000003151468617316347,
+  "liquidity": 2275.3148,
+  "later": {
+   "at": "2026-12-10T17:08:18.521Z",
+   "price": 0.0000016768221627773405,
+   "liquidity": 1331.4476,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "6uQDkNQH9fzSp6LHxTfMfCYD75gkZ81HP3yeuEDy5ZjM",
+  "name": "Joined Pois Worldwide",
+  "pool": "7qkWv1pvQaGZvZcxRg4PgWNhCFJkQrtt3yx3qEjjLpEr",
+  "at": "2026-12-10T16:06:57.524Z",
+  "ageMin": 1.5754,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.2k in the pool, and it's only 1 minute old.",
+  "price": 0.0000015498951978617212,
+  "liquidity": 1229.22188142413,
+  "later": {
+   "at": "2026-12-10T17:08:18.977Z",
+   "price": 0.0000015498951978617212,
+   "liquidity": 1234.9175,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "CQQfpm3qZVSBSnwXK5DsDmogLDVp1e2XzHE272w1pump",
+  "name": "Close Crazed Randoms",
+  "pool": "5RR6NFfvPxQrDdg9V8jdS5kvn94fnH1uZgxb3KZeYBbZ",
+  "at": "2026-12-10T16:06:58.060Z",
+  "ageMin": 1.6176666666666666,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "the price is already down 93%, and there's only $89 in the pool.",
+  "price": 1.1755494370679592e-7,
+  "liquidity": 88.5816,
+  "later": {
+   "at": "2026-12-10T17:08:19.475Z",
+   "price": 1.168589329483121e-7,
+   "liquidity": 88.182,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "6CibmJaHgNEzvyHA5BdibLBADyMx3hAKF9aCMSV4pump",
+  "name": "La Misery",
+  "pool": "28ZnqAMfvT5mRekUhjF5vbAZ4XJBW8oGzikL6cTJqZst",
+  "at": "2026-12-10T16:06:58.340Z",
+  "ageMin": 1.639,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.2k in the pool, and it's only 1 minute old.",
+  "price": 0.000001599661223938811,
+  "liquidity": 1219.9348,
+  "later": {
+   "at": "2026-12-10T17:08:20.112Z",
+   "price": 0.000001599661223938811,
+   "liquidity": 1270.3496,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "5zsHhHhy6h8dbFuYCr1NbrWZGzunxaMWLHqFuM5WPpq",
+  "name": "Quantum Bull Coin",
+  "pool": "HKFjKdtMUNGTmToegXGJiBJBWr4V1jGXwwLSHtbrTtzs",
+  "at": "2026-12-10T16:06:58.608Z",
+  "ageMin": 1.6768,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "the developer holds 100% of it, and it's only 1 minute old.",
+  "price": 0.000039248245032349934,
+  "liquidity": 70828.3867,
+  "later": {
+   "at": "2026-12-10T17:08:20.597Z",
+   "price": 0.0000612005968716063,
+   "liquidity": 103913.4848,
+   "traders": 65
+  }
+ },
+ {
+  "mint": "DWMaqVtHBuev5BWZUUiFhQjw8XBSYQJmfXrH349ppump",
+  "name": "Official Michael Saylor",
+  "pool": "9Ph2C3kbeZGV7gky7YNwXrRtwfCRGhGn5ux2rFuAefXZ",
+  "at": "2026-12-10T16:06:59.144Z",
+  "ageMin": 1.7024,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $2.5k in the pool, and it's only 1 minute old.",
+  "price": 0.0000032823064761019723,
+  "liquidity": 2486.423,
+  "later": {
+   "at": "2026-12-10T17:08:21.162Z",
+   "price": 0.0000030773585709525447,
+   "liquidity": 2555.7703,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "BchJ5PsrrDgLpfhFfXKRC7dJ3ero1iBpy6iguTyHyiLN",
+  "name": "Jewcoin",
+  "pool": "5PSumDtMrmyoTkvaqWUEx68XUYMLb23jDSgn4bTSDMWx",
+  "at": "2026-12-10T16:06:59.633Z",
+  "ageMin": 1.7272166666666666,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.5k in the pool, and it's only 1 minute old.",
+  "price": 0.0000017844272150988472,
+  "liquidity": 1455.4972,
+  "later": {
+   "at": "2026-12-10T17:08:21.835Z",
+   "price": 0.000001661944016619048,
+   "liquidity": 1322.7131,
+   "traders": 2
+  }
+ },
+ {
+  "mint": "GSJBTZkAgnjFuh58meGDkqrE1NtpZVRfqUsDXtUHpump",
+  "name": "FlyingSaylorRocket",
+  "pool": "CnbyH1ViZ6VUfFJyzVu3d7VUE3KcHd2GS8f1tA5HXh7m",
+  "at": "2026-12-10T16:07:00.205Z",
+  "ageMin": 1.7700666666666667,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $2.4k in the pool, and the price is already down 35%.",
+  "price": 0.0000030769689214951536,
+  "liquidity": 2442.4711,
+  "later": {
+   "at": "2026-12-10T17:08:22.305Z",
+   "price": 0.0000030653910872090933,
+   "liquidity": 2434.0181,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "GfbE55eVpyaiV89tccsAK13gQE2qk3wT8zYinsd9pump",
+  "name": "Haaland Hair",
+  "pool": "12aVMBTLgKJwC8rrmD3tBbdzZkFwdGV8rZb7fABYArVS",
+  "at": "2026-12-10T16:07:00.711Z",
+  "ageMin": 1.86185,
+  "level": "amber",
+  "lead": "Risky",
+  "sentence": "nobody can mint or freeze tokens, but just 2 wallets made all 15 trades.",
+  "price": 0.000003352611450742675,
+  "liquidity": 1085.0892,
+  "later": {
+   "at": "2026-12-10T17:08:22.879Z",
+   "price": 0.000003352611450742675,
+   "liquidity": 2628.8481,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "3RE7HRVR3rQL183byfWGAWxxQMizgv7SqhLtiSdfpump",
+  "name": "NOVA",
+  "pool": "6ci23RpsMTMq3o2MzfVydvcvgtnr1W8X5NMZnwKUWERd",
+  "at": "2026-12-10T16:07:01.222Z",
+  "ageMin": 1.8870333333333333,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.7k in the pool, and it's only 1 minute old.",
+  "price": 0.00000218289607987487,
+  "liquidity": 1693.5358,
+  "later": {
+   "at": "2026-12-10T17:08:23.408Z",
+   "price": 0.0000017953005480648809,
+   "liquidity": 1424.9383,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "Hff6FBGWYYvLAH6Sd5vYM2gFbiRvKTTtiwBRc6Wpump",
+  "name": "Feral Specter",
+  "pool": "CMtyMjcgu19Bk49nPEWDjL84WFVJqRN8SSeKpu5rU2vJ",
+  "at": "2026-12-10T16:07:01.728Z",
+  "ageMin": 1.9121333333333332,
+  "level": "amber",
+  "lead": "Risky",
+  "sentence": "nobody can mint or freeze tokens, but just 3 wallets made all 21 trades.",
+  "price": 0.00000348940361482109,
+  "liquidity": 2748.3578,
+  "later": {
+   "at": "2026-12-10T17:08:24.184Z",
+   "price": 0.00000348940361482109,
+   "liquidity": 2763.7995,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "7nmdwKkFKjNEz5vxTvnty2UScSmR92gXnHiCuNZGo9wD",
+  "name": "BIBI",
+  "pool": "EVWtAUVBiHziZ8oRx1nAfRc3Bhue65pwwXFaC9UUCFCP",
+  "at": "2026-12-10T16:07:02.467Z",
+  "ageMin": 1.92445,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "there's no money left in the pool, and it's only 1 minute old.",
+  "price": 0.000036611563341541315,
+  "liquidity": 0.2075,
+  "later": {
+   "at": "2026-12-10T17:08:24.673Z",
+   "price": 0.00014259222463099122,
+   "liquidity": 0.1187,
+   "traders": 1
+  }
+ },
+ {
+  "mint": "14MTA4bZ8YMSEJ2p4PG4XJ6RjkvWZW782PLY9hn2pump",
+  "name": "Jewcoin",
+  "pool": "HBtzfZzz7HExq2YjYgmnXsr35YM1mZyzAradhCuK81V1",
+  "at": "2026-12-10T16:07:03.041Z",
+  "ageMin": 1.9506666666666668,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.4k in the pool, and it's only 1 minute old.",
+  "price": 0.0000017930658383416071,
+  "liquidity": 1421.1279,
+  "later": {
+   "at": "2026-12-10T17:08:25.234Z",
+   "price": 0.000001762355828186824,
+   "liquidity": 1402.5336,
+   "traders": 3
+  }
+ },
+ {
+  "mint": "43KFkYipRbSv5P5gwwVD8rRDSNvxuM9Mozut3KM4pump",
+  "name": "Supercycle Quantum Dog",
+  "pool": "7z9Qw17jnDK96fr1yMCYTGwQNEwWV5FZc48hLejeu85A",
+  "at": "2026-12-10T16:07:03.582Z",
+  "ageMin": 1.9597,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.7k in the pool, and it's only 1 minute old.",
+  "price": 0.0000025967868312405536,
+  "liquidity": 1671.888,
+  "later": {
+   "at": "2026-12-10T17:08:25.712Z",
+   "price": 0.0000016575064617704388,
+   "liquidity": 1319.5083,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "4ZmRVKcoXV6BF3sdNq4XyEJGSFZ51WyG7PPV7xoXMFwA",
+  "name": "Israel Must Win",
+  "pool": "C1gM5tdGDAbDycFVmUXoy7NtvvCahJeUT7mGik2UTJ1q",
+  "at": "2026-12-10T16:07:04.107Z",
+  "ageMin": 2.0017833333333335,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.5k in the pool, and the developer still holds 17%.",
+  "price": 0.0000016721388313994616,
+  "liquidity": 1479.768,
+  "later": {
+   "at": "2026-12-10T17:08:26.244Z",
+   "price": 0.0000016721388313994616,
+   "liquidity": 1331.5273,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "AvJxyinpp8cDFoXYnEcf8vGWiYk6DvxDsyXChUmSpump",
+  "name": "togi Coin",
+  "pool": "HMPE7EgS1DW7FadbfaB4hy2VQSsWMt2h6CSvK3g4Udig",
+  "at": "2026-12-10T16:07:04.636Z",
+  "ageMin": 2.0272666666666668,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "the price is already down 82%, and there's only $235 in the pool.",
+  "price": 2.9921127524745904e-7,
+  "liquidity": 235.1897,
+  "later": {
+   "at": "2026-12-10T17:08:26.724Z",
+   "price": 2.9921127524745904e-7,
+   "liquidity": 236.2438,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "26i4c7vkZQA2kpBssyXJzGcp1jwWQZBdUcKXDdD2pump",
+  "name": "Soljack",
+  "pool": "G9nrx6BZot8H6tdR4AgmFfxbisnqp1TJ9E9p9vYbmBh9",
+  "at": "2026-12-10T16:07:05.138Z",
+  "ageMin": 2.0523,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $3.4k in the pool, and it's only 2 minutes old.",
+  "price": 0.000004350810611120664,
+  "liquidity": 3427.3833,
+  "later": {
+   "at": "2026-12-10T17:08:27.194Z",
+   "price": 0.000004350810611120664,
+   "liquidity": 3424.6037,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "3iaPcEuB4ENjHxYWRWXGjojDXMeSugGnponQaJCXPwLG",
+  "name": "SUKICOIN",
+  "pool": "Hg1CqvZNyMdp4psFvUs22Cm29HjxJrrv9kFh7cNro4y6",
+  "at": "2026-12-10T16:07:06.208Z",
+  "ageMin": 3.9868,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "liquidity is thin ($23k), and it's only 3 minutes old.",
+  "price": 0.000014227851136176553,
+  "liquidity": 23129.3087,
+  "later": {
+   "at": "2026-12-10T17:08:28.083Z",
+   "price": 3.779203200411438e-7,
+   "liquidity": 10.2049,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "HRejEs5c1qG3cf16Ly2BY1frHWjTUiwYoFu8C3q1pump",
+  "name": "moon",
+  "pool": "DCwv5cZX5Ag6SVHTwUzq3ZLcxEEkxnNh7XcQevFFmWmR",
+  "at": "2026-12-10T16:07:06.711Z",
+  "ageMin": 3.9951833333333333,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "the price is already down 99%, and there's only $15 in the pool.",
+  "price": 2.0088378860061223e-8,
+  "liquidity": 15.031,
+  "later": {
+   "at": "2026-12-10T17:08:28.581Z",
+   "price": 2.008132039002129e-8,
+   "liquidity": 15.0313,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "AnuMrKGygDnzQ8Zkkm4Frd8c51mRp3BEEZGrKQy3wRYr",
+  "name": "AU79",
+  "pool": "HAptq5pd45ScoEx7uCmJPATMsWYM3P9rwuZmb22Hqwxk",
+  "at": "2026-12-10T16:07:07.194Z",
+  "ageMin": 4.036566666666666,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "liquidity is thin ($21k), and it's only 4 minutes old.",
+  "price": 4.096577885725219e-8,
+  "liquidity": 20972.7045,
+  "later": {
+   "at": "2026-12-10T17:08:29.273Z",
+   "price": 4.096577885725219e-8,
+   "liquidity": 20995.4962,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "Co1xs9sJ2Bfv7t9vYNKHWGXavXg3SU9KH46yQcsXpump",
+  "name": "uinhim",
+  "pool": "7XqWuY1ichR9tqyjkc5vp5Yn4hGQnJ5aRS6ayWuN7zyB",
+  "at": "2026-12-10T16:07:07.732Z",
+  "ageMin": 4.045533333333333,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "there's only $428 in the pool, and the price is already down 68%.",
+  "price": 5.353619978794157e-7,
+  "liquidity": 428.3432,
+  "later": {
+   "at": "2026-12-10T17:08:29.746Z",
+   "price": 5.353619978794157e-7,
+   "liquidity": 429.6163,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "A9xhvUHmAdiMkt9gsRyhg5mQaNQRbWVa9w7qdcfupump",
+  "name": "CRYPTOMAXXING",
+  "pool": "AuYpRPQgiwHVpuYsVEXkFdzKmaWS857pxmmKYdBN6Ftc",
+  "at": "2026-12-10T16:07:08.256Z",
+  "ageMin": 4.0709333333333335,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $2.1k in the pool, and it's only 4 minutes old.",
+  "price": 0.000002859513531671315,
+  "liquidity": 2149.8538,
+  "later": {
+   "at": "2026-12-10T17:08:30.217Z",
+   "price": 0.000002859513531671315,
+   "liquidity": 2152.5458,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "B6cHjKiAt2m5dcCvNZEzBWqpr2CY1HYoBp6TkfvcEMS7",
+  "name": "Bibicоin",
+  "pool": "Byvq1MffKdLXigxACJKPa6UhRrRrXzm4ENE9ojNhn8Cp",
+  "at": "2026-12-10T16:07:08.973Z",
+  "ageMin": 4.116216666666666,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "it's only 4 minutes old.",
+  "price": 0.00001714451084270264,
+  "liquidity": 26046.6166,
+  "later": {
+   "at": "2026-12-10T17:08:30.705Z",
+   "price": 0.000017672632737702927,
+   "liquidity": 0.0000476554664418574,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "A3rdk3x9W8LHkPqTobCsmniWdQ1zz1yDqzRwmMBppump",
+  "name": "The Nestlé Hack",
+  "pool": "BBcLiCwWpCMccyZHabgYLzq5Fb9kCww4HLHVE1HGujXv",
+  "at": "2026-12-10T16:07:09.485Z",
+  "ageMin": 4.141416666666666,
+  "level": "amber",
+  "lead": "Risky",
+  "sentence": "there's only $732 in the pool.",
+  "price": 9.229689381904001e-7,
+  "liquidity": 732.0317,
+  "later": {
+   "at": "2026-12-10T17:08:31.179Z",
+   "price": 9.229689381904001e-7,
+   "liquidity": 733.8408,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "5Rhdtkry3PdsiHq2tysvfGY4XfQX3siDw2Co7rabpump",
+  "name": "SATINU",
+  "pool": "9MxFr8pmfzTMixbgi7aC9whpUGhR3wGT3LooXE6C8S4b",
+  "at": "2026-12-10T16:07:09.964Z",
+  "ageMin": 4.1494,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "there's only $896 in the pool, and just 3 wallets made all 80 trades.",
+  "price": 0.0000011716985716650347,
+  "liquidity": 896.2797,
+  "later": {
+   "at": "2026-12-10T17:08:31.842Z",
+   "price": 0.0000011716985716650347,
+   "liquidity": 897.6005,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "6L7GGCH8JKF3GnjNVfMqaMM8HgsJQqMTwmU6kF8spump",
+  "name": "BIBI",
+  "pool": "BST3au1JXkDHWLVCD53rNS7HNz7cgLSWoUhkLHtARqtr",
+  "at": "2026-12-10T16:07:10.433Z",
+  "ageMin": 4.173883333333333,
+  "level": "amber",
+  "lead": "Risky",
+  "sentence": "nobody can mint or freeze tokens, but the developer holds 27% of it.",
+  "price": 0.000036042542239196765,
+  "liquidity": 9634.4554,
+  "later": {
+   "at": "2026-12-10T17:08:32.374Z",
+   "price": 0.0000018191624662263976,
+   "liquidity": 5588.3311,
+   "traders": 792
+  }
+ },
+ {
+  "mint": "APt9T2oTm3snnvpt6awU1Gb776QnKh11xZWNsLVuKqTV",
+  "name": "Pumpmas",
+  "pool": "9MDcw2DPDcj437dfkhnYWPVmDqxXn1XjJA8pVPGkRpcb",
+  "at": "2026-12-10T16:07:10.951Z",
+  "ageMin": 4.21585,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "there's no money left in the pool, and the developer holds 100% of it.",
+  "price": 4.311854897501311e-9,
+  "liquidity": 0.0296,
+  "later": {
+   "at": "2026-12-10T17:08:32.864Z",
+   "price": 1.2359212321479098e-8,
+   "liquidity": 0.0297,
+   "traders": 1
+  }
+ },
+ {
+  "mint": "2ASHxJAZSTFkyRYPT4Bc3sNf9FZBBWjtEm6Ktz77za17",
+  "name": "TwoStrangers",
+  "pool": "6thixJY8ECHVEjz5CHy8wiu6rXyQeNg55vaQ6CwCwhHx",
+  "at": "2026-12-10T16:07:11.430Z",
+  "ageMin": 4.223833333333333,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "there's only $7 in the pool, and the developer still holds 10%.",
+  "price": 4.03302123081567e-9,
+  "liquidity": 7.1435,
+  "later": {
+   "at": "2026-12-10T17:08:33.347Z",
+   "price": 0.01690412043331709,
+   "liquidity": 0.0119,
+   "traders": 1
+  }
+ },
+ {
+  "mint": "E2SU88k9TVmYgpzLTJJPhhkkgE52D9HC787vH4u4pump",
+  "name": "FarmTown",
+  "pool": "4hxBX5ibM9SD9nqDRAiUHgFmkSdZtjJTGgBTLt8bCAhy",
+  "at": "2026-12-10T16:07:11.898Z",
+  "ageMin": 4.231633333333333,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.3k in the pool, and it's only 4 minutes old.",
+  "price": 0.0000016734636625828305,
+  "liquidity": 1327.9915,
+  "later": {
+   "at": "2026-12-10T17:08:33.817Z",
+   "price": 0.0000016734636625828305,
+   "liquidity": 1329.6568,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "HKdSjAzGEjUBGvCj2bJbEtWaGm1o6J15wJpfaPb8pump",
+  "name": "Quantum-Proof Money",
+  "pool": "2HtMVMXRL5NYouVJ5rB1z6tV1CY6E2MbESJ1xWt1bxeG",
+  "at": "2026-12-10T16:07:12.367Z",
+  "ageMin": 4.23945,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $2.5k in the pool, and it's only 4 minutes old.",
+  "price": 0.0000031050427944294054,
+  "liquidity": 2461.6357,
+  "later": {
+   "at": "2026-12-10T17:08:34.285Z",
+   "price": 0.0000031050427944294054,
+   "liquidity": 2468.9521,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "Ho9PtPr8qpfWUdPbfCwmbw5GS11kFRDCSndsu7SW7eyC",
+  "name": "Digital Shekel",
+  "pool": "2S6n8psQ2cWaV2VwCc1Wph2PLDB9Auwm6yVFVF8zrdyq",
+  "at": "2026-12-10T16:07:12.831Z",
+  "ageMin": 4.26385,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "it's only 4 minutes old.",
+  "price": 0.000015026094050112799,
+  "liquidity": 26849.4464,
+  "later": {
+   "at": "2026-12-10T17:08:34.788Z",
+   "price": 0.000016263456449534433,
+   "liquidity": 0.0000718784809691624,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "D44ajuqFiNNPd1KUhLVwgEcrgeQbR6AKBRJ2Yp6Spump",
+  "name": "MoonaLisa",
+  "pool": "5SL7qKp1t2kKQyDdPcoN5Cnd87QPFA7JVaMVYdUbKU3N",
+  "at": "2026-12-10T16:07:13.315Z",
+  "ageMin": 4.271916666666667,
+  "level": "red",
+  "lead": "Don't touch",
+  "sentence": "the price is already down 86%, and there's only $217 in the pool.",
+  "price": 2.334351748416478e-7,
+  "liquidity": 216.9375,
+  "later": {
+   "at": "2026-12-10T17:08:35.318Z",
+   "price": 2.334351748416478e-7,
+   "liquidity": 217.6221,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "3wEUk2Hbww3iK7z577MmCZJmKe3pqRXP5DwxJqwHETCH",
+  "name": "Quantum-Proof Money",
+  "pool": "FwxvBh9NpboTpvWrWRLBvjoTPP6vu8uGQ7doZEVMv9hc",
+  "at": "2026-12-10T16:07:13.819Z",
+  "ageMin": 4.296983333333333,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $2.6k in the pool, and it's only 4 minutes old.",
+  "price": 0.0000033334844665005614,
+  "liquidity": 2637.9378,
+  "later": {
+   "at": "2026-12-10T17:08:35.808Z",
+   "price": 0.000003112950414960064,
+   "liquidity": 2473.3392,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "DSaTX4sbUXKoWonVEpxwqJk8MwGdZjWXZ1aBhCm5pump",
+  "name": "Haaland Hair",
+  "pool": "miANcuR7JGrbDTmjrHeTjMWwjuVPmRB42qQcStCqTcK",
+  "at": "2026-12-10T16:07:14.302Z",
+  "ageMin": 4.305033333333333,
+  "level": "amber",
+  "lead": "Risky",
+  "sentence": "nobody can mint or freeze tokens, but just 3 wallets made all 23 trades.",
+  "price": 0.000008878211598264118,
+  "liquidity": 8357.2737,
+  "later": {
+   "at": "2026-12-10T17:08:36.300Z",
+   "price": 0.000008878211598264118,
+   "liquidity": 8383.6444,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "UBPY2XvKgavizZJ9x29EA6Tvve95xYbKfnHUP9dpump",
+  "name": "Quantum-Proof Money",
+  "pool": "H7wAjX8kThGDyJTgfRqp8RQCtCkKoSN82KfWwtAdRwcV",
+  "at": "2026-12-10T16:07:14.789Z",
+  "ageMin": 4.379816666666667,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $2.5k in the pool, and it's only 4 minutes old.",
+  "price": 0.0000033959934780421577,
+  "liquidity": 2522.8444,
+  "later": {
+   "at": "2026-12-10T17:08:36.777Z",
+   "price": 0.0000031671700034993404,
+   "liquidity": 2515.5956,
+   "traders": 0
+  }
+ },
+ {
+  "mint": "YH52ix7LcVFFtqSfi8YvudUmc2fz8TAbiyVNwawpump",
+  "name": "STARSHIP",
+  "pool": "9iYKAfKKw8dnfZE7GPs5vsE3GhBR6kaPD3ogGgzLquE8",
+  "at": "2026-12-10T16:07:15.259Z",
+  "ageMin": 4.38765,
+  "level": "amber",
+  "lead": "Too early to tell",
+  "sentence": "there's only $1.3k in the pool, and it's only 4 minutes old.",
+  "price": 0.00000165397823794146,
+  "liquidity": 1313.2527,
+  "later": {
+   "at": "2026-12-10T17:08:37.248Z",
+   "price": 0.00000165397823794146,
+   "liquidity": 1316.5192,
+   "traders": 0
+  }
+ }
+]

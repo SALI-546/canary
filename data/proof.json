@@ -1,0 +1,960 @@
+{
+ "agreement": {
+  "total": 122,
+  "levels": [
+   {
+    "name": "green",
+    "total": 11,
+    "full": 11,
+    "part": 0,
+    "bad": 0,
+    "none": 0
+   },
+   {
+    "name": "amber",
+    "total": 64,
+    "full": 52,
+    "part": 4,
+    "bad": 0,
+    "none": 8
+   },
+   {
+    "name": "red",
+    "total": 47,
+    "full": 18,
+    "part": 4,
+    "bad": 14,
+    "none": 11
+   }
+  ]
+ },
+ "from": "2026-12-10T16:41:36.448Z",
+ "to": "2026-12-10T16:55:01.754Z",
+ "sampled": 127,
+ "left": 5,
+ "groups": {
+  "100": [
+   {
+    "name": "minutes old",
+    "total": 36,
+    "full": 19,
+    "part": 3,
+    "bad": 0,
+    "none": 14
+   },
+   {
+    "name": "under $1k",
+    "total": 14,
+    "full": 0,
+    "part": 0,
+    "bad": 13,
+    "none": 1
+   },
+   {
+    "name": "$1k to $10k",
+    "total": 22,
+    "full": 14,
+    "part": 4,
+    "bad": 0,
+    "none": 4
+   },
+   {
+    "name": "$10k to $100k",
+    "total": 13,
+    "full": 11,
+    "part": 1,
+    "bad": 1,
+    "none": 0
+   },
+   {
+    "name": "over $100k",
+    "total": 37,
+    "full": 37,
+    "part": 0,
+    "bad": 0,
+    "none": 0
+   }
+  ],
+  "1000": [
+   {
+    "name": "minutes old",
+    "total": 7,
+    "full": 0,
+    "part": 3,
+    "bad": 0,
+    "none": 4
+   },
+   {
+    "name": "under $1k",
+    "total": 12,
+    "full": 0,
+    "part": 0,
+    "bad": 11,
+    "none": 1
+   },
+   {
+    "name": "$1k to $10k",
+    "total": 2,
+    "full": 0,
+    "part": 2,
+    "bad": 0,
+    "none": 0
+   },
+   {
+    "name": "$10k to $100k",
+    "total": 13,
+    "full": 10,
+    "part": 2,
+    "bad": 1,
+    "none": 0
+   },
+   {
+    "name": "over $100k",
+    "total": 37,
+    "full": 37,
+    "part": 0,
+    "bad": 0,
+    "none": 0
+   }
+  ]
+ },
+ "sims": {
+  "total": 73,
+  "exact": 71,
+  "misses": [
+   {
+    "name": "YHCTE",
+    "mint": "DPMfWCdn5LSP16jE7LDUUKtLS13ghTLFzzqfUk2LETCH",
+    "wallet": "FXx5Kpv7a2xSc8hsrfqdBGRbBSmy4iZCxvuZVZG2wAL3",
+    "slot": 479870847,
+    "listed": 99.99999999999952,
+    "quoted": 110.808891,
+    "executed": 118.45510599999989,
+    "off": 0.06900362354497247
+   },
+   {
+    "name": "Saturn",
+    "mint": "BmFyxQ3ekG1MJqcufoKRoN8e7yKPc3EF1mdvR8AEVMy2",
+    "wallet": "22rHN72cNfHcFR8T3EHYUcQiF9ekyVgwmyKFD5FahpcD",
+    "slot": 479871278,
+    "listed": 99.99999999996689,
+    "quoted": 101.019569,
+    "executed": 103.247847,
+    "off": 0.022057884646092596
+   }
+  ],
+  "list": [
+   {
+    "name": "Cyber Security Inu",
+    "mint": "HQCDvfeknDeEK1aGLTrWHsKXkK83PbRSx7RReJYxpump",
+    "wallet": "nnnahsyRCt7MiHC4CcJkRpfMxC1pGEtWHFyrR7Tt6hr",
+    "slot": 479870807,
+    "listed": 59.92132721664271,
+    "quoted": 59.455759,
+    "executed": 59.455759,
+    "off": 0
+   },
+   {
+    "name": "the little guy",
+    "mint": "DAqviRGP1pv8FYb2Ra1LUv2rYuFkieKwAmyz29cmpump",
+    "wallet": "C5iAtFMYPZEUuttcew5QtKk7eU4kxziQptXnsx9hqht4",
+    "slot": 479871075,
+    "listed": 99.99999999999999,
+    "quoted": 95.7084,
+    "executed": 95.7084,
+    "off": 0
+   },
+   {
+    "name": "CASH",
+    "mint": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+    "wallet": "5ctgA1VehGMzfqAe1LrhtJ235ubdGpGSbTgxtyT1hgZ5",
+    "slot": 479871475,
+    "listed": 97.032781813261,
+    "quoted": 96.998467,
+    "executed": 96.998467,
+    "off": 0
+   },
+   {
+    "name": "Jupiter USD",
+    "mint": "JuprjznTrTSp2UFa3ZBUFgwdAmtZCq4MQCwysN55USD",
+    "wallet": "2CGz6sPcxCnQr31vTadRMKbMbhcQ95mkmHEHZhT9S4Gr",
+    "slot": 479871852,
+    "listed": 99.99999908155964,
+    "quoted": 100.02656,
+    "executed": 100.02656,
+    "off": 0
+   },
+   {
+    "name": "PayPal USD",
+    "mint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+    "wallet": "EMuMfGyo9TCJQTtWyP4u9aaMNS6varm3i3wWH1aX7kYC",
+    "slot": 479872170,
+    "listed": 99.99999990040828,
+    "quoted": 100.024358,
+    "executed": 100.024358,
+    "off": 0
+   },
+   {
+    "name": "Global Dollar",
+    "mint": "2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH",
+    "wallet": "6H7GCfCx8JMUACbmSYZjConeJGzViPHhMvvYak5SDDBe",
+    "slot": 479871724,
+    "listed": 99.99999999219018,
+    "quoted": 99.913228,
+    "executed": 99.91322799999944,
+    "off": 5.662137425588298e-15
+   },
+   {
+    "name": "STRK",
+    "mint": "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
+    "wallet": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
+    "slot": 479873352,
+    "listed": 99.9999999999985,
+    "quoted": 99.548,
+    "executed": 99.54799999995157,
+    "off": 4.864997293907436e-13
+   },
+   {
+    "name": "Take-Two Interactive Software - Backpack Securities",
+    "mint": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+    "wallet": "Hasda78TSaT9bjiPxDBvP4GpohFpP3TDTaJEcCYK5kyN",
+    "slot": 479873573,
+    "listed": 99.99991736041538,
+    "quoted": 100.013669,
+    "executed": 100.0136689998908,
+    "off": 1.091793322416379e-12
+   },
+   {
+    "name": "AMC Entertainment - Backpack Securities",
+    "mint": "AMC1qwR9KhiyrQBRPrxnfo4JfMeMZqEBvt5tgTytNNoc",
+    "wallet": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
+    "slot": 479873425,
+    "listed": 99.99999999961457,
+    "quoted": 99.673789,
+    "executed": 99.67378900013864,
+    "off": 1.3908874052503961e-12
+   },
+   {
+    "name": "SP500 xStock",
+    "mint": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
+    "wallet": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
+    "slot": 479873980,
+    "listed": 99.99999363505098,
+    "quoted": 99.952546,
+    "executed": 99.95254600048065,
+    "off": 4.808820008861403e-12
+   },
+   {
+    "name": "Inumas",
+    "mint": "77pJyFrQwJodxB26j3VrWBWbgAzGHGxcJxtGQ2wLpump",
+    "wallet": "kZn2QQ2JeGJfyHZgLMPMMuKo1tT148w1MJp1qpNGEfU",
+    "slot": 479871308,
+    "listed": 99.99999999999854,
+    "quoted": 94.7846,
+    "executed": 94.78469999999999,
+    "off": 0.0000010550237061757173
+   },
+   {
+    "name": "NBC100: The Live Celebration",
+    "mint": "3uBitRinc2b7RLochsZd74z2tYR7PCQV1s3MLZfYpump",
+    "wallet": "9kw2Rtbu4FqZSotxEYGQo9YMKmvCu4Js7zGHSt7UBxSv",
+    "slot": 479870965,
+    "listed": 1.6384257404957807,
+    "quoted": 1.611551,
+    "executed": 1.611557,
+    "off": 0.000003723121390519779
+   },
+   {
+    "name": "UBF",
+    "mint": "GqnGXHfVyQWvCSEmqzAEMyHe8XdPmYJzNMxCYcqFpump",
+    "wallet": "8egwmms9RV5HN891vM9Aez2zH815TurH2Lwzw5tr7Gev",
+    "slot": 479872612,
+    "listed": 94.88431627789616,
+    "quoted": 87.644241,
+    "executed": 87.645122,
+    "off": 0.000010052001020888213
+   },
+   {
+    "name": "Zcash",
+    "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+    "wallet": "m7VmSjdSN6isudY6PVRa7GuZbG8rPBpB2X2DGHR5awz",
+    "slot": 479874166,
+    "listed": 99.99999494413544,
+    "quoted": 100.2768,
+    "executed": 100.27549999998882,
+    "off": 0.000012964115440161628
+   },
+   {
+    "name": "SpaceX xStock",
+    "mint": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+    "wallet": "h9NqgvLEW7p4RVrW8BsBtYAf8vgJELfJ3Yi5vXVUFVA",
+    "slot": 479874056,
+    "listed": 4.099937805021924,
+    "quoted": 4.121231,
+    "executed": 4.121287000000001,
+    "off": 0.000013588173048528773
+   },
+   {
+    "name": "Anthropic - Backpack Securities",
+    "mint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+    "wallet": "HCZfdVF4Z3AUU1tJSqW6uwBmX5ruGGT1bKAY4uHh3QcY",
+    "slot": 479872061,
+    "listed": 99.99995233183648,
+    "quoted": 99.993649,
+    "executed": 99.99181099998532,
+    "off": 0.0000183811675348311
+   },
+   {
+    "name": "ABR",
+    "mint": "4qsoLNAv7EwPSuGMaMqU76wyVT5Be4h7Sg2AMdF7pump",
+    "wallet": "7eRxRpSvoJRbJCkj6VT3QUsqVC86xXbbyktn4CiwjWBs",
+    "slot": 479873831,
+    "listed": 99.99999999912666,
+    "quoted": 99.5632,
+    "executed": 99.5657,
+    "off": 0.00002510967907842776
+   },
+   {
+    "name": "Jito Staked SOL",
+    "mint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+    "wallet": "E4NfLrjNTHQxKHH6GPLkRb9pGHwSi4jE1jxxf6vSDiV2",
+    "slot": 479871606,
+    "listed": 99.99999998389674,
+    "quoted": 99.985317,
+    "executed": 99.988002,
+    "off": 0.000026853942964422117
+   },
+   {
+    "name": "OFFICIAL TRUMP",
+    "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+    "wallet": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
+    "slot": 479873642,
+    "listed": 99.99999970470469,
+    "quoted": 99.7784,
+    "executed": 99.77539999969304,
+    "off": 0.00003006663072335769
+   },
+   {
+    "name": "dogwifhat",
+    "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+    "wallet": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
+    "slot": 479873606,
+    "listed": 99.99999988761135,
+    "quoted": 100.0247,
+    "executed": 100.02089999988675,
+    "off": 0.00003799061744991228
+   },
+   {
+    "name": "Shitcoin",
+    "mint": "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump",
+    "wallet": "FeRLHCwGcrW4NNYCtinZijeVmBpwCkphfMDSVRkN7jY1",
+    "slot": 479873074,
+    "listed": 99.99999999999355,
+    "quoted": 97.4938,
+    "executed": 97.4898,
+    "off": 0.000041028250001406974
+   },
+   {
+    "name": "Groktora",
+    "mint": "rNP2o76s551BTvHSKxES2EDCkFsFzNqvcJqhzzJpump",
+    "wallet": "Du4DvLCPdmJuV2EUBf2L3tKyGWpY79iMNXfvjzyrovmx",
+    "slot": 479872437,
+    "listed": 99.99999999999974,
+    "quoted": 90.471393,
+    "executed": 90.467418,
+    "off": 0.00004393654024992255
+   },
+   {
+    "name": "Layer 2 Protocol",
+    "mint": "SZicbBbwbAA7B1JThd2cS9K9Rg82U6GVKo123Nypump",
+    "wallet": "FJAqKhVeCrC97rTUfQdj57Xk1MZEczv6oLKkc8puGGYB",
+    "slot": 479872713,
+    "listed": 63.868485842354296,
+    "quoted": 58.354568,
+    "executed": 58.35184,
+    "off": 0.00004674869669152315
+   },
+   {
+    "name": "STONK",
+    "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+    "wallet": "FrhLfj81LRpMR3EwSSCGPzHmxsnoq8h628ne68vK5oMN",
+    "slot": 479873292,
+    "listed": 99.99999999995806,
+    "quoted": 100.7983,
+    "executed": 100.79349999999977,
+    "off": 0.00004761985073387098
+   },
+   {
+    "name": "Tesla xStock",
+    "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+    "wallet": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
+    "slot": 479873463,
+    "listed": 99.99999709128866,
+    "quoted": 100.161471,
+    "executed": 100.1562399994582,
+    "off": 0.00005222567609663997
+   },
+   {
+    "name": "GEP",
+    "mint": "13MxE6ATs8TvjShCXm6jaDE9dhGap8fGb2xLYExkpump",
+    "wallet": "FJAqKhVeCrC97rTUfQdj57Xk1MZEczv6oLKkc8puGGYB",
+    "slot": 479872811,
+    "listed": 64.74949862532844,
+    "quoted": 59.696381,
+    "executed": 59.693127,
+    "off": 0.000054509166979577195
+   },
+   {
+    "name": "Wrapped Ether (Wormhole)",
+    "mint": "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+    "wallet": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
+    "slot": 479874312,
+    "listed": 99.99998883260254,
+    "quoted": 100.10997,
+    "executed": 100.10424300096929,
+    "off": 0.000057207079681598216
+   },
+   {
+    "name": "United Bitcoin Fund",
+    "mint": "7ydEGFVw6HPRU6MteaHAroexy88dX3AUWDwdue8spump",
+    "wallet": "H8ioGeFfkj4FT4hPT5LPNSSdt8zgAdKCWvieusc1nbVn",
+    "slot": 479872780,
+    "listed": 59.777499303121935,
+    "quoted": 56.775603,
+    "executed": 56.778956,
+    "off": 0.000059057056602362934
+   },
+   {
+    "name": "UNITED GOLD RESERVE",
+    "mint": "CQAQvPVQVYJ5sP2bQSCRemkMMi9JzFvuw19MiexEpump",
+    "wallet": "45rCmYSLdAEcH54xrustnujh16x7vm4n2zXT5ZEjyrsn",
+    "slot": 479873870,
+    "listed": 99.99999927594514,
+    "quoted": 100.1179,
+    "executed": 100.1245,
+    "off": 0.00006592227763468905
+   },
+   {
+    "name": "Dr. Patchup",
+    "mint": "Di9nv6edxX1hPfE9vuaHBVRvhJWyhn1d4ao6vNXHrU31",
+    "wallet": "DRCXFvHDPm6pSZKWXiH4k3pPpVaMqzc3E1yPX1UQiuF1",
+    "slot": 479872747,
+    "listed": 25.095227362703255,
+    "quoted": 24.413981,
+    "executed": 24.415718,
+    "off": 0.00007114775750816094
+   },
+   {
+    "name": "AURA PURE",
+    "mint": "AURA7HMWMRn7qrDYGPaN5LcQgXcpVV16ohCEnAebpURe",
+    "wallet": "5WFmMv6BMPSqs26a5aPcSzDUpizhnoTyKx4rxeVtMsgd",
+    "slot": 479871817,
+    "listed": 99.99999999999906,
+    "quoted": 89.3132,
+    "executed": 89.3199,
+    "off": 0.00007501690679556638
+   },
+   {
+    "name": "KOPI INU",
+    "mint": "3ymhSrwMd2Q1iy4tEHAh6Xu6eD8WaodRRSEYxfbYpump",
+    "wallet": "B16FRd1YUE6Ktfxej2vxauKVnTpYjGNoSkRfjdMntaap",
+    "slot": 479872577,
+    "listed": 9.00891662997762,
+    "quoted": 8.650309,
+    "executed": 8.649466,
+    "off": 0.00009745316612386201
+   },
+   {
+    "name": "Wrapped BTC (Wormhole)",
+    "mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+    "wallet": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
+    "slot": 479871543,
+    "listed": 99.99961167570108,
+    "quoted": 99.983439,
+    "executed": 99.9937340002507,
+    "off": 0.00010296705488088698
+   },
+   {
+    "name": "The Fold",
+    "mint": "7egTJXPHWMFRwiNF9SNxvDdxhH6VnSMHPh11yYqzditj",
+    "wallet": "GFCvUafwZFAxL3YwEwCgtcLnZ5W5oPXxZkstqUiHDQko",
+    "slot": 479873716,
+    "listed": 99.99999999977557,
+    "quoted": 99.622401,
+    "executed": 99.611781,
+    "off": 0.00010660253008765164
+   },
+   {
+    "name": "UNITED GOLD RESERVE",
+    "mint": "Ry6JNmyUZ4BehgEg64iGkVJjww4mmWuUXHFAdegpump",
+    "wallet": "FezuKeVLDjvUhY8KRtWKGA2r3eQox1YoLf9PkAavyriR",
+    "slot": 479874094,
+    "listed": 99.999999983597,
+    "quoted": 99.208944,
+    "executed": 99.198304,
+    "off": 0.00010724839486253579
+   },
+   {
+    "name": "OKX Wrapped BTC",
+    "mint": "CtzPWv73Sn1dMGVU3ZtLv9yWSyUAanBni19YWDaznnkn",
+    "wallet": "6nRjkx3h1Tw1vxn93eTtgf9pL8P17Mu2sEiynNVHTC8n",
+    "slot": 479871891,
+    "listed": 4.562958052646078,
+    "quoted": 4.5851,
+    "executed": 4.585600000000113,
+    "off": 0.00010904887573093269
+   },
+   {
+    "name": "HONEY",
+    "mint": "4vMsoUT2BWatFweudnQM1xedRLfJgJ7hswhcpz4xgBTy",
+    "wallet": "J6p1JjDZYAte1rZ6L9kKfCs1cBTY1L7gLoPBDNgpW54a",
+    "slot": 479872988,
+    "listed": 99.99999999999997,
+    "quoted": 94.590237,
+    "executed": 94.60298599999999,
+    "off": 0.00013478135169475713
+   },
+   {
+    "name": "Metaplex Token",
+    "mint": "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m",
+    "wallet": "6iKAq9UJ5SdcRbrQAKB7AKnTAfe5bBzrsh5vgpLxeC7w",
+    "slot": 479874276,
+    "listed": 99.99999997103842,
+    "quoted": 100.236321,
+    "executed": 100.250134,
+    "off": 0.00013780433940713266
+   },
+   {
+    "name": "Raydium",
+    "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+    "wallet": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
+    "slot": 479872918,
+    "listed": 99.99999904704798,
+    "quoted": 99.63633,
+    "executed": 99.62208199873567,
+    "off": 0.00014300006096501505
+   },
+   {
+    "name": "Veil",
+    "mint": "HgTGdc29D5bDMrDvsCLnorxz899VyDj7ZN7FPa6vpump",
+    "wallet": "8LbgZvfsVhRVtbsUvBPobFkRAXv6FnHVdK9Ei4zPkfWu",
+    "slot": 479873501,
+    "listed": 99.99999999988326,
+    "quoted": 98.1945,
+    "executed": 98.2098,
+    "off": 0.0001558132074606089
+   },
+   {
+    "name": "UBF",
+    "mint": "DCBmg7rht4Nq97Hk9MLwQojaNxBqMN5VP5unYjFapump",
+    "wallet": "H8ioGeFfkj4FT4hPT5LPNSSdt8zgAdKCWvieusc1nbVn",
+    "slot": 479872237,
+    "listed": 93.36171446803739,
+    "quoted": 86.6307,
+    "executed": 86.61670000000001,
+    "off": 0.00016160552783250903
+   },
+   {
+    "name": "Moonbirds",
+    "mint": "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG",
+    "wallet": "Hasda78TSaT9bjiPxDBvP4GpohFpP3TDTaJEcCYK5kyN",
+    "slot": 479874203,
+    "listed": 99.99999995211589,
+    "quoted": 100.333065,
+    "executed": 100.31670899991877,
+    "off": 0.0001630170480810822
+   },
+   {
+    "name": "Digital Oil Fund",
+    "mint": "3mJBCKFgUHa8UHGt1bY388tk2yPkv53cvb5DjQp8pump",
+    "wallet": "8egwmms9RV5HN891vM9Aez2zH815TurH2Lwzw5tr7Gev",
+    "slot": 479872399,
+    "listed": 99.99999999999875,
+    "quoted": 88.609812,
+    "executed": 88.595091,
+    "off": 0.0001661328431664666
+   },
+   {
+    "name": "American Crypto Reserve",
+    "mint": "HZsxuyTxCysxcM6bPtpkm6epTXbnJ4iMeJEMwcsJpump",
+    "wallet": "7oRE9JDvG85F9P5rr6ru8KdFfV7HHM9pV2HdEkx3mFvJ",
+    "slot": 479873035,
+    "listed": 61.44067314431667,
+    "quoted": 58.0575,
+    "executed": 58.067299999999996,
+    "off": 0.00016879817422377208
+   },
+   {
+    "name": "UNITED GOLD RESERVE",
+    "mint": "dtcMk1SsYLHQHBpNCDQMuiSottznPoS3R3ABGBrpump",
+    "wallet": "9UnZnrFJ1CXCmCorgGU9NvYkX5np1h4v4ympx3Nrdw3v",
+    "slot": 479873104,
+    "listed": 2.9348329329797638,
+    "quoted": 2.840545,
+    "executed": 2.840036,
+    "off": 0.0001791909651140955
+   },
+   {
+    "name": "Togi Coin",
+    "mint": "86WcFmGoiE6yW9466Af9sR1gap7iVW6e3cPVivNVpump",
+    "wallet": "8HsG1f2Dir8D4rAJ9TV7ybaPHdczjv923Fgakz2J2UBV",
+    "slot": 479872950,
+    "listed": 99.99999999999902,
+    "quoted": 93.959466,
+    "executed": 93.977089,
+    "off": 0.00018755960149885453
+   },
+   {
+    "name": "Jupiter Perps LP",
+    "mint": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
+    "wallet": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
+    "slot": 479872511,
+    "listed": 99.99999873600538,
+    "quoted": 99.989141,
+    "executed": 100.00815699994564,
+    "off": 0.0001901806511732662
+   },
+   {
+    "name": "callandape",
+    "mint": "8bcvn5P7zgJsJHATAqLU9zXWRBRq9ewwKyyKTCDkpump",
+    "wallet": "GG5ATPW7bxGm5y4aGa2uWWZV1JvjETiM2Rabc2fT8Y7f",
+    "slot": 479871153,
+    "listed": 99.99999999999717,
+    "quoted": 94.5301,
+    "executed": 94.5491,
+    "off": 0.0002009941806895288
+   },
+   {
+    "name": "UNITED GOLD RESERVE",
+    "mint": "H48h6c9er45UCrRhTwwjFCgXjTTVVYnZCXqQf5TYpump",
+    "wallet": "9VJUFj9m4UrTrWZCZQGwv3pq91jewv3JMdSidhmLUMxD",
+    "slot": 479873944,
+    "listed": 99.99999975352065,
+    "quoted": 99.508354,
+    "executed": 99.487545,
+    "off": 0.00020911812087653914
+   },
+   {
+    "name": "Coinbase Wrapped BTC",
+    "mint": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+    "wallet": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
+    "slot": 479871781,
+    "listed": 99.99986496748926,
+    "quoted": 100.0011,
+    "executed": 100.02229999983683,
+    "off": 0.00021199766639412587
+   },
+   {
+    "name": "TwoStrangers",
+    "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+    "wallet": "GBFdVobiwq4kBbdGH1F99H4ZLyPajwi826JgvwKBM6vU",
+    "slot": 479873908,
+    "listed": 99.9999999995176,
+    "quoted": 97.792913,
+    "executed": 97.77149,
+    "off": 0.00021906495412404858
+   },
+   {
+    "name": "ABR",
+    "mint": "CB7E2inMSxA83QegqpE8vHcLdCzDG27gzjsZDViNpump",
+    "wallet": "HEoGzwQvUMEsDAvbMTaKjDM4NWvtFEQZaYEtca26EP32",
+    "slot": 479872546,
+    "listed": 99.99999999999979,
+    "quoted": 90.739349,
+    "executed": 90.718155,
+    "off": 0.00023357011300584318
+   },
+   {
+    "name": "NVIDIA xStock",
+    "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+    "wallet": "Hasda78TSaT9bjiPxDBvP4GpohFpP3TDTaJEcCYK5kyN",
+    "slot": 479873537,
+    "listed": 99.99999890924822,
+    "quoted": 100.152657,
+    "executed": 100.12849599996116,
+    "off": 0.00024124172800377153
+   },
+   {
+    "name": "UNITED GOLD RESERVE",
+    "mint": "pAQkvqWRPAiDc2ipJYpmHitKkYQTkUKFERas52kpump",
+    "wallet": "HpzTGq9CBzFK9CwBWNjAXkASQJzmKJYhbPosUa1WzMvo",
+    "slot": 479874020,
+    "listed": 99.99999933527289,
+    "quoted": 99.828887,
+    "executed": 99.80287,
+    "off": 0.000260615947766607
+   },
+   {
+    "name": "Chadmas",
+    "mint": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump",
+    "wallet": "G78w3tMwzQ5eVG9KbWdchG2RGyZBVjL6BdkKDwTj72yD",
+    "slot": 479873143,
+    "listed": 22.710432309887473,
+    "quoted": 22.672083,
+    "executed": 22.666016,
+    "off": 0.0002675978206325702
+   },
+   {
+    "name": "Mysterious Source of Income",
+    "mint": "Cnq5NAfq3JPrWLMg6zk8w2mcYzJsAtRxHawzDVQ1pump",
+    "wallet": "F9i1wAMbfq7DW1bepVSLQ5gNyfxfStPZ6UhfsDk75hfB",
+    "slot": 479870714,
+    "listed": 99.99999999999831,
+    "quoted": 93.20444,
+    "executed": 93.178915,
+    "off": 0.00027386034399223824
+   },
+   {
+    "name": "Stake",
+    "mint": "4fUPvwQJ8Y4Y4Wj9Xnf76qZ8H1KDkZZuGqcgZcxepump",
+    "wallet": "4s15Td2gYqUr2qFJynDzeaEchaCTfrznrDi9BtaYiExN",
+    "slot": 479870629,
+    "listed": 2.5562064381110043,
+    "quoted": 2.484557,
+    "executed": 2.483823,
+    "off": 0.0002954248986841712
+   },
+   {
+    "name": "United States Oil Ventures",
+    "mint": "G3ggBWd6DoyvveR41qZpMpFBPECSHTraddtY6wxpump",
+    "wallet": "FezuKeVLDjvUhY8KRtWKGA2r3eQox1YoLf9PkAavyriR",
+    "slot": 479874242,
+    "listed": 99.99999997602829,
+    "quoted": 99.3346,
+    "executed": 99.3654,
+    "off": 0.0003100631602683812
+   },
+   {
+    "name": "Asian Lives Matter",
+    "mint": "BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump",
+    "wallet": "2duhJKUoEWDQaXTH2Df9zQumakpHVszrhoXGHHvjqGmH",
+    "slot": 479872205,
+    "listed": 8.946702338625546,
+    "quoted": 8.609963,
+    "executed": 8.607183999999998,
+    "off": 0.0003227656146724822
+   },
+   {
+    "name": "Satoshit Coin",
+    "mint": "GABCTXA7oYhbcEK1QXwk64aVkR8wPgMdnR4av8HTpump",
+    "wallet": "CXuUUvbCE42d8tpothsVtBQP9CWJiTxkhfqNLhERLpiW",
+    "slot": 479872365,
+    "listed": 4.682013177804784,
+    "quoted": 4.638427,
+    "executed": 4.636837,
+    "off": 0.00034278862209113914
+   },
+   {
+    "name": "USOV",
+    "mint": "FBZjKfyDuWRBHqfq93w3WmCAvJGJCkPnueQ8Vtgppump",
+    "wallet": "pBPApRGdR86SXJHUif95gFqjBb4utz7csW1xoLydaPw",
+    "slot": 479873389,
+    "listed": 99.9999999989777,
+    "quoted": 99.68709,
+    "executed": 99.72216,
+    "off": 0.00035180081994568013
+   },
+   {
+    "name": "UBF",
+    "mint": "vekxMm79kni46RD2j7mxKKqMcxSdvVops9xGauHpump",
+    "wallet": "8egwmms9RV5HN891vM9Aez2zH815TurH2Lwzw5tr7Gev",
+    "slot": 479872317,
+    "listed": 78.54408739855327,
+    "quoted": 74.137,
+    "executed": 74.1637,
+    "off": 0.00036014405762307966
+   },
+   {
+    "name": "Nasdaq xStock",
+    "mint": "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ",
+    "wallet": "Hasda78TSaT9bjiPxDBvP4GpohFpP3TDTaJEcCYK5kyN",
+    "slot": 479873678,
+    "listed": 99.9999974589785,
+    "quoted": 100.104909,
+    "executed": 100.06085200002417,
+    "off": 0.0004401082865560513
+   },
+   {
+    "name": "Seeker",
+    "mint": "SKRbvo6Gf7GondiT3BbTfuRDPqLWei4j2Qy2NPGZhW3",
+    "wallet": "FrhLfj81LRpMR3EwSSCGPzHmxsnoq8h628ne68vK5oMN",
+    "slot": 479872879,
+    "listed": 99.999999995548,
+    "quoted": 99.490755,
+    "executed": 99.44456599999103,
+    "off": 0.00046425419134632495
+   },
+   {
+    "name": "Nvidia - Backpack Securities",
+    "mint": "NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztbKFxNjv",
+    "wallet": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
+    "slot": 479873792,
+    "listed": 99.99991236949323,
+    "quoted": 100.2881,
+    "executed": 100.33749999850988,
+    "off": 0.0004925808596421
+   },
+   {
+    "name": "SpaceX - Backpack Securities",
+    "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+    "wallet": "MfDuWeqSHEqTFVYZ7LoexgAK9dxk7cy4DFJWjWMGVWa",
+    "slot": 479872098,
+    "listed": 99.99986419865576,
+    "quoted": 100.223108,
+    "executed": 100.29163200035691,
+    "off": 0.0006837145816402934
+   },
+   {
+    "name": "Universal Epic Income",
+    "mint": "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump",
+    "wallet": "3j13pLBFKm5maa6YBkUTDWE7ybmoLNYpYg5qekU98uzY",
+    "slot": 479873179,
+    "listed": 99.99999999995472,
+    "quoted": 100.438127,
+    "executed": 100.367113,
+    "off": 0.0007070422569707135
+   },
+   {
+    "name": "Wrapped Monero",
+    "mint": "WXMRyRZhsa19ety5erZhHg4N3xj3EVN92u94422teJp",
+    "wallet": "6Y3Yz6R6nfV373f3LZz3piH7ikQ2Qxa31xXaxHJfDgD3",
+    "slot": 479873751,
+    "listed": 99.99999999966775,
+    "quoted": 100.020294,
+    "executed": 100.09939400000076,
+    "off": 0.0007908395070379548
+   },
+   {
+    "name": "TheMuskToken",
+    "mint": "D4BPL1zvhhJbxUdgi2qVUtjx4jeQWyUr2PAUjKc9rN5x",
+    "wallet": "rUprsu8WLgb2EcMbnByrNVE6kDTEE8cJp4vdWQUbdGK",
+    "slot": 479874128,
+    "listed": 99.99999892117357,
+    "quoted": 99.444867,
+    "executed": 99.53211499999999,
+    "off": 0.0008773504619397077
+   },
+   {
+    "name": "Moon Suit",
+    "mint": "7HsYwX7XmkSXz3mTtc2kmHEypt4HiRTiTG6d1jq3BKBP",
+    "wallet": "4V5D8VNW3bPgwrY3Pvy7BHKCQEx1Lox6W6vjxNes3qmB",
+    "slot": 479871123,
+    "listed": 21.180038420278443,
+    "quoted": 20.994457,
+    "executed": 21.013648999999987,
+    "off": 0.0009141460529313861
+   },
+   {
+    "name": "Pump",
+    "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+    "wallet": "Z6BLE1zwstwLcRGCXCpREWq1ixpXCXm6SAY94yt9MHs",
+    "slot": 479872287,
+    "listed": 6.754204443660394,
+    "quoted": 6.747587,
+    "executed": 6.7365330000000085,
+    "off": 0.001638215261246967
+   },
+   {
+    "name": "Saturn",
+    "mint": "BmFyxQ3ekG1MJqcufoKRoN8e7yKPc3EF1mdvR8AEVMy2",
+    "wallet": "22rHN72cNfHcFR8T3EHYUcQiF9ekyVgwmyKFD5FahpcD",
+    "slot": 479871278,
+    "listed": 99.99999999996689,
+    "quoted": 101.019569,
+    "executed": 103.247847,
+    "off": 0.022057884646092596
+   },
+   {
+    "name": "YHCTE",
+    "mint": "DPMfWCdn5LSP16jE7LDUUKtLS13ghTLFzzqfUk2LETCH",
+    "wallet": "FXx5Kpv7a2xSc8hsrfqdBGRbBSmy4iZCxvuZVZG2wAL3",
+    "slot": 479870847,
+    "listed": 99.99999999999952,
+    "quoted": 110.808891,
+    "executed": 118.45510599999989,
+    "off": 0.06900362354497247
+   }
+  ]
+ },
+ "failed": 0,
+ "frozen": 0,
+ "worst": [
+  {
+   "name": "Dr. Patchup",
+   "mint": "DSKrnoSUzeLVTDAQN34pGzHfDc1fy9ceDJKSmVfWRmHP",
+   "liquidity": 0.00128401159,
+   "cash": 0.000007,
+   "at": "2026-12-10T16:44:41.270Z"
+  },
+  {
+   "name": "townsquare",
+   "mint": "9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8",
+   "liquidity": 0.5269,
+   "cash": 0.000105,
+   "at": "2026-12-10T16:44:29.207Z"
+  },
+  {
+   "name": "AU79",
+   "mint": "2P5qdMvHTS9gqBN1WvsiXZatEsngyDG1z2m2dyGcb8Di",
+   "liquidity": 6.950925371e-7,
+   "cash": 0.000115,
+   "at": "2026-12-10T16:45:55.325Z"
+  },
+  {
+   "name": "underwear",
+   "mint": "7uDP4KQaCFxVR4NZ64CLBtxxNeh1CRy9D4BuTMJynL7C",
+   "liquidity": 0.0415,
+   "cash": 0.000115,
+   "at": "2026-12-10T16:47:14.295Z"
+  },
+  {
+   "name": "Saturn Foundation",
+   "mint": "7ojeNwr28x4TcoP2rBjPRykqi5bTG5i88NM4AGA6XrNe",
+   "liquidity": 0.00000193938945614656,
+   "cash": 0.000116,
+   "at": "2026-12-10T16:45:35.640Z"
+  },
+  {
+   "name": "Gemini Minis",
+   "mint": "2nMQCoqHtSc7X5CwAVJU2k8UhNTofqZTFtANFDFgqj8g",
+   "liquidity": 0.0474,
+   "cash": 0.000117,
+   "at": "2026-12-10T16:45:16.482Z"
+  }
+ ],
+ "verdicts": {
+  "total": 151,
+  "missing": 0,
+  "from": "2026-12-10T15:58:20.697Z",
+  "to": "2026-12-10T16:07:15.259Z",
+  "levels": [
+   {
+    "level": "red",
+    "total": 49,
+    "median": 0,
+    "halved": 3,
+    "up": 7,
+    "doubled": 3,
+    "quiet": 41
+   },
+   {
+    "level": "amber",
+    "total": 102,
+    "median": 0,
+    "halved": 4,
+    "up": 9,
+    "doubled": 0,
+    "quiet": 89
+   },
+   {
+    "level": "green",
+    "total": 0,
+    "median": null,
+    "halved": 0,
+    "up": 0,
+    "doubled": 0,
+    "quiet": 0
+   }
+  ]
+ }
+}

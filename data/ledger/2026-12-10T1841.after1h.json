@@ -1,0 +1,726 @@
+{
+ "hours": 1,
+ "rows": [
+  {
+   "mint": "EMCAuPitkdZvHqB4ztB8dkmfBUJLYnTk8XHdW8Bpedpt",
+   "at": "2026-12-10T19:41:21.624Z",
+   "listed": 99.99999999400742,
+   "result": "NO_ROUTES_FOUND",
+   "cash": null
+  },
+  {
+   "mint": "DSUVznjo3v4z3qushXyJp21E7bTek2qbQeJA3T4JD7w5",
+   "at": "2026-12-10T19:41:22.667Z",
+   "listed": 100.00000000626812,
+   "result": "ok",
+   "cash": 0.001098
+  },
+  {
+   "mint": "92rpMpUzbUtvVa4ymzMrNt8i5E1Pj3FbDUywhf5Ypump",
+   "at": "2026-12-10T19:41:23.703Z",
+   "listed": 100.00000000289012,
+   "result": "NO_ROUTES_FOUND",
+   "cash": null
+  },
+  {
+   "mint": "2cPzgUDV1aRcFKcvfhf7AqTyeJRcFB1ZgrKv1xArpump",
+   "at": "2026-12-10T19:41:24.738Z",
+   "listed": 87.72158786980947,
+   "result": "NO_ROUTES_FOUND",
+   "cash": null
+  },
+  {
+   "mint": "9SZBru7CtpWMqy6CjSnBNiEZnvftCacFQBRCtkrDdpZ5",
+   "at": "2026-12-10T19:41:25.783Z",
+   "listed": 101.42672126983892,
+   "result": "ok",
+   "cash": 95.783863
+  },
+  {
+   "mint": "25BBbb2LLYSvTfZ6XhpuSt74USngtWrK46SwE1FKpump",
+   "at": "2026-12-10T19:41:26.830Z",
+   "listed": 100.00000000652078,
+   "result": "ok",
+   "cash": 92.287213
+  },
+  {
+   "mint": "zbZ7oSwNsfSXWf5gZnmftCrK5V3LNyPNpxaE9o4pump",
+   "at": "2026-12-10T19:41:27.881Z",
+   "listed": 99.99999998937938,
+   "result": "ok",
+   "cash": 92.222981
+  },
+  {
+   "mint": "AF2Wo52x2pzBx183kfgn89rNj4ZHbfeHD1MkArbmtaiU",
+   "at": "2026-12-10T19:41:28.916Z",
+   "listed": 100.00000000561299,
+   "result": "ok",
+   "cash": 92.144447
+  },
+  {
+   "mint": "BJ9ZhhMQsgMSTbcF75K6soUupVdtUaExE97Nm3RZpump",
+   "at": "2026-12-10T19:41:29.952Z",
+   "listed": 100.4381683984189,
+   "result": "ok",
+   "cash": 94.3757
+  },
+  {
+   "mint": "Cau1QBcp5haDuGwAA4kZTJGb5NjGf5YThB22Eetvpump",
+   "at": "2026-12-10T19:41:30.988Z",
+   "listed": 100.00000001204312,
+   "result": "ok",
+   "cash": 93.572267
+  },
+  {
+   "mint": "ES8cJ1iLiVFgEPDBjuzLprndfodCR9gzagQf8mmBpump",
+   "at": "2026-12-10T19:41:32.032Z",
+   "listed": 80.95863937833221,
+   "result": "ok",
+   "cash": 77.70939
+  },
+  {
+   "mint": "CVdnvrCd3bNcW7914GrbE1ruNECJvmtL4pUQaTcxKkha",
+   "at": "2026-12-10T19:41:33.072Z",
+   "listed": 94.72392354060541,
+   "result": "ok",
+   "cash": 89.55116
+  },
+  {
+   "mint": "5U3q1QhmY1HR5mHpAZqnDT32APGkTaftrLjwVfjvpump",
+   "at": "2026-12-10T19:41:34.105Z",
+   "listed": 25.855186077251087,
+   "result": "NO_ROUTES_FOUND",
+   "cash": null
+  },
+  {
+   "mint": "J5DgYAzgyeRssnB9umpECDme6ijWZxM4T7Te8TDCpump",
+   "at": "2026-12-10T19:41:35.168Z",
+   "listed": 99.99999999503153,
+   "result": "NO_ROUTES_FOUND",
+   "cash": null
+  },
+  {
+   "mint": "5ngK94Gt8XKjkNATDKeDdcn7TFA37cx7FGEs3dN7pump",
+   "at": "2026-12-10T19:41:36.202Z",
+   "listed": 85.5724735595333,
+   "result": "ok",
+   "cash": 81.5676
+  },
+  {
+   "mint": "4UfoJri6vzLSAW1FgqrjGUKmwCTze15gvcCT3W9Upump",
+   "at": "2026-12-10T19:41:37.253Z",
+   "listed": 281.28456777434576,
+   "result": "NO_ROUTES_FOUND",
+   "cash": null
+  },
+  {
+   "mint": "CWnb4zt9eZurMvUppjANdXvRsbq3t5cpDk8cuqYnpump",
+   "at": "2026-12-10T19:41:38.288Z",
+   "listed": 99.99999999146365,
+   "result": "NO_ROUTES_FOUND",
+   "cash": null
+  },
+  {
+   "mint": "8YjUhTYvDBvSoYMa4hbZu87oqjxSuxrRtb619ZC4gJcA",
+   "at": "2026-12-10T19:41:39.322Z",
+   "listed": 100.00000001815484,
+   "result": "NO_ROUTES_FOUND",
+   "cash": null
+  },
+  {
+   "mint": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+   "at": "2026-12-10T19:41:40.356Z",
+   "listed": 99.7900278695265,
+   "result": "ok",
+   "cash": 99.764743
+  },
+  {
+   "mint": "9Z2bAnwjgw5QvGnb2VC2bBw35nwWPvjsRYnPcg2v7uq8",
+   "at": "2026-12-10T19:41:41.410Z",
+   "listed": 100.00000000656598,
+   "result": "ok",
+   "cash": 0.000105
+  },
+  {
+   "mint": "SnsJYYnDSQNG4ECzjeAG43NXLAUfGdFXNzXyMKC4ta2",
+   "at": "2026-12-10T19:41:42.445Z",
+   "listed": 100.00000002927335,
+   "result": "ok",
+   "cash": 0.001184
+  },
+  {
+   "mint": "DSKrnoSUzeLVTDAQN34pGzHfDc1fy9ceDJKSmVfWRmHP",
+   "at": "2026-12-10T19:41:43.497Z",
+   "listed": 99.99999999878435,
+   "result": "ok",
+   "cash": 0.000007
+  },
+  {
+   "mint": "78P8rzCF4zJmEXVzLn6HT3Ph831CM7qmhsFFpf8c93aJ",
+   "at": "2026-12-10T19:41:44.545Z",
+   "listed": 100.00000000266665,
+   "result": "ok",
+   "cash": 0.008451
+  },
+  {
+   "mint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+   "at": "2026-12-10T19:41:45.581Z",
+   "listed": 100.05975931807909,
+   "result": "ok",
+   "cash": 100.135006
+  },
+  {
+   "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+   "at": "2026-12-10T19:41:46.623Z",
+   "listed": 111.7337067774667,
+   "result": "ok",
+   "cash": 111.904782
+  },
+  {
+   "mint": "2y6bpnyAMAHMdvHGdFkDY2JyoYnAPf3UJx2rbXe4a7eH",
+   "at": "2026-12-10T19:41:47.656Z",
+   "listed": 100.00000000656182,
+   "result": "ok",
+   "cash": 0.021654
+  },
+  {
+   "mint": "2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH",
+   "at": "2026-12-10T19:41:48.688Z",
+   "listed": 99.67313433404509,
+   "result": "ok",
+   "cash": 99.771517
+  },
+  {
+   "mint": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+   "at": "2026-12-10T19:41:49.734Z",
+   "listed": 99.8380567927177,
+   "result": "ok",
+   "cash": 99.931602
+  },
+  {
+   "mint": "J86ZxJw3VgUX21JmdMqUEFK3XV2LyzpCjighfpEV5y4s",
+   "at": "2026-12-10T19:41:50.776Z",
+   "listed": 99.99999998545745,
+   "result": "ok",
+   "cash": 0.000149
+  },
+  {
+   "mint": "AURA7HMWMRn7qrDYGPaN5LcQgXcpVV16ohCEnAebpURe",
+   "at": "2026-12-10T19:41:51.812Z",
+   "listed": 99.93128823247028,
+   "result": "ok",
+   "cash": 95.377894
+  },
+  {
+   "mint": "Ri1wGWXLwH92RJCN5MsiQbG4oJQQfUcQs7C5oR8eqqw",
+   "at": "2026-12-10T19:41:52.864Z",
+   "listed": 100.0000000101547,
+   "result": "ok",
+   "cash": 0.000219
+  },
+  {
+   "mint": "JuprjznTrTSp2UFa3ZBUFgwdAmtZCq4MQCwysN55USD",
+   "at": "2026-12-10T19:41:53.899Z",
+   "listed": 99.80329498217074,
+   "result": "ok",
+   "cash": 99.844225
+  },
+  {
+   "mint": "3isXwJbHkTq9Ykcm7FCjN83ZCRKGtU1dXkGkPH5YP5fr",
+   "at": "2026-12-10T19:41:54.970Z",
+   "listed": 2.08214466728961,
+   "result": "ok",
+   "cash": 0.033251
+  },
+  {
+   "mint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+   "at": "2026-12-10T19:41:56.016Z",
+   "listed": 99.46468190671455,
+   "result": "ok",
+   "cash": 99.427236
+  },
+  {
+   "mint": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
+   "at": "2026-12-10T19:41:57.063Z",
+   "listed": 99.936657571403,
+   "result": "ok",
+   "cash": 99.99649
+  },
+  {
+   "mint": "Gq14MdjcHD5m1EFatGRuS8BBDTfwbUzEqTZLWJKMHSJV",
+   "at": "2026-12-10T19:41:58.098Z",
+   "listed": 100.00000000187745,
+   "result": "ok",
+   "cash": 0.000114
+  },
+  {
+   "mint": "7zLXqmx1KBgEMSUYT8yryNTzFJYyfW7bjqYGhiSxgb4",
+   "at": "2026-12-10T19:41:59.167Z",
+   "listed": 99.99999998506382,
+   "result": "ok",
+   "cash": 0.000114
+  },
+  {
+   "mint": "HdyiwjA61BhfEVn8mBwuQ5UqfCkMZ1C9LwWGTT3TfgQr",
+   "at": "2026-12-10T19:42:00.208Z",
+   "listed": 66.6566350142792,
+   "result": "ok",
+   "cash": 0.010526
+  },
+  {
+   "mint": "CtzPWv73Sn1dMGVU3ZtLv9yWSyUAanBni19YWDaznnkn",
+   "at": "2026-12-10T19:42:01.258Z",
+   "listed": 99.99999999999993,
+   "result": "ok",
+   "cash": 99.2498
+  },
+  {
+   "mint": "7JuA55jenV17vzMSPKcCzefAtGkLprF6zJdZTBRtpump",
+   "at": "2026-12-10T19:42:02.294Z",
+   "listed": 100.0000000094683,
+   "result": "ok",
+   "cash": 0.235612
+  },
+  {
+   "mint": "49pBgZ5eMFi1LdDKJXKwvxw5ike81QdSP28JoZBryXGb",
+   "at": "2026-12-10T19:42:03.331Z",
+   "listed": 99.99999999651388,
+   "result": "ok",
+   "cash": 0.000115
+  },
+  {
+   "mint": "7ojeNwr28x4TcoP2rBjPRykqi5bTG5i88NM4AGA6XrNe",
+   "at": "2026-12-10T19:42:04.384Z",
+   "listed": 100.0000000007378,
+   "result": "ok",
+   "cash": 0.000116
+  },
+  {
+   "mint": "5zq8jPQhxBwQ7vKsqP9APRBMmjXn1xDNm9a7ggj769s",
+   "at": "2026-12-10T19:42:05.459Z",
+   "listed": 99.99999999558142,
+   "result": "ok",
+   "cash": 0.000117
+  },
+  {
+   "mint": "RYYyULniuHUkrgUd9NVNgicyiwinyabxQ8MnBnA2oJH",
+   "at": "2026-12-10T19:42:06.503Z",
+   "listed": 99.99999999062186,
+   "result": "ok",
+   "cash": 0.000114
+  },
+  {
+   "mint": "5M5f5qWFC96mk7NjSz84DbnehqLYz3V7bbiTVWq7Ugbu",
+   "at": "2026-12-10T19:42:07.544Z",
+   "listed": 100,
+   "result": "ok",
+   "cash": 0.000188
+  },
+  {
+   "mint": "BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump",
+   "at": "2026-12-10T19:42:08.583Z",
+   "listed": 99.99999997950508,
+   "result": "ok",
+   "cash": 92.385307
+  },
+  {
+   "mint": "DCBmg7rht4Nq97Hk9MLwQojaNxBqMN5VP5unYjFapump",
+   "at": "2026-12-10T19:42:09.633Z",
+   "listed": 98.57207801137017,
+   "result": "ok",
+   "cash": 92.078465
+  },
+  {
+   "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+   "at": "2026-12-10T19:42:10.685Z",
+   "listed": 99.71494308825726,
+   "result": "ok",
+   "cash": 99.6988
+  },
+  {
+   "mint": "TgNPno6PUeXSrhraBRKa89F9U74pjcxGGVELiskpump",
+   "at": "2026-12-10T19:42:11.730Z",
+   "listed": 98.82467151037562,
+   "result": "ok",
+   "cash": 91.542
+  },
+  {
+   "mint": "2CofXzGXd6NhKpmByNY59o2Kg2ajJ68myZ4dNrq8pump",
+   "at": "2026-12-10T19:42:12.762Z",
+   "listed": 99.99999996343442,
+   "result": "NO_ROUTES_FOUND",
+   "cash": null
+  },
+  {
+   "mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+   "at": "2026-12-10T19:42:13.803Z",
+   "listed": 99.68854087992408,
+   "result": "ok",
+   "cash": 99.8326
+  },
+  {
+   "mint": "vekxMm79kni46RD2j7mxKKqMcxSdvVops9xGauHpump",
+   "at": "2026-12-10T19:42:14.860Z",
+   "listed": 96.66679501574254,
+   "result": "ok",
+   "cash": 91.1246
+  },
+  {
+   "mint": "3TGn9f96ebkZ4URBSt3gZX5X6wLn1ARZarE4qsZYRiDH",
+   "at": "2026-12-10T19:42:15.899Z",
+   "listed": 100.00000001258462,
+   "result": "ok",
+   "cash": 0.011982
+  },
+  {
+   "mint": "2zarg9Btxf2fzYkvZwnLCs6zm5tatmrYbQrijnEbpump",
+   "at": "2026-12-10T19:42:16.956Z",
+   "listed": 99.99999996173592,
+   "result": "NO_ROUTES_FOUND",
+   "cash": null
+  },
+  {
+   "mint": "GABCTXA7oYhbcEK1QXwk64aVkR8wPgMdnR4av8HTpump",
+   "at": "2026-12-10T19:42:17.992Z",
+   "listed": 100.00000001188461,
+   "result": "ok",
+   "cash": 92.3857
+  },
+  {
+   "mint": "3mJBCKFgUHa8UHGt1bY388tk2yPkv53cvb5DjQp8pump",
+   "at": "2026-12-10T19:42:19.030Z",
+   "listed": 99.99999999655711,
+   "result": "ok",
+   "cash": 88.7892
+  },
+  {
+   "mint": "rNP2o76s551BTvHSKxES2EDCkFsFzNqvcJqhzzJpump",
+   "at": "2026-12-10T19:42:20.072Z",
+   "listed": 99.99999999316286,
+   "result": "ok",
+   "cash": 90.6494
+  },
+  {
+   "mint": "3ymhSrwMd2Q1iy4tEHAh6Xu6eD8WaodRRSEYxfbYpump",
+   "at": "2026-12-10T19:42:21.111Z",
+   "listed": 100.000000017799,
+   "result": "ok",
+   "cash": 91.6537
+  },
+  {
+   "mint": "CB7E2inMSxA83QegqpE8vHcLdCzDG27gzjsZDViNpump",
+   "at": "2026-12-10T19:42:22.150Z",
+   "listed": 99.99999997272887,
+   "result": "ok",
+   "cash": 90.9108
+  },
+  {
+   "mint": "AB9uarWfMF2RvfGbYPVRmva7rT1BqdqRRe8wpZzwpump",
+   "at": "2026-12-10T19:42:23.185Z",
+   "listed": 99.99999997472611,
+   "result": "NO_ROUTES_FOUND",
+   "cash": null
+  },
+  {
+   "mint": "GqnGXHfVyQWvCSEmqzAEMyHe8XdPmYJzNMxCYcqFpump",
+   "at": "2026-12-10T19:42:24.225Z",
+   "listed": 99.99999998939843,
+   "result": "ok",
+   "cash": 92.232948
+  },
+  {
+   "mint": "JzxxUGvPe2FtPQR2BfQxxxWr757boWMJiVw6YPupump",
+   "at": "2026-12-10T19:42:25.285Z",
+   "listed": 99.99999999325114,
+   "result": "NO_ROUTES_FOUND",
+   "cash": null
+  },
+  {
+   "mint": "Ee7bXdJtTHtbHGQbQePLGcLKyiF5dVkr3Go62Ptxpump",
+   "at": "2026-12-10T19:42:26.324Z",
+   "listed": 81.9390349556593,
+   "result": "ok",
+   "cash": 79.73
+  },
+  {
+   "mint": "SZicbBbwbAA7B1JThd2cS9K9Rg82U6GVKo123Nypump",
+   "at": "2026-12-10T19:42:27.390Z",
+   "listed": 100.00000000564613,
+   "result": "ok",
+   "cash": 88.9409
+  },
+  {
+   "mint": "G9W5MTP2Lp6brzyV1QNP9qiY59SCJ78KpFc3dxoBpump",
+   "at": "2026-12-10T19:42:28.433Z",
+   "listed": 100.00000000681007,
+   "result": "ok",
+   "cash": 86.530919
+  },
+  {
+   "mint": "FvZjBgXhhvKPTXoF99R9FefsmFNegz5BdF8X9rpDi1Ws",
+   "at": "2026-12-10T19:42:29.467Z",
+   "listed": 100.00000000017856,
+   "result": "NO_ROUTES_FOUND",
+   "cash": null
+  },
+  {
+   "mint": "3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump",
+   "at": "2026-12-10T19:42:30.507Z",
+   "listed": 99.99999998716508,
+   "result": "ok",
+   "cash": 88.6348
+  },
+  {
+   "mint": "13MxE6ATs8TvjShCXm6jaDE9dhGap8fGb2xLYExkpump",
+   "at": "2026-12-10T19:42:31.586Z",
+   "listed": 99.99999999698741,
+   "result": "ok",
+   "cash": 89.7837
+  },
+  {
+   "mint": "7ydEGFVw6HPRU6MteaHAroexy88dX3AUWDwdue8spump",
+   "at": "2026-12-10T19:42:32.630Z",
+   "listed": 99.99999999508006,
+   "result": "ok",
+   "cash": 92.2367
+  },
+  {
+   "mint": "SKRbvo6Gf7GondiT3BbTfuRDPqLWei4j2Qy2NPGZhW3",
+   "at": "2026-12-10T19:42:33.679Z",
+   "listed": 100.80719831557077,
+   "result": "ok",
+   "cash": 100.6122
+  },
+  {
+   "mint": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump",
+   "at": "2026-12-10T19:42:34.736Z",
+   "listed": 98.52868029546659,
+   "result": "ok",
+   "cash": 96.810008
+  },
+  {
+   "mint": "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump",
+   "at": "2026-12-10T19:42:35.774Z",
+   "listed": 102.98953895232768,
+   "result": "ok",
+   "cash": 82.571326
+  },
+  {
+   "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
+   "at": "2026-12-10T19:42:36.811Z",
+   "listed": 110.52560869849496,
+   "result": "ok",
+   "cash": 108.786721
+  },
+  {
+   "mint": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump",
+   "at": "2026-12-10T19:42:37.883Z",
+   "listed": 92.33401698971991,
+   "result": "ok",
+   "cash": 90.341291
+  },
+  {
+   "mint": "6tydp7SbMdCXC2WbBHHBwhoP4x76YdwBwu4PypVdpump",
+   "at": "2026-12-10T19:42:38.931Z",
+   "listed": 98.29848197340523,
+   "result": "ok",
+   "cash": 95.6353
+  },
+  {
+   "mint": "7BMb4jNt2tQG81jX7W22H2h2UyL4SW9QJgz25HRhpump",
+   "at": "2026-12-10T19:42:39.986Z",
+   "listed": 102.99857713645719,
+   "result": "ok",
+   "cash": 102.696
+  },
+  {
+   "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+   "at": "2026-12-10T19:42:41.027Z",
+   "listed": 100.78077641902577,
+   "result": "ok",
+   "cash": 100.570937
+  },
+  {
+   "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+   "at": "2026-12-10T19:42:42.079Z",
+   "listed": 99.68056687842717,
+   "result": "ok",
+   "cash": 100.429505
+  },
+  {
+   "mint": "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
+   "at": "2026-12-10T19:42:43.117Z",
+   "listed": 98.95669510507314,
+   "result": "ok",
+   "cash": 99.177704
+  },
+  {
+   "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+   "at": "2026-12-10T19:42:44.170Z",
+   "listed": 99.83532189152787,
+   "result": "ok",
+   "cash": 99.834124
+  },
+  {
+   "mint": "FBZjKfyDuWRBHqfq93w3WmCAvJGJCkPnueQ8Vtgppump",
+   "at": "2026-12-10T19:42:45.208Z",
+   "listed": 102.74127424681267,
+   "result": "ok",
+   "cash": 101.5864
+  },
+  {
+   "mint": "AMC1qwR9KhiyrQBRPrxnfo4JfMeMZqEBvt5tgTytNNoc",
+   "at": "2026-12-10T19:42:46.301Z",
+   "listed": 102.07524983708781,
+   "result": "ok",
+   "cash": 101.887249
+  },
+  {
+   "mint": "HgTGdc29D5bDMrDvsCLnorxz899VyDj7ZN7FPa6vpump",
+   "at": "2026-12-10T19:42:47.346Z",
+   "listed": 101.07540895686559,
+   "result": "ok",
+   "cash": 99.1637
+  },
+  {
+   "mint": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+   "at": "2026-12-10T19:42:48.417Z",
+   "listed": 100.60897801164353,
+   "result": "ok",
+   "cash": 100.807673
+  },
+  {
+   "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+   "at": "2026-12-10T19:42:49.472Z",
+   "listed": 101.08232845655178,
+   "result": "ok",
+   "cash": 100.670379
+  },
+  {
+   "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+   "at": "2026-12-10T19:42:50.517Z",
+   "listed": 101.33197382618354,
+   "result": "ok",
+   "cash": 101.229817
+  },
+  {
+   "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+   "at": "2026-12-10T19:42:51.565Z",
+   "listed": 100.42158342359177,
+   "result": "ok",
+   "cash": 100.377
+  },
+  {
+   "mint": "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ",
+   "at": "2026-12-10T19:42:52.612Z",
+   "listed": 99.79807959582902,
+   "result": "ok",
+   "cash": 99.905695
+  },
+  {
+   "mint": "7egTJXPHWMFRwiNF9SNxvDdxhH6VnSMHPh11yYqzditj",
+   "at": "2026-12-10T19:42:53.664Z",
+   "listed": 101.33249917695012,
+   "result": "ok",
+   "cash": 100.7758
+  },
+  {
+   "mint": "NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztbKFxNjv",
+   "at": "2026-12-10T19:42:54.710Z",
+   "listed": 99.90592122120475,
+   "result": "ok",
+   "cash": 100.179772
+  },
+  {
+   "mint": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
+   "at": "2026-12-10T19:42:55.748Z",
+   "listed": 99.22517708972461,
+   "result": "ok",
+   "cash": 98.69583
+  },
+  {
+   "mint": "CQAQvPVQVYJ5sP2bQSCRemkMMi9JzFvuw19MiexEpump",
+   "at": "2026-12-10T19:42:56.786Z",
+   "listed": 105.01397584816175,
+   "result": "ok",
+   "cash": 104.549094
+  },
+  {
+   "mint": "4qsoLNAv7EwPSuGMaMqU76wyVT5Be4h7Sg2AMdF7pump",
+   "at": "2026-12-10T19:42:57.822Z",
+   "listed": 101.042830492956,
+   "result": "ok",
+   "cash": 100.475428
+  },
+  {
+   "mint": "H48h6c9er45UCrRhTwwjFCgXjTTVVYnZCXqQf5TYpump",
+   "at": "2026-12-10T19:42:58.876Z",
+   "listed": 100.63051776920001,
+   "result": "ok",
+   "cash": 100.149103
+  },
+  {
+   "mint": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
+   "at": "2026-12-10T19:42:59.911Z",
+   "listed": 99.66406034778917,
+   "result": "ok",
+   "cash": 99.855109
+  },
+  {
+   "mint": "pAQkvqWRPAiDc2ipJYpmHitKkYQTkUKFERas52kpump",
+   "at": "2026-12-10T19:43:00.970Z",
+   "listed": 103.0534128274723,
+   "result": "ok",
+   "cash": 102.515516
+  },
+  {
+   "mint": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+   "at": "2026-12-10T19:43:02.004Z",
+   "listed": 101.34544801649552,
+   "result": "ok",
+   "cash": 100.449
+  },
+  {
+   "mint": "Ry6JNmyUZ4BehgEg64iGkVJjww4mmWuUXHFAdegpump",
+   "at": "2026-12-10T19:43:03.059Z",
+   "listed": 101.25079468251029,
+   "result": "ok",
+   "cash": 100.749363
+  },
+  {
+   "mint": "D4BPL1zvhhJbxUdgi2qVUtjx4jeQWyUr2PAUjKc9rN5x",
+   "at": "2026-12-10T19:43:04.093Z",
+   "listed": 100.00232236274172,
+   "result": "ok",
+   "cash": 99.479868
+  },
+  {
+   "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+   "at": "2026-12-10T19:43:05.135Z",
+   "listed": 101.34003914341172,
+   "result": "ok",
+   "cash": 101.7223
+  },
+  {
+   "mint": "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG",
+   "at": "2026-12-10T19:43:06.180Z",
+   "listed": 100.3502235173608,
+   "result": "ok",
+   "cash": 100.334181
+  },
+  {
+   "mint": "G3ggBWd6DoyvveR41qZpMpFBPECSHTraddtY6wxpump",
+   "at": "2026-12-10T19:43:07.215Z",
+   "listed": 0.003585417179481733,
+   "result": "ok",
+   "cash": 0.003573
+  },
+  {
+   "mint": "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m",
+   "at": "2026-12-10T19:43:08.252Z",
+   "listed": 99.78370091795614,
+   "result": "ok",
+   "cash": 99.644491
+  }
+ ]
+}
