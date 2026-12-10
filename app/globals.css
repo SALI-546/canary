@@ -692,9 +692,10 @@ main.wrap:has(.home) { padding-block: 0; }
   .bcard:not(.still) .roost { --w: 66px; right: 8px; }
   .dash > .stack, .tv-pair { grid-template-columns: minmax(0, 1fr); }
   .thead-a :is(.star, .icon-btn) { width: 44px; height: 44px; }
-  .verdict { margin-top: 40px; padding: 22px 20px; }
+  .thead:has(+ .verdict:not(.red)) .thead-a { flex-wrap: wrap; max-width: 184px; }
+  .verdict { margin-top: 30px; padding: 22px 20px; }
   .verdict.red { margin-top: 22px; padding-top: 118px; }
-  .verdict .roost { --w: 150px; right: 18px; }
+  .verdict .roost { --w: 138px; right: 18px; }
   .vcard { padding-right: 20px; }
   .vcard.red { padding-top: 92px; }
   .chart { height: 300px; }
