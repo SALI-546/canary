@@ -1,0 +1,67 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { judge, type Signals } from "./verdict.ts";
+
+const clean: Signals = {
+  ageMin: 2000, liquidity: 115_000, onCurve: false, mint: "no", freeze: "no", honeypot: null,
+  top10: 23, holders: 2815, dev: 0.04, verified: true, listed: false, score: 83, nsfw: false,
+  buys: 100, sells: 90, traders: 80, changeH1: 1, changeH24: 5,
+};
+const v = (o: Partial<Signals> = {}) => judge({ ...clean, ...o });
+
+test("a clean token is green", () => assert.equal(v().level, "green"));
+test("missing data is never green", () => {
+  for (const k of ["mint", "freeze", "top10", "dev", "liquidity", "ageMin"] as const)
+    assert.notEqual(v({ [k]: null }).level, "green", k);
+});
+test("honeypot is red", () => assert.equal(v({ honeypot: true }).level, "red"));
+test("drained pool is red despite a good score", () => {
+  const r = v({ liquidity: 0.006, dev: 82, top10: 89, verified: false, score: 62 });
+  assert.equal(r.level, "red");
+  assert.equal(r.sentence, "there's no money left in the pool, and the developer holds 82% of it.");
+});
+test("newborn with a few wallets and a crash is red", () => {
+  const r = v({ ageMin: 2, liquidity: 466, onCurve: true, top10: null, holders: null, verified: false, score: 20, buys: 8, sells: 9, traders: 3, changeH1: -65, changeH24: -65 });
+  assert.equal(r.level, "red");
+});
+test("unmeasured newborn is too early, not red", () => {
+  const r = v({ ageMin: 2, liquidity: 0, onCurve: true, mint: null, freeze: null, top10: null, dev: null, verified: false, score: 1, buys: 1, sells: 0, traders: 1, changeH1: 0, changeH24: 0 });
+  assert.equal(r.level, "amber");
+  assert.equal(r.lead, "Too early to tell");
+});
+test("tokenized asset with issuer controls is amber", () => assert.equal(v({ mint: "yes", freeze: "yes", top10: 75, holders: 69_967, liquidity: 400_000 }).level, "amber"));
+test("a verified tokenized stock with a modest pool is a catch, not a trap", () => {
+  const stock = { mint: "yes", freeze: "yes", top10: 63, holders: 6847, liquidity: 105_000, dev: 0 } as const;
+  assert.equal(v({ ...stock, listed: true }).lead, "Know the catch");
+  assert.equal(v({ ...stock, listed: false }).level, "red"); // same controls, but nobody vouches for it
+  assert.equal(v({ ...stock, listed: true, liquidity: 400 }).level, "red"); // official, but you still can't sell
+});
+test("impossible concentration is ignored and never green", () => {
+  const r = v({ top10: 103.9 });
+  assert.notEqual(r.level, "green");
+  assert.ok(r.unknown.some((u) => u.includes("inconsistent")));
+});
+test("mint authority with little liquidity is red", () => assert.equal(v({ mint: "yes", liquidity: 3000 }).level, "red"));
+test("USDC is never red", () => {
+  const r = v({ mint: "yes", freeze: "yes", liquidity: null, ageMin: null, dev: null, top10: 40, holders: 9_658_730 });
+  assert.equal(r.level, "amber");
+});
+test("implausible newborn liquidity is not good news", () => {
+  const r = v({ ageMin: 2, liquidity: 12_200_000 });
+  assert.equal(r.level, "amber");
+  assert.ok(!r.good.some((g) => g.includes("liquidity")));
+});
+test("a verified stablecoin with concentrated holders is not red", () => {
+  assert.equal(v({ mint: "yes", freeze: "yes", top10: 99, holders: 60_000, liquidity: 9_900_000 }).level, "amber");
+});
+test("a token that can't be sold near its price is red, however good the rest looks", () => {
+  const r = v({ exit: 0.0001 });
+  assert.equal(r.level, "red");
+  assert.equal(r.sentence, "$100 of it sells for less than $1.");
+});
+test("the sell test doesn't condemn a newborn", () => assert.notEqual(v({ exit: 0.4, ageMin: 5 }).level, "red"));
+test("no buyer at all is red", () => assert.equal(v({ exit: 0 }).level, "red"));
+test("a big verified token nobody will buy is never green", () => assert.equal(v({ exit: 0, holders: 200_000, liquidity: 50_000 }).level, "amber"));
+test("being official doesn't excuse two serious problems", () => {
+  assert.equal(v({ listed: true, liquidity: 12_000, dev: 45, changeH24: -70 }).level, "red");
+});
