@@ -109,8 +109,8 @@ export async function feed(mode: View): Promise<Token[]> {
     .filter((t) => !t.signals.nsfw && !RUDE.test(`${t.name} ${t.symbol}`));
 }
 
-/** Some names arrive with HTML entities in them. */
-const plain = (s: string) => s.replace(/&(amp|quot|#0?39|lt|gt);/g, (_, k) => ({ amp: "&", quot: '"', lt: "<", gt: ">" })[k as string] ?? "'");
+/** Some names arrive with HTML entities in them, others with invisible characters that flip the text to imitate another token. */
+const plain = (s: string) => s.replace(/[\u0000-\u001f\u007f\u200b\u200c\u200e\u200f\u202a-\u202e\u2060-\u2069\ufeff]/g, "").replace(/&(amp|quot|#0?39|lt|gt);/g, (_, k) => ({ amp: "&", quot: '"', lt: "<", gt: ">" })[k as string] ?? "'");
 
 function build(address: string, pool: any, info: any, base: any, dexes?: Map<string, any>): Token {
   const s = signals(pool, info, base);
@@ -119,7 +119,7 @@ function build(address: string, pool: any, info: any, base: any, dexes?: Map<str
   return {
     address,
     name: plain(info?.name ?? base?.name ?? "Unnamed"),
-    symbol: info?.symbol ?? base?.symbol ?? "?",
+    symbol: plain(info?.symbol ?? base?.symbol ?? "?"),
     image: httpsOnly(info?.image?.small ?? info?.image_url ?? base?.image_url),
     createdAt: a?.pool_created_at ?? null,
     dex: (dexId && dexes?.get(dexId)?.name) ?? dexId ?? null,
@@ -223,7 +223,7 @@ export async function suggest(query: string): Promise<Suggestion[]> {
   const out = new Map<string, Suggestion>();
   for (const p of r.data ?? []) {
     const address = tokenOf(p), t = names.get(`solana_${address}`);
-    if (t && named.has(address) && !out.has(address)) out.set(address, { address, name: t.name, symbol: t.symbol, image: httpsOnly(t.image_url), pool: num(p.attributes.reserve_in_usd) });
+    if (t && named.has(address) && !out.has(address)) out.set(address, { address, name: plain(t.name), symbol: plain(t.symbol), image: httpsOnly(t.image_url), pool: num(p.attributes.reserve_in_usd) });
   }
   const list = [...out.values()];
   if (!real?.address) return list.slice(0, 6);
