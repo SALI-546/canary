@@ -89,7 +89,7 @@ const LISTS: Record<View, string[]> = {
 };
 
 // Anyone can name a token anything. These stay out of the lists we show unasked; searching still finds them.
-const RUDE = /n[i1]gg|f[a4]g+ot|\bk[i1]kes?\b|\bspics?\b|\bchinks?\b|retard|\brap(e|ist)s?\b|hitler|\bnazi|\bjews?\b|\btrann(y|ies)\b|porn|\bcum|pussy|\bcocks?\b|\bdicks?\b|penis|whore|\bsluts?\b|\bfuck|\bshit/i;
+const RUDE = /n[i1]gg|f[a4]g+ot|\bk[i1]kes?\b|\bspics?\b|\bchinks?\b|retard|\brap(e|ist)s?\b|hitler|\bnazi|\bjews?\b|\btrann(y|ies)\b|porn|\bcum\b|pussy|\bcocks?\b|\bdicks?\b|penis|whore|\bsluts?\b|\bfuck|\bshit/i;
 
 /** Newborns are sampled from three ages (about 1, 4 and 9 minutes) so the feed shows how they evolve.
  *  12 per page keeps us near 40 API calls a minute while someone is watching. */
@@ -118,8 +118,8 @@ function build(address: string, pool: any, info: any, base: any, dexes?: Map<str
   const dexId: string | undefined = pool?.relationships?.dex?.data?.id;
   return {
     address,
-    name: plain(info?.name ?? base?.name ?? "Unnamed"),
-    symbol: plain(info?.symbol ?? base?.symbol ?? "?"),
+    name: plain(info?.name ?? base?.name ?? "") || "Unnamed",
+    symbol: plain(info?.symbol ?? base?.symbol ?? "") || "?",
     image: httpsOnly(info?.image?.small ?? info?.image_url ?? base?.image_url),
     createdAt: a?.pool_created_at ?? null,
     dex: (dexId && dexes?.get(dexId)?.name) ?? dexId ?? null,
