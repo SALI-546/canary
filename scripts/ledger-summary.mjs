@@ -22,8 +22,8 @@ const snapshots = readdirSync(DIR).filter((f) => f.endsWith(".proof.json")).sort
       for (const r of read(file).rows) {
         if (bird.get(r.mint) !== name) continue;
         n.total++;
-        // Cash received against what the same tokens are listed at when we came back.
-        const kept = r.cash !== null && r.listed ? r.cash / r.listed : null;
+        // Cash received for what was worth $100 when we judged it, so a crash counts against us.
+        const kept = r.cash !== null ? r.cash / 100 : null;
         if (/ROUTE|TRADABLE/.test(r.result)) n.none++;
         else if (kept === null) n.unknown++;
         else if (kept >= 0.9) n.full++;

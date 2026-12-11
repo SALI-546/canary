@@ -7,7 +7,6 @@ import { CashOut, Ticker } from "@/components/Landing";
 import { Roost } from "@/components/Roost";
 import { SearchBox } from "@/components/SearchBox";
 import { LevelIcon } from "@/components/Verdict";
-import ledger from "@/data/ledger.json";
 import proof from "@/data/proof.json";
 import { cash } from "@/lib/format";
 
@@ -78,7 +77,7 @@ export default function Home() {
 
       <section className="evidence">
         <div className="sh"><h2>We tried it on {proof.sampled} tokens</h2>
-          <p>{levels[2].bad} of the {bad} that paid back less than half were hanging birds. All {levels[0].total} singing birds paid $90 or more for $100. {ledger.verdicts} more verdicts are stamped on Solana, so we can&apos;t change them later.</p>
+          <p>{levels[2].bad} of the {bad} that paid back less than half were hanging birds. All {levels[0].total} singing birds could be sold that day, but three were empty by morning. They had fake crowds of owners, and Canary <Link className="link" href="/proof#fooled">now checks for that</Link>.</p>
           <Link className="btn quiet" href="/proof">See the track record, misses included</Link></div>
         <div className="panel">
           <div className="dots">{levels.map((l) => (

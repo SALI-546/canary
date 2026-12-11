@@ -16,17 +16,17 @@
       {
        "name": "green",
        "total": 10,
-       "full": 10,
+       "full": 9,
        "part": 0,
-       "bad": 0,
+       "bad": 1,
        "none": 0,
        "unknown": 0
       },
       {
        "name": "amber",
        "total": 46,
-       "full": 42,
-       "part": 1,
+       "full": 38,
+       "part": 5,
        "bad": 0,
        "none": 3,
        "unknown": 0
@@ -36,6 +36,39 @@
        "total": 47,
        "full": 13,
        "part": 5,
+       "bad": 19,
+       "none": 10,
+       "unknown": 0
+      }
+     ]
+    },
+    {
+     "hours": 6,
+     "after": 6,
+     "levels": [
+      {
+       "name": "green",
+       "total": 10,
+       "full": 8,
+       "part": 0,
+       "bad": 2,
+       "none": 0,
+       "unknown": 0
+      },
+      {
+       "name": "amber",
+       "total": 46,
+       "full": 36,
+       "part": 6,
+       "bad": 1,
+       "none": 3,
+       "unknown": 0
+      },
+      {
+       "name": "red",
+       "total": 47,
+       "full": 10,
+       "part": 8,
        "bad": 19,
        "none": 10,
        "unknown": 0

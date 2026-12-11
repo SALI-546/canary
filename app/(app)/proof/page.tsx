@@ -45,20 +45,20 @@ export default function Page() {
 
       <div className="claims">
         <div className="red"><div><b className="num">{red.bad} of {under}</b><p>tokens that paid less than half their listed price all had a hanging bird.</p></div></div>
-        <div className="green"><div><b className="num">{green.full} of {green.total}</b><p>singing birds paid $90 or more for $100 of tokens.</p></div></div>
+        <div className="green"><div><b className="num">{green.full} of {green.total}</b><p>singing birds paid $90 or more that day. <a className="link" href="#fooled">Three of them didn&apos;t last</a>.</p></div></div>
         <div><div><b className="num">{s.exact} of {s.total}</b><p>sales run by Solana in simulation landed within 1% of the quote Canary shows.</p></div></div>
       </div>
 
       <section id="ledger">
         <h2>Stamped on Solana before we knew</h2>
-        <p>Anyone can claim they saw it coming. So twice a day we save a verdict on about 100 tokens and write the file&apos;s fingerprint into a Solana transaction. Change one letter and the fingerprint no longer matches. Then we come back after 1, 6 and 24 hours and try to sell each one.</p>
+        <p>Anyone can claim they saw it coming. So twice a day we save a verdict on about 100 tokens and write the file&apos;s fingerprint into a Solana transaction. Change one letter and the fingerprint no longer matches. Then we come back after 1, 6 and 24 hours and ask what $100 of each one, at the price we saw, would sell for.</p>
         <div className="ledger">{[...ledger.snapshots].reverse().map((x) => (
           <div className="panel" key={x.id}>
             <div className="bar"><h3>{day(x.at)}</h3><a className="link" href={`https://solscan.io/tx/${x.signature}`} target="_blank" rel="noreferrer">See the stamp on Solana</a></div>
             <dl className="rows">
               {x.checks.map((c) => {
                 const [g, , r] = c.levels, low = c.levels.reduce((t, l) => t + l.bad, 0);
-                return <div key={c.hours}><dt>{c.after === 1 ? "One hour" : `${c.after} hours`} later</dt><dd>{g.full} of {g.total} singing birds still sell. {r.bad} of the {low} that pay under half were hanging.</dd></div>;
+                return <div key={c.hours}><dt>{c.after === 1 ? "One hour" : `${c.after} hours`} later</dt><dd>{g.full} of {g.total} singing birds still paid $90 or more. {r.bad} of the {low} that paid under half were hanging.</dd></div>;
               })}
               {(x.checks.at(-1)?.hours ?? 0) < 24 && <div><dt>Next check</dt><dd className="mute">{[1, 6, 24].find((h) => h > (x.checks.at(-1)?.hours ?? 0))} hours after the stamp</dd></div>}
               <div><dt>Tokens judged</dt><dd className="num">{x.tokens}</dd></div>
@@ -68,9 +68,16 @@ export default function Page() {
         ))}</div>
       </section>
 
+      <section id="fooled">
+        <h2>The birds that fooled us</h2>
+        <p>Ten birds sang in our first batch. By the next morning, three of those tokens were worth almost nothing. They had looked perfect: nobody could create more, the pool held up to $2 million, and ownership was spread out.</p>
+        <p>Then we looked at who owned tokens like these. Thirty of the top wallets held the exact same amount. That isn&apos;t a crowd. It&apos;s most likely one person with thousands of wallets.</p>
+        <p>So we taught Canary to spot it. On 11 December we checked 156 busy tokens. Our first rules called 25 of them clean, and 14 of those had a fake crowd. Today all 14 hang upside down, and only tokens CoinGecko has verified or lists can sing. <Link className="link" href="/token/pAQkvqWRPAiDc2ipJYpmHitKkYQTkUKFERas52kpump">See one for yourself</Link>.</p>
+      </section>
+
       <section>
         <h2>What $100 of each token really sold for</h2>
-        <p>Grouped by the bird. The bird was worked out from CoinGecko data only. It did not get to see the sale quote.</p>
+        <p>Grouped by the bird, on the first afternoon. The bird was worked out from CoinGecko data only. It did not get to see the sale quote.</p>
         <Bars rows={a.levels} label={(n) => BIRDS[n as keyof typeof BIRDS]} caption="Cash received for $100 of tokens, by Canary verdict" />
       </section>
 
@@ -98,9 +105,10 @@ export default function Page() {
         <h2>Where we were wrong, and what this doesn&apos;t show</h2>
         <ul className="reasons none">
           <li>A hanging bird isn&apos;t always unsellable. {red.full} of {red.total} still paid $90 or more. Some of those are red for other reasons, such as one person holding nearly everything.</li>
+          <li>For our first few hours online, this page compared the cash with the price at the time of the check. A token that had crashed could still look fine. It now counts from the price when we judged it.</li>
           <li>{a.levels[1].none} shivering birds had no buyer for $100. That bird means &quot;be careful&quot;, not &quot;you can get out&quot;.</li>
           {s.misses.length > 0 && <li>{s.misses.length} simulated sales were off by more than 1%. {s.misses.every((m) => m.executed > m.quoted) ? "Each time the seller got more, because the price moved in between." : "Prices move in the seconds between the quote and the sale."}</li>}
-          <li>These numbers come from our first set of rules. After seeing two tokenized stocks wrongly called dangerous, we changed the rules for tokens whose issuer is known. The measurements above are unchanged.</li>
+          <li>These numbers come from our first set of rules. Since then we have loosened them for tokens whose issuer is known, and tightened them for fake crowds. The measurements above are unchanged.</li>
           <li>Only {s.total} of the {proof.sampled} tokens could be run on Solana. The rest had no holder we could find, or the sale was worth less than $1.</li>
           <li>The quotes came first and the birds up to 15 minutes later, so some newborns had already fallen when we judged them.</li>
           <li>&quot;No buyer found&quot; on a token minutes old can mean Jupiter hasn&apos;t listed it yet.</li>
@@ -113,7 +121,7 @@ export default function Page() {
         <h2>Check it yourself</h2>
         <p>For every token: CoinGecko gives the listed price, Jupiter gives a live quote, then a Solana node runs the sale from the public address of a wallet that holds it. Nothing is signed or sent. The scripts are in the repository.</p>
         <p className="row try">
-          <a className="btn quiet" href="/proof-sales.jsonl" download>Sales data</a><a className="btn quiet" href="/proof-agreement.json" download>Verdict data</a><a className="btn quiet" href="/proof-verdicts.json" download>One-hour data</a><a className="btn quiet" href="/proof-first-run.jsonl" download>First sample</a>
+          <a className="btn quiet" href="/proof-sales.jsonl" download>Sales data</a><a className="btn quiet" href="/proof-agreement.json" download>Verdict data</a><a className="btn quiet" href="/proof-verdicts.json" download>One-hour data</a><a className="btn quiet" href="/proof-first-run.jsonl" download>First sample</a><a className="btn quiet" href="/proof-fake-crowds.json" download>Fake crowds</a>
         </p>
       </section>
     </article>
