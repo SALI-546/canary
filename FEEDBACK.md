@@ -1,6 +1,6 @@
 # Feedback on the CoinGecko API
 
-From building Canary, which turns CoinGecko's on-chain data into a plain-English safety verdict for Solana's long tail. Figures were measured on 10 December 2026 on the Analyst plan.
+From building Canary, which turns CoinGecko's on-chain data into a plain-English safety verdict for Solana's long tail. Figures were measured on 10 and 11 December 2026 on the Analyst plan.
 
 ## What made Canary possible
 
@@ -23,7 +23,13 @@ Sorting `megafilter` by 24-hour change, with at least 100 trades, returned 40 to
 
 `/tokens/{USDC}/pools` starts with "MONERO / USDC" and "GRAM / USDC", the second claiming $9.9 billion in reserves. The inflated side is the unknown token, priced by its own pool. Counting only the verified side of a pair in `reserve_in_usd` would remove them.
 
-### 4. Holder data is missing where it matters most
+### 4. Scam factories earn trust scores above 80
+
+Of 156 busy tokens we checked on 11 December, 18 have thirty top wallets that hold the exact same amount. [One](https://www.geckoterminal.com/solana/tokens/pAQkvqWRPAiDc2ipJYpmHitKkYQTkUKFERas52kpump) scores 83 with 100 out of 100 for its pool, because it has $2.8 million in it and nobody owns much. Three tokens of this family that we were watching were emptied within a day.
+
+Your holder data already catches it: when `21_40` is exactly twice `11_20`, all thirty wallets hold the same. We now use that check, and it would fit well inside `gt_score`.
+
+### 5. Holder data is missing where it matters most
 
 `holders.distribution_percentage` was empty for 31 of 32 newborns and 37 of 40 top gainers. In our 103 recorded tokens it was empty for 18 and above 100% for 4. A `null` with a reason ("not indexed yet", "too few holders") would let apps say something true.
 

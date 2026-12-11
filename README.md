@@ -22,7 +22,7 @@ Price sites show the price. Canary tries to sell.
 
 | | |
 |---|---|
-| **Check a token** | One sentence and one color, then the reasons: who can create more, who can lock yours, who holds it, how much money is in the pool. |
+| **Check a token** | One sentence and one color, then the reasons: who can create more, who can lock yours, whether its owners look real, how much money is in the pool. |
 | **Sell test** | Type an amount and see the cash you'd get right now. "Prove it on Solana" runs that sale through Solana itself, in simulation. |
 | **Spot copies** | Search "USDC" and find the one original among ten look-alikes that claim to hold billions. |
 | **Check a wallet** | What every token in a wallet would really sell for, next to what the prices claim. |
@@ -61,7 +61,7 @@ CoinGecko is the product's eyes. Every verdict is built from its data, and nothi
 | `/onchain/networks/solana/new_pools` | New tokens, sampled at about 1, 4 and 9 minutes old |
 | `/onchain/networks/solana/trending_pools` | Trending |
 | `/onchain/pools/megafilter` (Analyst) | Top gainers and most traded. It also picks the tokens in our track record, by pool size and age |
-| `/onchain/networks/solana/tokens/{address}/info` | **The verdict**: mint and freeze authority, honeypot flag, top 10 holders, developer holdings, trust score, launchpad status |
+| `/onchain/networks/solana/tokens/{address}/info` | **The verdict**: mint and freeze authority, holder distribution, fake crowds, developer holdings, honeypot flag, trust score, launchpad status |
 | `/onchain/networks/solana/tokens/{address}` and `/tokens/multi` | Price, supply and pool size for one token or a whole wallet |
 | `/onchain/networks/solana/tokens/{address}/pools` | The token's main pool |
 | `/onchain/networks/solana/pools/{pool}/ohlcv` | Charts |
@@ -91,8 +91,8 @@ One serious problem is enough for a red bird, and so are two medium ones. Establ
 
 | Bird | When |
 |---|---|
-| 🔴 Hanging | Known honeypot · under $1,000 in the pool · developer holds half or more · top 10 wallets hold over 90% · $100 sells for under $50, or nobody will buy it · down 80% or more · the team can create more and the pool is nearly empty |
-| 🟢 Singing | Nobody can create more or lock yours · at least $25,000 in the pool · over 6 hours old · top 10 wallets under 50% · developer under 10% · verified, or a trust score of 60 or more |
+| 🔴 Hanging | Known honeypot · under $1,000 in the pool · developer holds half or more · top 10 wallets hold over 90% · 30 top wallets hold the exact same amount · $100 sells for under $50, or nobody will buy it · down 80% or more · the team can create more and the pool is nearly empty |
+| 🟢 Singing | Nobody can create more or lock yours · at least $25,000 in the pool · over 6 hours old · top 10 wallets under 50% · developer under 10% · verified by CoinGecko, or listed there with a trust score of 60 or more |
 | 🟡 Shivering | Everything in between, and anything too new to know |
 
 ## Does it work?
@@ -110,7 +110,15 @@ On 10 December 2026 we asked what $100 of 127 tokens would really sell for and c
 - 8 yellow tokens had no buyer at all. Most new tokens can't be judged yet, which is why they aren't green.
 - In 71 of 73 simulated sales, the cash that arrived was within 1% of the quote.
 
-One run proves little, so Canary keeps recording new batches on Solana and checking them 1, 6 and 24 hours later. Results are on the [track record](https://askcanary.vercel.app/proof) page.
+### The birds that fooled us
+
+Three of those 11 singing birds were worth almost nothing by the next morning, although they had passed every check: nobody could create more, the pool held up to $2 million, ownership was spread out, and the one we could still read had a trust score of 83.
+
+They came from a family of tokens whose top wallets hold the exact same amount, which is what one person with thousands of wallets looks like. CoinGecko's holder data gives it away: when wallets 21 to 40 hold exactly twice as much as wallets 11 to 20, all thirty hold the same.
+
+Canary now checks for that. On 11 December we took 156 busy tokens. Our old rules called 25 of them clean, and 14 of those had a fake crowd ([data](public/proof-fake-crowds.json)). All 14 are red now, and only tokens CoinGecko has verified or lists can be green.
+
+One run proves little, so Canary keeps recording new batches on Solana and checking them 1, 6 and 24 hours later. Results, misses included, are on the [track record](https://askcanary.vercel.app/proof) page.
 
 ## Limits
 
