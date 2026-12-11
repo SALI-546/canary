@@ -1,7 +1,7 @@
 import "server-only";
 import { sellQuote } from "./jupiter";
 import { judge, type Signals, type YesNo } from "./verdict";
-import { ADDRESS, TEST_SIZES, type Candle, type Detail, type ExitResult, type Market, type SearchReport, type Suggestion, type Token, type Trade, type View } from "./types";
+import { ADDRESS, TEST_SIZES, WSOL, type Candle, type Detail, type ExitResult, type Market, type SearchReport, type Suggestion, type Token, type Trade, type View } from "./types";
 
 const ROOT = "https://pro-api.coingecko.com/api/v3";
 const GLOBAL = /^\/(search|pools\/megafilter)/;
@@ -12,32 +12,64 @@ export class ApiError extends Error {
 
 /* The API is loosely typed JSON; everything is normalised right here. */
 /* eslint-disable @typescript-eslint/no-explicit-any */
+// A ceiling on what one server instance may spend, so a flood of requests can't drain the month's quota.
+// In memory, like the visitor limit: it caps each instance, not the whole deployment.
+const PER_MINUTE = 400, PER_DAY = 30_000; // one cold visit to the overview alone takes about 130
+const spent = { minute: 0, day: 0, minuteEnds: 0, dayEnds: 0 };
+function spend() {
+  const now = Date.now();
+  if (now > spent.minuteEnds) { spent.minute = 0; spent.minuteEnds = now + 60_000; }
+  if (now > spent.dayEnds) { spent.day = 0; spent.dayEnds = now + 86_400_000; }
+  if (spent.minute >= PER_MINUTE || spent.day >= PER_DAY) throw new ApiError(429, "CoinGecko budget spent");
+  spent.minute++; spent.day++;
+}
+
 async function load(path: string): Promise<any> {
   const key = process.env.COINGECKO_API_KEY?.trim();
   if (!key) throw new ApiError(500, "COINGECKO_API_KEY is not set");
+  spend();
   const url = /^\/(simple|coins|search\?)/.test(path) ? ROOT + path : `${ROOT}/onchain${GLOBAL.test(path) ? "" : "/networks/solana"}${path}`;
   const ask = () => fetch(url, { headers: { "x-cg-pro-api-key": key }, cache: "no-store", signal: AbortSignal.timeout(8000) });
   // One more try when the service hiccups (a timeout or a server error), never when it says no.
   let r = await ask().catch(() => null);
-  if (!r || r.status === 408 || r.status >= 500) { await new Promise((f) => setTimeout(f, 400)); r = await ask(); }
+  if (!r || r.status === 408 || r.status >= 500) { await new Promise((f) => setTimeout(f, 400)); spend(); r = await ask(); }
   if (!r.ok) throw new ApiError(r.status, `CoinGecko returned ${r.status}`);
   return r.json();
 }
 
 // Next's fetch cache serves stale data first, which would show old tokens as "just born".
-// This one never returns anything older than its limit, and shares in-flight requests.
-const cache = new Map<string, { until: number; value: Promise<any> }>();
+// This one never returns anything older than the caller's limit, and shares in-flight requests.
+type Entry = { at: number; value: Promise<any>; arrived?: boolean };
+const cache = new Map<string, Entry>();
+const missing = new Map<string, number>(); // addresses CoinGecko doesn't know, so asking again is wasted
+const SPARE = 600_000; // how old an answer may be and still stand in when we are over a limit
 function get(path: string, seconds: number): Promise<any> {
   const now = Date.now();
   const hit = cache.get(path);
-  if (hit && hit.until > now) return hit.value;
-  if (cache.size > 500) for (const [k, v] of cache) if (v.until < now) cache.delete(k);
-  if (cache.size > 1000) cache.clear();
-  const value = load(path);
-  cache.set(path, { until: now + seconds * 1000, value });
-  value.catch(() => cache.delete(path));
-  return value;
+  if (hit && now - hit.at < seconds * 1000) return hit.value;
+  if ((missing.get(path) ?? 0) > now) return Promise.reject(new ApiError(404, "CoinGecko returned 404"));
+  if (cache.size > 800) for (const [k, v] of cache) if (now - v.at > SPARE) cache.delete(k);
+  if (cache.size > 1500) cache.clear();
+  if (missing.size > 2000) missing.clear();
+  // Only an answer that really arrived, and recently, may be put back or served again.
+  const last = hit?.arrived && now - hit.at < SPARE ? hit : null;
+  const entry: Entry = { at: now, value: Promise.resolve() };
+  entry.value = load(path).then(
+    (v) => { entry.arrived = true; return v; },
+    (e) => {
+      if (e instanceof ApiError && e.status === 404) missing.set(path, Date.now() + 60_000);
+      if (cache.get(path) === entry) { if (last) cache.set(path, last); else cache.delete(path); }
+      // Over a limit, ours or CoinGecko's: a few minutes old beats nothing. Everyone sharing this request gets it.
+      if (last && over(e)) return last.value;
+      throw e;
+    });
+  cache.set(path, entry);
+  return entry.value;
 }
+const over = (e: unknown) => e instanceof ApiError && e.status === 429;
+/** For data a verdict can do without. Not when we are over a limit: then the whole answer waits, because a token
+ *  judged without its safety data would look better than it is. */
+const optional = (e: unknown) => { if (over(e)) throw e; return null; };
 
 const num = (x: unknown): number | null => {
   if (x === null || x === undefined || x === "") return null;
@@ -54,18 +86,22 @@ const tokenOf = (pool: any): string => pool.relationships.base_token.data.id.rep
 
 const CURVES = new Set(["pump-fun", "meteora-dbc", "raydium-launchlab"]);
 
-/** Dollars like USDC are what other tokens are priced in, so no pool counts as theirs. For the ones CoinGecko lists and
- *  has verified, use the total across all their pools. For anything else that total is easy to fake, so leave it unknown. */
-const totals = (pool: any, info: any, base: any) => (!pool && info?.coingecko_coin_id && info?.gt_verified === true ? base : null);
+/** An official token is one CoinGecko both lists and has verified. Only for those do we trust the totals across all
+ *  pools: for anything else they are easy to fake. Dollars like USDC have no pool of their own, so the total is all there is. */
+const official = (info: any) => !!info?.coingecko_coin_id && info?.gt_verified === true;
+const most = (pool: number | null, total: number | null) => (pool === null || (total !== null && total > pool) ? total : pool);
 
 function signals(pool: any, info: any, base: any): Signals {
   const a = pool?.attributes;
   const h1 = a?.transactions?.h1;
   const dex: string | undefined = pool?.relationships?.dex?.data?.id;
   const created = a?.pool_created_at ? Date.parse(a.pool_created_at) : NaN;
+  const inPool = num(a?.reserve_in_usd), total = official(info) ? num(base?.total_reserve_in_usd) : null;
+  const liquidity = most(inPool, total);
   return {
     ageMin: Number.isNaN(created) ? null : Math.max(0, (Date.now() - created) / 60_000),
-    liquidity: num(a?.reserve_in_usd) ?? num(totals(pool, info, base)?.total_reserve_in_usd),
+    liquidity,
+    allPools: liquidity !== null && liquidity !== inPool,
     onCurve: !!dex && CURVES.has(dex) && info?.launchpad_details?.completed !== true,
     mint: yesNo(info?.mint_authority),
     freeze: yesNo(info?.freeze_authority),
@@ -108,11 +144,37 @@ export async function feed(mode: View): Promise<Token[]> {
     for (const p of mode === "new" ? page.data.slice(0, 12) : page.data) if (!pools.has(tokenOf(p))) pools.set(tokenOf(p), p);
   }
   const addresses = [...pools.keys()];
-  const infos = await Promise.all(addresses.map((a) => get(`/tokens/${a}/info`, 120).catch(() => null)));
+  // Safety data moves slowly once a token is a few hours old; newborns change by the minute.
+  const [infos, known] = await Promise.all([
+    Promise.all(addresses.map((a) => get(`/tokens/${a}/info`, mode === "new" ? 120 : 600).catch(optional))),
+    basics(addresses),
+  ]);
 
-  return addresses.map((address, i) =>
-    build(address, pools.get(address), infos[i]?.data?.attributes, extra.get(`solana_${address}`), extra))
+  const tokens = addresses.map((address, i) =>
+    build(address, pools.get(address), infos[i]?.data?.attributes, { ...extra.get(`solana_${address}`), ...known.get(address) }, extra))
     .filter((t) => !t.signals.nsfw && !RUDE.test(`${t.name} ${t.symbol}`));
+  return Promise.all(tokens.map(proven));
+}
+
+/** Price, decimals, supply and totals for many tokens at once, 30 per request. The token page reads the same figures. */
+async function basics(addresses: string[]): Promise<Map<string, any>> {
+  const chunks: string[][] = [];
+  for (let i = 0; i < addresses.length; i += 30) chunks.push(addresses.slice(i, i + 30));
+  const res = await Promise.all(chunks.map((c) => get(`/tokens/multi/${c.join(",")}`, 60).catch(optional)));
+  return new Map(res.flatMap((r) => r?.data ?? []).map((t: any) => [t.attributes.address, t.attributes]));
+}
+
+/** What a sell test means for the verdict: the share of the listed price a sale pays, 0 when an older token finds
+ *  no buyer at all, null when we asked and got no answer. */
+const exitOf = (test: ExitResult | null, ageMin: number | null): number | null =>
+  test?.status === "ok" ? test.cash! / 100 : test?.status === "no-route" && (ageMin ?? 0) > 60 ? 0 : null;
+
+/** Lists skip the live sell test, it would mean one quote per row. Except for a token about to be called clean:
+ *  nothing is shown green anywhere without a sale we could price. */
+async function proven(t: Token): Promise<Token> {
+  if (t.verdict.level !== "green") return t;
+  const signals: Signals = { ...t.signals, exit: exitOf(await exitTest(t.address, 100, 60).catch(() => null), t.signals.ageMin) };
+  return { ...t, signals, verdict: judge(signals) };
 }
 
 /** Some names arrive with HTML entities in them, others with invisible characters that flip the text to imitate another token. */
@@ -130,8 +192,9 @@ function build(address: string, pool: any, info: any, base: any, dexes?: Map<str
     createdAt: a?.pool_created_at ?? null,
     dex: (dexId && dexes?.get(dexId)?.name) ?? dexId ?? null,
     pool: a?.address ?? null,
-    price: num(a?.base_token_price_usd) ?? num(base?.price_usd),
-    volume24: num(a?.volume_usd?.h24) ?? num(totals(pool, info, base)?.volume_usd?.h24),
+    // CoinGecko's price for the token comes first, the pool's own second: lists, the token page and the sell test then agree.
+    price: num(base?.price_usd) ?? num(a?.base_token_price_usd),
+    volume24: most(num(a?.volume_usd?.h24), official(info) ? num(base?.volume_usd?.h24) : null),
     spark: spark(a?.price_change_percentage, s.ageMin),
     signals: s,
     verdict: judge(s),
@@ -162,8 +225,8 @@ export async function recentTraders(address: string): Promise<string[]> {
 }
 
 /** Live sell test: compare a token's listed price with what a sale would really pay. */
-export async function exitTest(address: string, usd: number): Promise<ExitResult> {
-  const t = (await get(`/tokens/${address}`, 15)).data.attributes;
+export async function exitTest(address: string, usd: number, fresh = 15): Promise<ExitResult> {
+  const t = (await get(`/tokens/${address}`, fresh)).data.attributes;
   const p = num(t.price_usd), supply = num(t.normalized_total_supply), dec = num(t.decimals);
   if (!p || dec === null) return { usd, cash: null, status: "unavailable" };
   const tokens = usd / p;
@@ -179,14 +242,14 @@ export async function check(addresses: string[]): Promise<Token[]> {
   if (!addresses.length) return [];
   const [multi, infos] = await Promise.all([
     get(`/tokens/multi/${addresses.join(",")}?include=top_pools`, 60),
-    Promise.all(addresses.map((a) => get(`/tokens/${a}/info`, 120).catch(() => null))),
+    Promise.all(addresses.map((a) => get(`/tokens/${a}/info`, 120).catch(optional))),
   ]);
   const base = new Map<string, any>((multi.data ?? []).map((t: any) => [t.attributes.address, t.attributes]));
-  return addresses.flatMap((a, i) => {
+  return Promise.all(addresses.flatMap((a, i) => {
     if (!base.has(a) && !infos[i]) return [];
     const pool = (multi.included ?? []).find((p: any) => p.type === "pool" && tokenOf(p) === a) ?? null;
-    return [build(a, pool, infos[i]?.data?.attributes, base.get(a))];
-  });
+    return [proven(build(a, pool, infos[i]?.data?.attributes, base.get(a)))];
+  }));
 }
 
 const lookup = (query: string) => get(`/search/pools?query=${encodeURIComponent(query.toLowerCase())}&network=solana&include=base_token`, 120);
@@ -198,8 +261,10 @@ function uses(query: string, included: any[] | undefined): Set<string> {
 }
 
 /** The coin CoinGecko lists under exactly this name or symbol, biggest first, and its address if it lives on Solana. */
-async function listed(query: string): Promise<{ name: string; address: string | null } | null> {
+async function listed(query: string): Promise<{ name: string; address: string | null; symbol?: string } | null> {
   const q = query.toLowerCase().replace(/^\$/, "");
+  // SOL is the chain's own coin, so CoinGecko gives it no Solana address. In pools it trades as Wrapped SOL.
+  if (/^(w?sol|solana|wrapped sol(ana)?)$/.test(q)) return { name: "Wrapped SOL", address: WSOL, symbol: "SOL" };
   const coins: any[] = (await get(`/search?query=${encodeURIComponent(q)}`, 3600)).coins ?? [];
   const coin = coins.find((c) => [c.symbol, c.name].some((x) => String(x).toLowerCase() === q));
   if (!coin) return null;
@@ -233,7 +298,7 @@ export async function suggest(query: string): Promise<Suggestion[]> {
   }
   const list = [...out.values()];
   if (!real?.address) return list.slice(0, 6);
-  const top = out.get(real.address) ?? { address: real.address, name: real.name, symbol: query.toUpperCase(), image: null, pool: null };
+  const top = out.get(real.address) ?? { address: real.address, name: real.name, symbol: real.symbol ?? query.toUpperCase(), image: null, pool: null };
   return [{ ...top, original: true }, ...list.filter((s) => s.address !== real.address)].slice(0, 6);
 }
 
@@ -248,12 +313,9 @@ export const ladder = (address: string): Promise<ExitResult[]> => Promise.all(TE
 /** USD prices for many tokens, used to rank a wallet's holdings. */
 export async function prices(addresses: string[]): Promise<Map<string, number>> {
   const out = new Map<string, number>();
-  const chunks: string[][] = [];
-  for (let i = 0; i < addresses.length; i += 30) chunks.push(addresses.slice(i, i + 30));
-  const res = await Promise.all(chunks.map((c) => get(`/tokens/multi/${c.join(",")}`, 60).catch(() => null)));
-  for (const r of res) for (const t of r?.data ?? []) {
-    const p = num(t.attributes.price_usd);
-    if (p !== null) out.set(t.attributes.address, p);
+  for (const [address, t] of await basics(addresses)) {
+    const p = num(t.price_usd);
+    if (p !== null) out.set(address, p);
   }
   return out;
 }
@@ -273,8 +335,10 @@ export async function candles(pool: string, frame: string): Promise<Candle[]> {
   return [...new Map(rows.map((c) => [c[0], c])).values()].sort((a, b) => a[0] - b[0]);
 }
 
+/** Anyone can paste a famous project's site into a new token's profile, so links only show once CoinGecko knows the token. */
 function links(info: any): Detail["links"] {
   const out: Detail["links"] = [];
+  if (!info?.coingecko_coin_id && info?.gt_verified !== true) return out;
   for (const site of info?.websites ?? []) if (/^https?:\/\//i.test(site)) { out.push({ label: "Website", href: site }); break; }
   if (/^\w{1,30}$/.test(info?.twitter_handle ?? "")) out.push({ label: "X", href: `https://x.com/${info.twitter_handle}` });
   if (/^\w{1,64}$/.test(info?.telegram_handle ?? "")) out.push({ label: "Telegram", href: `https://t.me/${info.telegram_handle}` });
@@ -298,7 +362,7 @@ export async function detail(address: string): Promise<Detail> {
     exitTest(address, 100).catch(() => null),
   ]);
   const built = build(address, pool, info, token);
-  const s: Signals = { ...built.signals, exit: test?.status === "ok" ? test.cash! / 100 : test?.status === "no-route" && (built.signals.ageMin ?? 0) > 60 ? 0 : null };
+  const s: Signals = { ...built.signals, exit: exitOf(test, built.signals.ageMin) };
   const dist = info.holders?.distribution_percentage;
   const windows = ["m5", "h1", "h6", "h24"] as const;
   const t24 = a?.transactions?.h24;
@@ -308,7 +372,6 @@ export async function detail(address: string): Promise<Detail> {
     signals: s,
     verdict: judge(s),
     image: httpsOnly(info.image?.large ?? info.image_url),
-    price: num(token.price_usd) ?? num(a?.base_token_price_usd),
     fdv: num(token.fdv_usd),
     changes: windows.map((w) => num(a?.price_change_percentage?.[w])),
     day: t24 ? { buys: num(t24.buys) ?? 0, sells: num(t24.sells) ?? 0, buyers: num(t24.buyers) ?? 0, sellers: num(t24.sellers) ?? 0 } : null,

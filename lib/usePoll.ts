@@ -1,5 +1,5 @@
 "use client";
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 
 type State<T> = { url: string; data: T | null; error: string };
 
@@ -7,6 +7,7 @@ type State<T> = { url: string; data: T | null; error: string };
 export function usePoll<T>(url: string, ms: number) {
   const [state, setState] = useState<State<T>>({ url, data: null, error: "" });
   const [now, setNow] = useState(0);
+  const wait = useRef(0); // no more asking before this time
 
   const load = useCallback(async (signal?: AbortSignal) => {
     let error = "Can't reach Canary. Check your connection.";
@@ -14,6 +15,8 @@ export function usePoll<T>(url: string, ms: number) {
       const r = await fetch(url, { signal });
       const body = await r.json();
       if (signal?.aborted) return;
+      // A malformed address never gets better. An unknown one can: CoinGecko may still be catching up with a token seconds old.
+      wait.current = r.status === 400 ? Infinity : r.status === 404 ? Date.now() + 60_000 : 0;
       if (r.ok) { setNow(Date.now()); return setState({ url, data: body, error: "" }); }
       error = body.error ?? error;
     } catch { if (signal?.aborted) return; }
@@ -23,7 +26,8 @@ export function usePoll<T>(url: string, ms: number) {
   useEffect(() => {
     const c = new AbortController();
     const first = setTimeout(() => load(c.signal), 0);
-    const poll = setInterval(() => { if (!document.hidden) load(c.signal); }, ms);
+    wait.current = 0;
+    const poll = setInterval(() => { if (!document.hidden && Date.now() >= wait.current) load(c.signal); }, ms);
     const tick = setInterval(() => setNow(Date.now()), 5000);
     return () => { c.abort(); clearTimeout(first); clearInterval(poll); clearInterval(tick); };
   }, [load, ms]);
@@ -32,11 +36,12 @@ export function usePoll<T>(url: string, ms: number) {
   return { data: current ? state.data : null, error: current ? state.error : "", now, retry: () => load(), last: state };
 }
 
-/** The API dates the trading pool, not the token, so only call it a birth when it's recent. */
-export function birth(iso: string | null, now: number): string {
+/** The API dates the trading pool, not the token. So it's only called a birth when it's recent, and never for a
+ *  token CoinGecko already knows: that one has simply moved to a new pool. */
+export function birth(iso: string | null, now: number, known = false): string {
   if (!iso) return "";
   const days = (now - Date.parse(iso)) / 86_400_000;
-  return days < 7 ? `born ${ago(iso, now)} ago` : `trading for ${ago(iso, now)}+`;
+  return days >= 7 ? `trading for ${ago(iso, now)}+` : known ? `pool opened ${ago(iso, now)} ago` : `born ${ago(iso, now)} ago`;
 }
 
 export function ago(iso: string | null, now: number): string {

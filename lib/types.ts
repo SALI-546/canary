@@ -32,6 +32,7 @@ export type WalletReport = { holdings: Holding[]; total: number };
 export const TEST_SIZES = [100, 1000, 10_000, 50_000] as const;
 export const MAX_TEST = 1_000_000;
 export const USDC = "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v";
+export const WSOL = "So11111111111111111111111111111111111111112";
 export const VIEWS = ["new", "trending", "gainers", "busiest"] as const;
 export type View = (typeof VIEWS)[number];
 /** `original` is the one CoinGecko itself lists under that name. `elsewhere` is set when that coin isn't on Solana at all. */
