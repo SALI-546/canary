@@ -3,7 +3,7 @@ import type { Token } from "@/lib/types";
 import type { Level } from "@/lib/verdict";
 import { Roost } from "./Roost";
 
-export const BIRDS: Record<Level, string> = { green: "clean", amber: "unproven", red: "dangerous" };
+export const BIRDS: Record<Level, string> = { green: "clean", amber: "risky", red: "dangerous" };
 const LEVELS: Level[] = ["green", "amber", "red"];
 
 /** Three cards, each with its bird on the edge. They filter the list below, or link to it. */

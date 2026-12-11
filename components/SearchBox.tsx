@@ -8,16 +8,16 @@ import { Pic } from "./Pic";
 type Props = { big?: boolean; hotkey?: boolean; placeholder?: string; cta?: string; onPick?: (address: string) => void };
 
 /** Search with instant results. Without `onPick` it opens the token's page. */
-export function SearchBox({ big, hotkey, placeholder = "Search any Solana token", cta, onPick }: Props) {
+export function SearchBox({ big, hotkey, placeholder = "Search a token", cta, onPick }: Props) {
   const router = useRouter(), id = useId();
   const input = useRef<HTMLInputElement>(null);
   const [q, setQ] = useState("");
-  const [found, setFound] = useState<{ q: string; list: Suggestion[] } | null>(null);
+  const [found, setFound] = useState<{ q: string; list: Suggestion[] | null } | null>(null); // a null list: the search itself failed
   const [open, setOpen] = useState(false);
   const [at, setAt] = useState(-1);
   const [error, setError] = useState("");
   const query = q.trim();
-  const list = open && query.length > 1 && found?.q === query ? found.list : [];
+  const list = open && query.length > 1 && found?.q === query ? found.list ?? [] : [];
 
   useEffect(() => {
     if (query.length < 2 || ADDRESS.test(query)) return;
@@ -25,8 +25,9 @@ export function SearchBox({ big, hotkey, placeholder = "Search any Solana token"
     const t = setTimeout(async () => {
       try {
         const r = await fetch(`/api/suggest?q=${encodeURIComponent(query)}`, { signal: c.signal });
-        if (r.ok) { setFound({ q: query, list: await r.json() }); setAt(-1); }
-      } catch { /* typing on: the form still works */ }
+        setFound({ q: query, list: r.ok ? await r.json() : null });
+        setAt(-1);
+      } catch { if (!c.signal.aborted) setFound({ q: query, list: null }); }
     }, 300);
     return () => { c.abort(); clearTimeout(t); };
   }, [query]);
@@ -50,8 +51,14 @@ export function SearchBox({ big, hotkey, placeholder = "Search any Solana token"
     const hit = at >= 0 ? list[at] : undefined;
     if (hit) return go(hit.address);
     if (ADDRESS.test(query)) return go(query);
+    if (/^0x[0-9a-f]{40}$/i.test(query)) return setError("That's an Ethereum-style address. Canary only checks Solana tokens.");
     if (query.length < 2) return setError("Type a token's name, or paste its address.");
-    if (onPick) return list[0] ? go(list[0].address) : setError("Pick a token from the list.");
+    // The list arrives a moment after the typing stops, so an early Enter isn't a mistake.
+    if (onPick) {
+      if (found?.q !== query) return setError("Still looking. Try again in a second.");
+      if (!found.list) return setError("Search isn't answering. Paste the token's address instead.");
+      return found.list[0] ? go(found.list[0].address) : setError("No Solana token by that name. Try another, or paste its address.");
+    }
     setOpen(false);
     router.push(`/search?q=${encodeURIComponent(query)}`);
   };

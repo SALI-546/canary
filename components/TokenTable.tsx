@@ -5,7 +5,7 @@ import { useState, type ReactNode } from "react";
 import { cash, change, price, toneOf, usd } from "@/lib/format";
 import type { Token } from "@/lib/types";
 import { birth } from "@/lib/usePoll";
-import type { Level } from "@/lib/verdict";
+import { POOL, type Level } from "@/lib/verdict";
 import { Pic } from "./Pic";
 import { Spark } from "./Spark";
 import { Source } from "./Source";
@@ -17,7 +17,7 @@ type Col = { id: string; label: string; sort: (t: Token) => number | null; cell:
 
 const RANK: Record<Level, number> = { green: 0, amber: 1, red: 2 };
 export const risk = (t: Token) => RANK[t.verdict.level] * 100 + t.verdict.reasons.length;
-export const inPool = (t: Token) => (t.signals.liquidity === null || t.verdict.unknown.some((u) => u.startsWith("Liquidity")) ? null : Math.max(0, t.signals.liquidity));
+export const inPool = (t: Token) => (t.signals.liquidity === null || t.verdict.unknown.some((u) => u.startsWith(POOL)) ? null : Math.max(0, t.signals.liquidity));
 const money = (n: number | null) => (n === null ? "n/a" : usd(n));
 const Move = ({ n }: { n: number | null }) => <span className={`tone ${toneOf(n)}`}>{change(n)}</span>;
 
@@ -79,14 +79,14 @@ export function TokenTable({ tokens, now, held, caption = "Tokens" }: { tokens: 
             <td className="c-star"><Star address={t.address} name={t.name} /></td>
             <td className="c-who"><Link href={`/token/${t.address}`} prefetch={false}>
               <Pic src={t.image} name={t.name} />
-              <span className="who-t"><b>{t.name}{t.signals.listed && <SealCheckIcon size={15} weight="fill" aria-label="Listed on CoinGecko" />}</b><small>{birth(t.createdAt, now) || t.symbol}</small></span>
+              <span className="who-t"><b>{t.name}{t.signals.listed && <SealCheckIcon size={15} weight="fill" aria-label="Listed on CoinGecko" />}</b><small>{birth(t.createdAt, now, t.signals.listed || t.signals.verified) || t.symbol}</small></span>
             </Link></td>
             <td className="c-verdict"><div><Chip verdict={t.verdict} /><p title={sentence(t.verdict.sentence)}>{sentence(t.verdict.sentence)}</p></div></td>
             {cols.map((c) => <td key={c.id} className={`num c-${c.id}`} data-label={c.label}>{c.cell(t)}</td>)}
           </tr>
         ))}</tbody>
       </table>
-      <Source />
+      <Source>{!held && " Lists run the live sell test only on tokens about to be called clean. Open a token for the full check."}</Source>
     </div>
   );
 }

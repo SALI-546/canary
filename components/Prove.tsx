@@ -5,7 +5,7 @@ import type { Proof } from "@/lib/types";
 
 const exact = (n: number) => (n < 0.0001 ? "under $0.0001" : `$${n.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: n < 1 ? 4 : 2 })}`);
 const WHY = {
-  "no-wallet": "We couldn't find a wallet that still holds this token to test with.",
+  "no-wallet": "We look for a recent trader who still holds the token, and found none. So there was no wallet to run the sale from.",
   "no-route": "There was no buyer to sell to, so there was nothing to run.",
   unavailable: "We couldn't get a sale to run right now. Try again in a minute.",
   inconclusive: "The test sale didn't go through from the wallets we tried. That can be the wallet rather than the token, so we don't count it.",
@@ -27,7 +27,7 @@ export function Prove({ address, usd }: { address: string; usd: number }) {
     <div className="prove" aria-live="polite">
       {p?.status === "ok" ? (
         <>
-          <p><SealCheckIcon size={20} weight="fill" aria-hidden /><span><b>Solana ran this sale.</b> In simulation, from the public address of a wallet that owns the token. Nothing moved.</span></p>
+          <p><SealCheckIcon size={20} weight="fill" aria-hidden /><span><b>Solana ran this sale.</b> In simulation, from the public address of a wallet that owns the token. Nothing moved.{p.listed < usd * 0.98 && ` The wallet we found holds less than ${exact(usd)} of it, so the sale is smaller than you asked.`}</span></p>
           <dl className="rows">
             <div><dt>Listed value sold</dt><dd className="num">{exact(p.listed)}</dd></div>
             <div><dt>Quote promised</dt><dd className="num">{exact(p.quoted)}</dd></div>

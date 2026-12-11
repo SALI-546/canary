@@ -52,7 +52,8 @@ export default function Page() {
 
       <section id="ledger">
         <h2>Stamped on Solana before we knew</h2>
-        <p>Anyone can claim they saw it coming. So twice a day we save a verdict on about 100 tokens and write the file&apos;s fingerprint into a Solana transaction. Change one letter and the fingerprint no longer matches. Then we come back after 1, 6 and 24 hours and ask what $100 of each one, at the price we saw, would sell for.</p>
+        <p>Anyone can claim they saw it coming. So we save a verdict on about 100 tokens and write the file&apos;s fingerprint into a Solana transaction. Change one letter and the fingerprint no longer matches. Then we come back after 1, 6 and 24 hours and ask what $100 of each one, at the price we saw, would sell for.</p>
+        <p>{ledger.snapshots.length === 1 ? "One batch is stamped so far." : `${ledger.snapshots.length} batches are stamped so far.`} The recorder runs on a laptop, so they don&apos;t follow a strict schedule, and a check can land late.</p>
         <div className="ledger">{[...ledger.snapshots].reverse().map((x) => (
           <div className="panel" key={x.id}>
             <div className="bar"><h3>{day(x.at)}</h3><a className="link" href={`https://solscan.io/tx/${x.signature}`} target="_blank" rel="noreferrer">See the stamp on Solana</a></div>
@@ -61,8 +62,8 @@ export default function Page() {
                 const [g, , r] = c.levels, low = c.levels.reduce((t, l) => t + l.bad, 0);
                 return <div key={c.hours}><dt>{c.after === 1 ? "One hour" : `${c.after} hours`} later</dt><dd>{g.full} of {g.total} singing birds still paid $90 or more. {r.bad} of the {low} that paid under half were hanging.</dd></div>;
               })}
-              {(x.checks.at(-1)?.hours ?? 0) < 24 && <div><dt>Next check</dt><dd className="mute">{[1, 6, 24].find((h) => h > (x.checks.at(-1)?.hours ?? 0))} hours after the stamp</dd></div>}
-              <div><dt>Tokens judged</dt><dd className="num">{x.tokens}</dd></div>
+              {(x.checks.at(-1)?.hours ?? 0) < 24 && <div><dt>Next check</dt><dd className="mute">{x.checks.length ? `${[6, 24].find((h) => h > x.checks.at(-1)!.hours)} hours` : "One hour"} after the stamp</dd></div>}
+              <div><dt>Tokens judged</dt><dd className="num">{x.tokens}, with version {x.rules} of the rules</dd></div>
               <div><dt>Fingerprint</dt><dd className="num"><a className="link" href={`/ledger/${x.id}.json`} download>{x.sha256.slice(0, 10)}…{x.sha256.slice(-6)}</a></dd></div>
             </dl>
           </div>
@@ -73,7 +74,8 @@ export default function Page() {
         <h2>The birds that fooled us</h2>
         <p>Ten birds sang in our first batch. By the next morning, three of those tokens were worth almost nothing. They had looked perfect: nobody could create more, the pool held up to $2 million, and ownership was spread out.</p>
         <p>Then we looked at who owned tokens like these. Thirty of the top wallets held the exact same amount. That isn&apos;t a crowd. It&apos;s most likely one person with thousands of wallets.</p>
-        <p>So we taught Canary to spot it. On 11 December we checked 156 busy tokens. Our first rules called 25 of them clean, and 14 of those had a fake crowd. Today all 14 hang upside down, and only tokens CoinGecko has verified or lists can sing. <Link className="link" href="/token/pAQkvqWRPAiDc2ipJYpmHitKkYQTkUKFERas52kpump">See one for yourself</Link>.</p>
+        <p>So we taught Canary to spot it. On 11 December we checked 156 busy tokens. Our first rules called 25 of them clean, and 14 of those had a fake crowd. Today all 14 hang upside down, and only tokens CoinGecko has verified or lists can sing.</p>
+        <p>One of the 14 still had $2.8 million in its pool when the new rule turned it red, at 05:30 UTC. Fifteen minutes later the pool was emptied, and its price went from $1.91 to $0.0005. <Link className="link" href="/token/pAQkvqWRPAiDc2ipJYpmHitKkYQTkUKFERas52kpump">See what is left of it</Link>.</p>
       </section>
 
       <section>
@@ -109,7 +111,8 @@ export default function Page() {
           <li>For our first few hours online, this page compared the cash with the price at the time of the check. A token that had crashed could still look fine. It now counts from the price when we judged it.</li>
           <li>{a.levels[1].none} shivering birds had no buyer for $100. That bird means &quot;be careful&quot;, not &quot;you can get out&quot;.</li>
           {s.misses.length > 0 && <li>{s.misses.length} simulated sales were off by more than 1%. {s.misses.every((m) => m.executed > m.quoted) ? "Each time the seller got more, because the price moved in between." : "Prices move in the seconds between the quote and the sale."}</li>}
-          <li>These numbers come from our first set of rules. Since then we have loosened them for tokens whose issuer is known, and tightened them for fake crowds. The measurements above are unchanged.</li>
+          <li>The first batch and the tables below it come from our first set of rules. Since then we have loosened them for tokens whose issuer is known, and tightened them for fake crowds, low trust scores and tokens under a day old. The measurements are unchanged, and each batch says which version judged it.</li>
+          <li>From version 5, a bird only sings after a live sale has been priced. So in later batches the singing birds are no longer judged from CoinGecko data alone.</li>
           <li>Only {s.total} of the {proof.sampled} tokens could be run on Solana. The rest had no holder we could find, or the sale was worth less than $1.</li>
           <li>The quotes came first and the birds up to 15 minutes later, so some newborns had already fallen when we judged them.</li>
           <li>&quot;No buyer found&quot; on a token minutes old can mean Jupiter hasn&apos;t listed it yet.</li>

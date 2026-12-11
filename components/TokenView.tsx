@@ -4,6 +4,7 @@ import { ArrowSquareOutIcon, CheckCircleIcon, CheckIcon, CopyIcon, GlobeIcon, Qu
 import { useState } from "react";
 import { checks, type Check } from "@/lib/checks";
 import { change, price, toneOf, usd } from "@/lib/format";
+import { REPO } from "@/lib/site";
 import type { Detail } from "@/lib/types";
 import { ago, birth, usePoll } from "@/lib/usePoll";
 import { Chart } from "./Chart";
@@ -40,7 +41,7 @@ function Split({ left, right, l, r }: { left: string; right: string; l: number; 
 
 export function TokenView({ address }: { address: string }) {
   const { data: t, error, now, retry } = usePoll<Detail>(`/api/token/${address}`, 20_000);
-  if (!t) return error ? <Problem text={error} retry={retry} /> : <div className="tv-wait" role="status" aria-label="Checking this token"><div className="skel" style={{ height: 60 }} /><div className="skel" style={{ height: 190 }} /><div className="skel" style={{ height: 420 }} /></div>;
+  if (!t) return error ? <Problem text={error} retry={retry} wallet={address} /> : <div className="tv-wait" role="status" aria-label="Checking this token"><div className="skel" style={{ height: 60 }} /><div className="skel" style={{ height: 190 }} /><div className="skel" style={{ height: 420 }} /></div>;
 
   const { verdict: v, signals: s } = t;
   const share = `https://x.com/intent/post?text=${encodeURIComponent(`${t.name}. ${v.lead}: ${v.sentence}`)}&url=${encodeURIComponent(location.href)}`;
@@ -49,7 +50,7 @@ export function TokenView({ address }: { address: string }) {
     <>
       <header className="thead">
         <Pic src={t.image} name={t.name} />
-        <div className="thead-n"><h2>{t.name}</h2><p>{t.symbol}{t.createdAt && ` · ${birth(t.createdAt, now)}`}{t.dex && ` · ${t.dex}`}</p></div>
+        <div className="thead-n"><h2>{t.name}</h2><p>{t.symbol}{t.createdAt && ` · ${birth(t.createdAt, now, s.listed || s.verified)}`}</p></div>
         <div className="thead-p"><b className="num">{price(t.price)}</b>{day !== null && <span className={`num tone ${toneOf(day)}`}>{change(day)} <span className="mute">24h</span></span>}</div>
         <div className="thead-a">
           <Star address={address} name={t.name} />
@@ -84,9 +85,9 @@ export function TokenView({ address }: { address: string }) {
             {t.day && <><Split left="Buys" right="Sells" l={t.day.buys} r={t.day.sells} /><Split left="Buyers" right="Sellers" l={t.day.buyers} r={t.day.sellers} /></>}
             <dl className="rows">
               <div><dt>Volume</dt><dd className="num">{t.volume24 === null ? "n/a" : usd(t.volume24)}</dd></div>
-              <div><dt>Value on paper (FDV)</dt><dd className="num">{t.fdv === null ? "n/a" : usd(t.fdv)}</dd></div>
+              <div><dt>Value on paper</dt><dd className="num">{t.fdv === null ? "n/a" : usd(t.fdv)}</dd></div>
               <div><dt>Holders</dt><dd className="num">{s.holders?.toLocaleString("en-US") ?? "n/a"}</dd></div>
-              {(t.graduated || s.onCurve) && <div><dt>Launchpad</dt><dd className="num">{t.graduated ? "Graduated" : t.graduation === null ? "On the curve" : `${Math.round(Math.min(100, Math.max(0, t.graduation)))}% to graduation`}</dd></div>}
+              {(t.graduated || s.onCurve) && <div><dt>Launchpad</dt><dd className="num">{t.graduated ? "Graduated to an open pool" : t.graduation === null ? "Still on the launchpad" : `${Math.round(Math.min(100, Math.max(0, t.graduation)))}% of the way out`}</dd></div>}
             </dl>
           </section>
           </div>
@@ -110,13 +111,13 @@ export function TokenView({ address }: { address: string }) {
 
         <div className="tv-side">
           <div className="tv-sell"><SellBox token={t} red={v.level === "red"} /></div>
-          <div className="tv-ladder"><Ladder address={address} /></div>
           {v.reasons.length > 0 && (
-            <section className="panel">
+            <section className="panel tv-why">
               <h2>What worries us</h2>
               <ul className={`reasons ${v.level === "green" ? "amber" : v.level}`}>{v.reasons.map((r) => <li key={r}>{r}</li>)}</ul>
             </section>
           )}
+          <div className="tv-ladder"><Ladder address={address} /></div>
           {v.unknown.length > 0 && (
             <section className="panel">
               <h2>What we can&apos;t see</h2>
@@ -129,10 +130,11 @@ export function TokenView({ address }: { address: string }) {
               <div className="meter tall" aria-hidden="true">
                 {t.split.map((x, i) => <i key={i} style={{ flexGrow: x || 0.01, background: `color-mix(in srgb, var(--canary) ${[100, 65, 38, 16][i]}%, var(--raise))` }} />)}
               </div>
-              <dl className="rows">{["Wallets 1 to 10", "Wallets 11 to 20", "Wallets 21 to 40", "Everyone else"].map((k, i) => <div key={k}><dt><i className="key" style={{ background: `color-mix(in srgb, var(--canary) ${[100, 65, 38, 16][i]}%, var(--raise))` }} />{k}</dt><dd className="num">{t.split![i].toFixed(1)}%</dd></div>)}</dl>
+              <dl className="rows">{["Wallets 1 to 10", "Wallets 11 to 20", "Wallets 21 to 40", "Everyone else"].map((k, i) => <div key={k}><dt><i className="key" style={{ background: `color-mix(in srgb, var(--canary) ${[100, 65, 38, 16][i]}%, var(--raise))` }} />{k}</dt><dd className="num">{Math.max(0, t.split![i]).toFixed(1)}%</dd></div>)}</dl>
             </section>
           )}
-          <section className="panel"><h2>Token address</h2><p className="addr num">{address}</p></section>
+          <section className="panel"><h2>Token address</h2><p className="addr num">{address}</p>
+            <p className="fine">Think the bird got this one wrong? <a className="link" href={`${REPO}/issues/new?title=${encodeURIComponent(`Wrong verdict: ${t.name} (${address})`)}`} target="_blank" rel="noreferrer">Tell us</a>.</p></section>
         </div>
       </div>
     </>

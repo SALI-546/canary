@@ -14,7 +14,7 @@ import { inPool, TokenTable } from "./TokenTable";
 const COPY = {
   new: ["New tokens", "Created minutes ago and already checked.", EggIcon],
   trending: ["Trending", "What Solana is trading right now.", FireIcon],
-  gainers: ["Top gainers", "Today's biggest rises. Look at the pool before the percentage.", TrendUpIcon],
+  gainers: ["Top gainers", "Today's biggest rises. Check the pool first.", TrendUpIcon],
   busiest: ["Most traded", "The most money changing hands in 24 hours.", ChartBarIcon],
 } as const;
 

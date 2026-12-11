@@ -40,23 +40,23 @@ function Report({ address, reset, example }: { address: string; reset: () => voi
         </div>
         <div className="fill" aria-hidden="true"><i style={{ width: `${paper ? Math.min(100, (real / paper) * 100) : 0}%` }} /></div>
         <p className="mute">{lost(worst) >= 1 && `${worst.token.name} alone accounts for ${cash(lost(worst))} of the difference. `}
-          Live quotes for {known.length} of {data.total} tokens, before network fees. Nothing is sold.</p>
+          Live quotes for {known.length} of {data.total} tokens, before network fees. Canary tests the {rows.length === 1 ? "one" : rows.length} most valuable and leaves out SOL itself. Nothing is sold.</p>
       </div>
       <TokenTable caption="Tokens in this wallet" tokens={rows.map((h) => h.token)} now={now} held={new Map(rows.map((h) => [h.token.address, h]))} />
     </>
   );
 }
 
-export function Wallet() {
+/** `start` is an address handed over in the link, for instance when it was first pasted as a token. */
+export function Wallet({ start }: { start?: string }) {
   const saved = useAccount();
-  return <View key={saved} saved={saved} />;
-}
-
-function View({ saved }: { saved: string }) {
   // null follows the connected wallet, "" shows the form, anything else is a wallet being looked up.
-  const [picked, setPicked] = useState<string | null>(null);
+  const [picked, setPicked] = useState<string | null>(start ?? null);
   const [value, setValue] = useState("");
   const [error, setError] = useState("");
+  // Connecting or disconnecting goes back to the connected wallet, unless we're still on the one the link asked for.
+  const [was, setWas] = useState(saved);
+  if (was !== saved) { setWas(saved); if (!start || picked !== start) setPicked(null); }
   const address = picked ?? saved;
   if (address) return <Report key={address} address={address} reset={() => setPicked("")} example={() => setPicked(EXAMPLE)} />;
 

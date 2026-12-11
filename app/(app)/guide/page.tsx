@@ -6,7 +6,7 @@ export const metadata = { title: "How it works", description: "What the birds me
 
 const BIRDS = [
   ["green", "It's singing", "Looks clean", "Nothing alarming came up. It still isn't a promise: prices can fall."],
-  ["amber", "It's shivering", "Be careful", "Something is off, or the token is too new to know. Read the reason first."],
+  ["amber", "It's shivering", "Risky", "Something is off, or the token is too new to know. Read the reason first."],
   ["red", "It's hanging", "Don't touch", "We found something serious, like an empty pool or a trap. Stay away."],
 ] as const;
 const STEPS = [
@@ -25,12 +25,14 @@ const WORDS = [
   ["Honeypot", "A trap: you can buy the token, but you can't sell it."],
   ["Launchpad", "A site where new tokens start out. A token graduates when enough people buy in."],
   ["Long tail", "The millions of small tokens most price sites ignore. That's where Canary looks."],
+  ["$0.0₅28", "How a tiny price is written. The small 5 counts the zeros after the point, so this is $0.0000028."],
 ];
 const FAQ = [
   ["Can Canary touch my money?", "No. It reads public information and never asks you to sign anything. If a page that looks like Canary asks for a signature or a secret phrase, leave."],
   ["Why does it say “n/a”?", "We couldn't get that number, and we'd rather say so than guess."],
   ["Why is a famous token not green?", "Some keep powers by design. A tokenized dollar, for example, can be frozen by the company behind it. Canary tells you the catch, then you decide."],
   ["Can the bird be wrong?", "Yes. It can miss a brand new trick, and it can be too strict. We publish how often on the track record page."],
+  ["Why does a list say one thing and the token's page another?", "A list would need one live sale quote per row, so it runs the sell test only on tokens about to be called clean. The token's page always runs it, and a failed sale can turn a shivering bird upside down."],
 ];
 
 export default function Page() {

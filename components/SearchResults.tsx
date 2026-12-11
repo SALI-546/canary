@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { SealCheckIcon, WarningIcon } from "@phosphor-icons/react/ssr";
 import { usd } from "@/lib/format";
-import type { SearchReport } from "@/lib/types";
+import { WSOL, type SearchReport } from "@/lib/types";
 import { usePoll } from "@/lib/usePoll";
 import { Pic } from "./Pic";
 import { ListSkeleton, Problem } from "./States";
@@ -26,6 +26,7 @@ export function SearchResults({ q }: { q: string }) {
           <p>{sentence(o.verdict.sentence)}</p>
         </Link>
       )}
+      {o?.address === WSOL && <p className="callout calm"><SealCheckIcon size={22} weight="fill" aria-hidden /><span><b>SOL is Solana&apos;s own coin.</b> Inside trading pools it travels as Wrapped SOL, worth exactly one SOL. Anything else below only borrows the name.</span></p>}
       {!o && elsewhere && <p className="callout"><WarningIcon size={22} weight="fill" aria-hidden /><span><b>The {elsewhere} listed on CoinGecko isn&apos;t on Solana.</b> Every token below only uses a similar name.</span></p>}
       {!o && !elsewhere && n > 1 && <p className="callout"><WarningIcon size={22} weight="fill" aria-hidden /><span><b>We can&apos;t tell which one is the original.</b> Anyone can pick this name, so check the address with the project itself.</span></p>}
       {n > 0 && (

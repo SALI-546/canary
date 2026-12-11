@@ -12,7 +12,7 @@ import { cash } from "@/lib/format";
 
 const BIRDS = [
   ["green", "Singing", "Looks clean", "It passed every check we can run. Still not a promise."],
-  ["amber", "Shivering", "Be careful", "Something's off, or it's too new to know. Read why first."],
+  ["amber", "Shivering", "Risky", "Something's off, or it's too new to know. Read why first."],
   ["red", "Hanging", "Don't touch", "We found something serious. Stay away."],
 ] as const;
 const DOTS = [["full", "paid $90 or more"], ["part", "paid $50 to $90"], ["bad", "paid under $50"], ["none", "no buyer"]] as const;

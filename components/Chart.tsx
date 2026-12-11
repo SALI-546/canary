@@ -7,6 +7,7 @@ import { price, usd } from "@/lib/format";
 import { Source } from "./Source";
 
 const FRAMES = ["1m", "5m", "15m", "1h", "4h", "1d"];
+const MIN = 5; // fewer candles than this draw a shape that means nothing
 
 function Canvas({ candles, log, line }: { candles: Candle[]; log: boolean; line: boolean }) {
   const box = useRef<HTMLDivElement>(null);
@@ -50,8 +51,9 @@ function Canvas({ candles, log, line }: { candles: Candle[]; log: boolean; line:
     const up = css.getPropertyValue("--green").trim(), down = css.getPropertyValue("--red").trim();
     r.bars.setData(candles.map(([t, open, high, low, close]) => ({ time: t as UTCTimestamp, open, high, low, close })));
     r.vol.setData(candles.map(([t, o, , , cl, v]) => ({ time: t as UTCTimestamp, value: v, color: (cl >= o ? up : down) + "55" })));
-    const tint = candles[candles.length - 1][4] >= candles[0][1] ? up : down;
-    r.area.applyOptions({ lineColor: tint, topColor: tint + "40", bottomColor: tint + "00" });
+    // The line stays neutral: green would read as "good" on a page whose colours mean safety.
+    const tint = css.getPropertyValue("--chart").trim();
+    r.area.applyOptions({ lineColor: tint, topColor: tint + "30", bottomColor: tint + "00" });
     r.area.setData(candles.map(([t, , , , close]) => ({ time: t as UTCTimestamp, value: close })));
     if (!fitted.current && candles.length) { const scale = r.chart.timeScale(); requestAnimationFrame(() => { if (refs.current === r) scale.fitContent(); }); fitted.current = true; }
   }, [candles]);
@@ -68,8 +70,8 @@ function Canvas({ candles, log, line }: { candles: Candle[]; log: boolean; line:
   const k = candles.find((x) => x[0] === hover) ?? candles[candles.length - 1];
   return (
     <>
-      <p className="legend num"><span>Open {price(k[1])}</span><span>High {price(k[2])}</span><span>Low {price(k[3])}</span><span>Close {price(k[4])}</span><span>Vol {usd(k[5])}</span></p>
-      <div className="chart" role="img" aria-label={`Candlestick chart, last price ${price(candles[candles.length - 1][4])}`}><div ref={box} /></div>
+      <p className="legend num">{line ? <span>Price {price(k[4])}</span> : <><span>Open {price(k[1])}</span><span>High {price(k[2])}</span><span>Low {price(k[3])}</span><span>Close {price(k[4])}</span></>}<span>Traded {usd(k[5])}</span></p>
+      <div className="chart" role="img" aria-label={`Price chart, last price ${price(candles[candles.length - 1][4])}`}><div ref={box} /></div>
     </>
   );
 }
@@ -100,9 +102,9 @@ export function Chart({ pool, ageMin }: { pool: string; ageMin: number | null })
         </div>
         <div className="seg"><button aria-pressed={log} onClick={() => setChoice(!log)}>Log</button><button onClick={() => (document.fullscreenElement ? document.exitFullscreen() : box.current?.requestFullscreen?.())}>Full screen</button></div></div>
       </div>
-      {candles?.length ? <Canvas key={last.url} candles={candles} log={log} line={line} />
+      {(candles?.length ?? 0) >= MIN ? <Canvas key={last.url} candles={candles!} log={log} line={line} />
         : error ? <div className="row"><span className="mute">{error}</span><button className="btn quiet" onClick={retry}>Try again</button></div>
-        : <div className="chart" style={{ display: "grid", placeItems: "center" }}><span className="mute">{data ? "No trades at this candle length yet." : "Loading chart…"}</span></div>}
+        : <div className={`chart ${data ? "none" : ""}`} style={{ display: "grid", placeItems: "center" }}><span className="mute">{data ? "Too few trades to draw a chart at this candle length." : "Loading chart…"}</span></div>}
       <Source what="Price data by" />
     </section>
   );
