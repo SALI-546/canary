@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ledger from "@/data/ledger.json";
 import proof from "@/data/proof.json";
+import { COINGECKO } from "@/components/Source";
 import { cash } from "@/lib/format";
 
 export const metadata: Metadata = {
@@ -77,7 +78,7 @@ export default function Page() {
 
       <section>
         <h2>What $100 of each token really sold for</h2>
-        <p>Grouped by the bird, on the first afternoon. The bird was worked out from CoinGecko data only. It did not get to see the sale quote.</p>
+        <p>Grouped by the bird, on the first afternoon. The bird was worked out from <a className="link" href={COINGECKO} target="_blank" rel="noreferrer">CoinGecko</a> data only. It did not get to see the sale quote.</p>
         <Bars rows={a.levels} label={(n) => BIRDS[n as keyof typeof BIRDS]} caption="Cash received for $100 of tokens, by Canary verdict" />
       </section>
 
