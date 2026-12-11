@@ -1,7 +1,7 @@
 import "server-only";
 import { check, prices } from "./coingecko";
 import { rpc } from "./rpc";
-import { sellQuote } from "./jupiter";
+import { fairQuote } from "./jupiter";
 import type { WalletReport } from "./types";
 
 const PROGRAMS = ["TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA", "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"];
@@ -51,7 +51,7 @@ async function build(owner: string): Promise<WalletReport> {
     const queue = [...list];
     await Promise.all(Array.from({ length: 4 }, async () => {
       for (let m = queue.shift(); m; m = queue.shift()) {
-        const q = await sellQuote(m, amounts.get(m)!, decimals.get(m)!);
+        const q = await fairQuote(m, amounts.get(m)!, decimals.get(m)!, value(m)!);
         if (q !== null) out.set(m, q === "no-route" ? 0 : q);
       }
     }));

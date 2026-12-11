@@ -133,7 +133,7 @@ One run proves little, so Canary keeps recording new batches on Solana and check
 ## Limits
 
 - A quote can change in seconds, and no check catches every trap. A singing bird isn't advice to buy.
-- Sale quotes come from Jupiter. A token traded somewhere Jupiter doesn't look shows "no buyer".
+- Sale quotes come from Jupiter. When one looks bad, Canary checks it against a sale ten times bigger, because its router sometimes picks a terrible path for a small amount. A token traded somewhere Jupiter doesn't look shows "no buyer".
 - The request limits are held in memory, per server instance. They stop one visitor or one burst from draining the API quota, not a coordinated attack. A public launch would need a shared counter.
 - The live site runs on the Analyst plan CoinGecko granted for the hackathon, through 31 December 2026. After that it needs a paid key.
 - A wallet check prices the first 300 tokens it finds, tests the 20 most valuable, and leaves out SOL itself.

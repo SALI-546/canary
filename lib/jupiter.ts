@@ -31,6 +31,15 @@ export function sellQuote(mint: string, tokens: number, decimals: number): Promi
   return hit.value.then((v) => (typeof v === "number" ? v * scale : v));
 }
 
+/** The same quote, checked when it pays well under the `listed` value. In a real market a bigger sale never pays more per
+ *  token, so if one ten times bigger would, the router has found a bad path for the small one. We then use the bigger one's rate. */
+export async function fairQuote(mint: string, tokens: number, decimals: number, listed: number): Promise<Quote> {
+  const q = await sellQuote(mint, tokens, decimals);
+  if (typeof q !== "number" || q >= listed * 0.8) return q;
+  const big = await sellQuote(mint, tokens * 10, decimals);
+  return typeof big === "number" ? Math.max(q, big / 10) : q;
+}
+
 // Stay under the service's own limit: wait briefly for a slot, and give up rather than get blocked.
 const PER_MINUTE = KEY ? 55 : 80;
 let sent: number[] = [];

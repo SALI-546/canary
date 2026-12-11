@@ -1,5 +1,5 @@
 import "server-only";
-import { sellQuote } from "./jupiter";
+import { fairQuote } from "./jupiter";
 import { judge, type Signals, type YesNo } from "./verdict";
 import { ADDRESS, TEST_SIZES, WSOL, type Candle, type Detail, type ExitResult, type Market, type SearchReport, type Suggestion, type Token, type Trade, type View } from "./types";
 
@@ -231,7 +231,7 @@ export async function exitTest(address: string, usd: number, fresh = 15): Promis
   if (!p || dec === null) return { usd, cash: null, status: "unavailable" };
   const tokens = usd / p;
   if (supply && tokens > supply / 4) return { usd, cash: null, status: "too-big" };
-  const q = await sellQuote(address, tokens, dec);
+  const q = await fairQuote(address, tokens, dec, usd);
   return typeof q === "number" ? { usd, cash: q, status: "ok" } : { usd, cash: null, status: q ?? "unavailable" };
 }
 
