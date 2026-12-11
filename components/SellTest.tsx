@@ -16,7 +16,7 @@ function Result({ address }: { address: string }) {
   if (!t) return error ? <Problem text={error} retry={retry} /> : <div className="sellgrid"><div className="skel" style={{ height: 480 }} /><div className="skel" style={{ height: 360 }} /></div>;
   return (
     <div className="sellgrid">
-      <SellBox token={t} />
+      <SellBox token={t} red={t.verdict.level === "red"} />
       <div className="stack">
         <Link href={`/token/${address}`} className={`vcard panel roosted ${t.verdict.level}`}>
           <Roost level={t.verdict.level} />

@@ -16,6 +16,7 @@ export function checks(s: Signals, v: Verdict): Check[] {
     power("Can the team create more?", s.mint),
     power("Can the team lock yours?", s.freeze),
     share("Held by the top 10 wallets", s.top10, "Holder", 45, 90),
+    s.top10 === null ? none("Owners with identical amounts?") : { q: "Owners with identical amounts?", a: s.clones ? "Yes" : "No", tone: !s.clones ? "green" : s.verified || s.listed ? "none" : "red" },
     share("Held by the developer", s.dev, "Developer", 10, 50),
     s.honeypot === null ? none("Known trap (honeypot)?", "No data") : { q: "Known trap (honeypot)?", a: s.honeypot ? "Yes" : "No", tone: s.honeypot ? "red" : "green" },
     s.score === null ? none("CoinGecko trust score") : { q: "CoinGecko trust score", a: `${Math.round(s.score)}/100`, tone: s.score < 40 ? "amber" : s.score >= 60 ? "green" : "none" },

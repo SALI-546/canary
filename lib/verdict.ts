@@ -2,8 +2,9 @@
 // Rule: a missing value is never treated as good news.
 
 /** Saved with every recorded verdict. 1: first version. 2: issuer controls alone don't make an official token dangerous.
- *  3: two other serious problems still do, and a token nobody will buy is never clean. */
-export const RULES = 3;
+ *  3: two other serious problems still do, and a token nobody will buy is never clean.
+ *  4: a crowd of identical wallets is a trap, and only tokens CoinGecko verified or lists can be clean. */
+export const RULES = 4;
 
 export type Level = "red" | "amber" | "green";
 export type YesNo = "yes" | "no" | null; // null = CoinGecko has not checked yet
@@ -17,6 +18,7 @@ export type Signals = {
   honeypot: boolean | null;
   top10: number | null;
   holders: number | null;
+  clones: boolean; // thirty of the top forty wallets hold the same amount, to the token
   dev: number | null;
   verified: boolean;
   listed: boolean; // has its own CoinGecko page, beyond just trading somewhere
@@ -127,7 +129,12 @@ export function judge(s: Signals): Verdict {
     add(2, `the top 10 wallets hold ${pct(s.top10)}`, `Ownership is concentrated: the top 10 wallets hold ${pct(s.top10)}.`);
   else if (s.top10 >= 45)
     add(1, `the top 10 wallets hold ${pct(s.top10)}`, `The top 10 wallets hold ${pct(s.top10)}.`);
-  else good.push(`The top 10 wallets hold only ${pct(s.top10)}.`);
+  else if (!s.clones) good.push(`The top 10 wallets hold only ${pct(s.top10)}.`);
+
+  // Scam factories hand thousands of their own wallets the same amount, so ownership looks beautifully spread out.
+  if (s.clones && !s.verified && !s.listed)
+    add(3, "its owners look fake: 30 top wallets hold the exact same amount",
+      "Thirty of its top wallets hold the exact same amount. That usually means one person made them all, to look like a crowd.");
 
   // Price damage: report the worse of the two windows.
   const h1 = s.changeH1 ?? 0;
@@ -155,6 +162,8 @@ export function judge(s: Signals): Verdict {
   }
   if (!s.verified && s.score !== null && s.score < 40 && !newborn)
     add(1, "its trust score is low", `CoinGecko trust score is ${Math.round(s.score)} out of 100, and it isn't verified.`);
+  else if (!s.verified && !s.listed && (s.ageMin ?? 0) >= 360)
+    add(1, "CoinGecko hasn't verified it", "CoinGecko hasn't verified this token, so nobody vouches for who made it.");
 
   flags.sort((a, b) => b.weight - a.weight); // stable: keeps rule order within a weight
   const serious = flags.filter((f) => f.weight === 2).length;
@@ -164,7 +173,7 @@ export function judge(s: Signals): Verdict {
     serious === 0 && s.mint === "no" && s.freeze === "no" &&
     s.top10 !== null && s.top10 < 50 && s.dev !== null && s.dev < 10 &&
     (liq ?? 0) >= 25_000 && (s.ageMin ?? 0) >= 360 && drop > -25 &&
-    (s.exit ?? 1) >= 0.8 && !s.nsfw && (s.verified || (s.score ?? 0) >= 60);
+    (s.exit ?? 1) >= 0.8 && !s.nsfw && (s.verified || (s.listed && (s.score ?? 0) >= 60));
 
   const level: Level = deal || serious >= 2 ? "red" : clean ? "green" : "amber";
   const reasons = flags.map((f) => f.reason);

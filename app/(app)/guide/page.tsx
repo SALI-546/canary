@@ -19,6 +19,7 @@ const WORDS = [
   ["Token", "A digital coin. On Solana anyone can create one in a minute, and thousands appear every day."],
   ["Pool", "A shared pot of money that buyers and sellers trade against. No money in the pot, no sale."],
   ["Holder", "Someone who owns the token. If ten people own nearly all of it, one of them selling can crash the price."],
+  ["Fake crowd", "One person hiding behind many wallets, so a token looks popular. Wallets that hold the exact same amount give it away."],
   ["Mint authority", "The power to create more of a token. If the team kept it, they can make yours worth less."],
   ["Freeze authority", "The power to lock tokens inside your wallet so you can't move them."],
   ["Honeypot", "A trap: you can buy the token, but you can't sell it."],

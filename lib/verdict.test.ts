@@ -4,7 +4,7 @@ import { judge, type Signals } from "./verdict.ts";
 
 const clean: Signals = {
   ageMin: 2000, liquidity: 115_000, onCurve: false, mint: "no", freeze: "no", honeypot: null,
-  top10: 23, holders: 2815, dev: 0.04, verified: true, listed: false, score: 83, nsfw: false,
+  top10: 23, holders: 2815, clones: false, dev: 0.04, verified: true, listed: false, score: 83, nsfw: false,
   buys: 100, sells: 90, traders: 80, changeH1: 1, changeH24: 5,
 };
 const v = (o: Partial<Signals> = {}) => judge({ ...clean, ...o });
@@ -62,6 +62,18 @@ test("a token that can't be sold near its price is red, however good the rest lo
 test("the sell test doesn't condemn a newborn", () => assert.notEqual(v({ exit: 0.4, ageMin: 5 }).level, "red"));
 test("no buyer at all is red", () => assert.equal(v({ exit: 0 }).level, "red"));
 test("a big verified token nobody will buy is never green", () => assert.equal(v({ exit: 0, holders: 200_000, liquidity: 50_000 }).level, "amber"));
+test("a crowd of identical wallets is red, whatever its trust score", () => {
+  const r = v({ clones: true, verified: false, score: 83, top10: 0.5, liquidity: 2_700_000 });
+  assert.equal(r.level, "red");
+  assert.equal(r.sentence, "its owners look fake: 30 top wallets hold the exact same amount, and CoinGecko hasn't verified it.");
+  assert.equal(v({ clones: true }).level, "green"); // equal shares happen in official tokens, such as locked team wallets
+});
+test("a token nobody vouches for is never green", () => {
+  const r = v({ verified: false, score: 83 });
+  assert.equal(r.level, "amber");
+  assert.equal(r.sentence, "nobody can create more or lock yours, but CoinGecko hasn't verified it.");
+  assert.equal(v({ verified: false, listed: true, score: 83 }).level, "green");
+});
 test("being official doesn't excuse two serious problems", () => {
   assert.equal(v({ listed: true, liquidity: 12_000, dev: 45, changeH24: -70 }).level, "red");
 });

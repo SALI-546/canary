@@ -28,7 +28,7 @@ for (let round = 0; round < 4; round++) {
     const v = judge({
       ageMin, liquidity: n(a.reserve_in_usd), onCurve: ["pump-fun", "meteora-dbc", "raydium-launchlab"].includes(dex) && i.launchpad_details?.completed !== true,
       mint: yn(i.mint_authority), freeze: yn(i.freeze_authority), honeypot: typeof i.is_honeypot === "boolean" ? i.is_honeypot : null,
-      top10: n(i.holders?.distribution_percentage?.top_10), holders: n(i.holders?.count), dev: n(i.developer_holding_percentage),
+      top10: n(i.holders?.distribution_percentage?.top_10), holders: n(i.holders?.count), clones: false, dev: n(i.developer_holding_percentage),
       verified: i.gt_verified === true, listed: !!i.coingecko_coin_id, score: n(i.gt_score), nsfw: i.is_nsfw === true, buys: h1.buys, sells: h1.sells, traders: h1.unique_traders,
       changeH1: n(a.price_change_percentage.h1), changeH24: n(a.price_change_percentage.h24),
     });

@@ -45,6 +45,11 @@ const num = (x: unknown): number | null => {
   return Number.isFinite(n) ? n : null;
 };
 const yesNo = (x: unknown): YesNo => (x === "yes" || x === "no" ? x : null);
+/** Wallets 11 to 20 and 21 to 40 are ten wallets, then twenty. If the twenty hold exactly twice as much, all thirty hold the same. */
+const clones = (h: any): boolean => {
+  const ten = num(h?.distribution_percentage?.["11_20"]), twenty = num(h?.distribution_percentage?.["21_40"]);
+  return (num(h?.count) ?? 0) >= 100 && ten !== null && twenty !== null && ten >= 0.1 && Math.abs(twenty / ten - 2) < 0.01;
+};
 const tokenOf = (pool: any): string => pool.relationships.base_token.data.id.replace(/^solana_/, "");
 
 const CURVES = new Set(["pump-fun", "meteora-dbc", "raydium-launchlab"]);
@@ -67,6 +72,7 @@ function signals(pool: any, info: any, base: any): Signals {
     honeypot: typeof info?.is_honeypot === "boolean" ? info.is_honeypot : null,
     top10: num(info?.holders?.distribution_percentage?.top_10),
     holders: num(info?.holders?.count),
+    clones: clones(info?.holders),
     dev: num(info?.developer_holding_percentage),
     verified: info?.gt_verified === true,
     listed: !!info?.coingecko_coin_id,

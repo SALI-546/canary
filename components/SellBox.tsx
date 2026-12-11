@@ -13,12 +13,12 @@ export type Asset = { address: string; name: string; symbol: string; image: stri
 export const paidTone = (usd: number, x: ExitResult | null): Level | "none" =>
   !x || x.status === "unavailable" || x.status === "too-big" ? "none" : x.status === "no-route" ? "red" : x.cash! / usd < 0.5 ? "red" : x.cash! / usd < 0.9 ? "amber" : "green";
 
-function say(usd: number, x: ExitResult): string {
+function say(usd: number, x: ExitResult, red: boolean): string {
   if (x.status === "no-route") return "No buyer came up. The price is there, but nobody will pay it.";
   if (x.status === "too-big") return "That's more than a quarter of every coin that exists. Try a smaller amount.";
   if (x.status === "unavailable") return "We couldn't get a live quote for this one right now.";
   const lost = usd - x.cash!;
-  if (lost < usd * 0.02) return "That's close to the listed price. There's real money behind it.";
+  if (lost < usd * 0.02) return red ? "It would sell right now. That can change in seconds, so read the warning first." : "That's close to the listed price. There's real money behind it.";
   if (x.cash! < usd * 0.01) return "Almost all of it would be gone, just by selling.";
   return `You'd lose ${cash(lost)}, or ${Math.round((lost / usd) * 100)}%, just by selling.`;
 }
@@ -26,7 +26,7 @@ function say(usd: number, x: ExitResult): string {
 const amount = (n: number) => (n >= 1e9 ? `${(n / 1e9).toFixed(1)}B` : n >= 1e6 ? `${(n / 1e6).toFixed(1)}M` : n.toLocaleString("en-US", { maximumFractionDigits: n < 10 ? 4 : 0 }));
 
 /** Laid out like a swap box, because that's what people know. It only asks for a price: nothing is sold. */
-export function SellBox({ token }: { token: Asset }) {
+export function SellBox({ token, red = false }: { token: Asset; red?: boolean }) {
   const [text, setText] = useState("1,000");
   const [usd, setUsd] = useState(1000);
   const typed = Number(text.replace(/\D/g, ""));
@@ -59,7 +59,7 @@ export function SellBox({ token }: { token: Asset }) {
         <div className="sb-out" aria-live="polite">
           <span>You&apos;d really get</span>
           <div className="sb-row"><b className={`sb-money num tone ${paid ? "" : "wait"}`}>{paid ?? (error ? "n/a" : "$…")}</b>{x?.status === "ok" && <span className="sb-coin usdc">USDC</span>}</div>
-          <p>{x ? say(usd, x) : error || "Asking Solana's exchanges…"}</p>
+          <p>{x ? say(usd, x, red) : error || "Asking Solana's exchanges…"}</p>
         </div>
       </div>
       {token.address !== USDC && <Prove key={token.address + usd} address={token.address} usd={usd} />}

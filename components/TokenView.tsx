@@ -109,7 +109,7 @@ export function TokenView({ address }: { address: string }) {
         </div>
 
         <div className="tv-side">
-          <div className="tv-sell"><SellBox token={t} /></div>
+          <div className="tv-sell"><SellBox token={t} red={v.level === "red"} /></div>
           <div className="tv-ladder"><Ladder address={address} /></div>
           {v.reasons.length > 0 && (
             <section className="panel">
