@@ -2,7 +2,7 @@
 
 **Your token says $1,000. What would you really get?**
 
-Canary checks any Solana token and answers in one plain sentence, with a bird. A singing bird means the checks found nothing alarming. A shivering bird means be careful. A bird hanging upside down means don't touch.
+Canary checks any Solana token and answers in one plain sentence, with a bird. A singing bird means the checks found nothing alarming. A shivering bird means it's risky. A bird hanging upside down means don't touch.
 
 **[Open Canary](https://askcanary.vercel.app)** · **[Watch the demo](https://www.youtube.com/watch?v=HBGVzTlEsTM)** · no account, no wallet, nothing to install
 
@@ -25,7 +25,7 @@ Price sites show the price. Canary tries to sell.
 | **Check a token** | One sentence and one color, then the reasons: who can create more, who can lock yours, whether its owners look real, how much money is in the pool. |
 | **Sell test** | Type an amount and see the cash you'd get right now. "Prove it on Solana" runs that sale through Solana itself, in simulation. |
 | **Spot copies** | Search "USDC" and find the one original among ten look-alikes that claim to hold billions. |
-| **Check a wallet** | What every token in a wallet would really sell for, next to what the prices claim. |
+| **Check a wallet** | What a wallet's 20 most valuable tokens would really sell for, next to what the prices claim. |
 | **Explore** | New tokens minutes after birth, trending, top gainers and most traded, each one already checked. |
 | **Track record** | Our verdicts, recorded on Solana before anyone knew how they'd turn out, misses included. |
 
@@ -69,7 +69,7 @@ CoinGecko is the product's eyes. Every verdict is built from its data, and nothi
 | `/onchain/search/pools`, `/search`, `/coins/{id}` | Search. The last two tell the original from its copies |
 | `/simple/price` | The SOL price |
 
-The key stays on the server. Browsers only talk to Canary's own routes, which limit and cache every request. All of it is in [lib/coingecko.ts](lib/coingecko.ts).
+The key stays on the server. Browsers only talk to Canary's own routes. Those cache every answer and cap what one visitor, and one server instance, can spend. All of it is in [lib/coingecko.ts](lib/coingecko.ts) and [lib/api.ts](lib/api.ts).
 
 ## How Solana is used
 
@@ -87,13 +87,19 @@ Compare it with the memo in [this transaction](https://solscan.io/tx/5aNqpyWy3MN
 
 ## How the verdict works
 
-One serious problem is enough for a red bird, and so are two medium ones. Established assets such as USDC keep issuer controls by design, so those controls alone don't count against them. A missing value is never treated as good news. The full rules are in [lib/verdict.ts](lib/verdict.ts).
+One serious problem is enough for a red bird, and so are two medium ones. A missing value is never treated as good news. The full rules are in [lib/verdict.ts](lib/verdict.ts).
+
+Official tokens, the ones CoinGecko both lists and has verified, get two allowances. Issuer controls alone don't count against them, because USDC or a tokenized stock keeps them by design. And they aren't judged on one quiet pool: Canary counts the money across all their pools.
 
 | Bird | When |
 |---|---|
 | 🔴 Hanging | Known honeypot · under $1,000 in the pool · developer holds half or more · top 10 wallets hold over 90% · 30 top wallets hold the exact same amount · $100 sells for under $50, or nobody will buy it · down 80% or more · the team can create more and the pool is nearly empty |
-| 🟢 Singing | Nobody can create more or lock yours · at least $25,000 in the pool · over 6 hours old · top 10 wallets under 50% · developer under 10% · verified by CoinGecko, or listed there with a trust score of 60 or more |
+| 🟢 Singing | Nobody can create more or lock yours · at least $25,000 in the pool · trading for over a day · top 10 wallets under 45% · developer under 10% · a live sale that pays at least $80 for $100 · verified by CoinGecko with a trust score of 40 or more, or listed there with 60 or more |
 | 🟡 Shivering | Everything in between, and anything too new to know |
+
+A list would need one live quote per row, so lists run the sell test only on tokens about to be called green. A token's own page always runs it, which is why a shivering bird in a list can hang upside down on its page.
+
+The rules are versioned, now at version 5, and every recorded batch says which version judged it.
 
 ## Does it work?
 
@@ -118,6 +124,8 @@ They came from a family of tokens whose top wallets hold the exact same amount, 
 
 ![A token with $2.8 million in its pool and a red verdict, because its owners look fake](docs/fake-crowd.png)
 
+That picture is from 05:44 UTC on 11 December. The token still had $2.8 million in its pool, and the new rule had turned it red fifteen minutes earlier. At 05:45 the pool was emptied: the price went from $1.91 to $0.0005 in five minutes.
+
 Canary now checks for that. On 11 December we took 156 busy tokens. Our old rules called 25 of them clean, and 14 of those had a fake crowd ([data](public/proof-fake-crowds.json)). All 14 are red now, and only tokens CoinGecko has verified or lists can be green.
 
 One run proves little, so Canary keeps recording new batches on Solana and checking them 1, 6 and 24 hours later. Results, misses included, are on the [track record](https://askcanary.vercel.app/proof) page.
@@ -126,7 +134,9 @@ One run proves little, so Canary keeps recording new batches on Solana and check
 
 - A quote can change in seconds, and no check catches every trap. A singing bird isn't advice to buy.
 - Sale quotes come from Jupiter. A token traded somewhere Jupiter doesn't look shows "no buyer".
-- The request limit is held in memory, so it stops one visitor from draining the quota, not a coordinated attack.
+- The request limits are held in memory, per server instance. They stop one visitor or one burst from draining the API quota, not a coordinated attack. A public launch would need a shared counter.
+- The live site runs on the Analyst plan CoinGecko granted for the hackathon, through 31 December 2026. After that it needs a paid key.
+- A wallet check prices the first 300 tokens it finds, tests the 20 most valuable, and leaves out SOL itself.
 
 ## Code
 
