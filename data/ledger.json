@@ -117,6 +117,39 @@
        "unknown": 0
       }
      ]
+    },
+    {
+     "hours": 6,
+     "after": 6,
+     "levels": [
+      {
+       "name": "green",
+       "total": 4,
+       "full": 3,
+       "part": 1,
+       "bad": 0,
+       "none": 0,
+       "unknown": 0
+      },
+      {
+       "name": "amber",
+       "total": 43,
+       "full": 30,
+       "part": 8,
+       "bad": 0,
+       "none": 5,
+       "unknown": 0
+      },
+      {
+       "name": "red",
+       "total": 55,
+       "full": 18,
+       "part": 7,
+       "bad": 10,
+       "none": 20,
+       "unknown": 0
+      }
+     ]
     }
    ]
   }
