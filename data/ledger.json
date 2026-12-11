@@ -1,5 +1,5 @@
 {
- "verdicts": 103,
+ "verdicts": 205,
  "snapshots": [
   {
    "id": "2026-12-10T1841",
@@ -71,6 +71,49 @@
        "part": 8,
        "bad": 19,
        "none": 10,
+       "unknown": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11T0648",
+   "at": "2026-12-11T06:48:09.069Z",
+   "rules": 4,
+   "tokens": 102,
+   "sha256": "6e89bced453f5cc1e4ae5c5dd1709ee55564247e4dc3d2f59a71f07b842fa603",
+   "signature": "nUgzGPYQX1WzB3WKn8hBGmfdX7Zvyv7Fqs2zpxdTQNk5u6YXa6wR6CVM2zDbGwa2PuhX9UUzdVSEHft95stCjJQ",
+   "checks": [
+    {
+     "hours": 1,
+     "after": 1,
+     "levels": [
+      {
+       "name": "green",
+       "total": 4,
+       "full": 3,
+       "part": 1,
+       "bad": 0,
+       "none": 0,
+       "unknown": 0
+      },
+      {
+       "name": "amber",
+       "total": 43,
+       "full": 34,
+       "part": 4,
+       "bad": 0,
+       "none": 5,
+       "unknown": 0
+      },
+      {
+       "name": "red",
+       "total": 55,
+       "full": 13,
+       "part": 13,
+       "bad": 9,
+       "none": 20,
        "unknown": 0
       }
      ]

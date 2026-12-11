@@ -1,0 +1,1027 @@
+{
+ "at": "2026-12-11T06:48:09.069Z",
+ "rules": 4,
+ "claim": "Verdicts use CoinGecko data only. Later we ask Jupiter what each token's $100 worth (at the price saved here) sells for. We expect singing birds (green) to still be sellable, and tokens that pay under half their listed price to be mostly fallen birds (red). Every token is reported, including misses.",
+ "tokens": [
+  {
+   "mint": "AjMaWn42EbrFcdY8W6EFLAgSdwqv9J259T3FtixYpump",
+   "name": "Justice For Inu",
+   "bird": "amber",
+   "reason": "there's only $1.3k in the pool, and it's only 4 minutes old.",
+   "price": 0.0000016469317641425005,
+   "decimals": 6,
+   "pool": 1306.1718,
+   "ageMin": 4
+  },
+  {
+   "mint": "E9JA63MPYaQ27YG6XpLwoQ9SHWkHm4VpoSLSGeMmpump",
+   "name": "HOLD",
+   "bird": "amber",
+   "reason": "there's only $2.5k in the pool, and it's only 4 minutes old.",
+   "price": 0.0000031099485986184255,
+   "decimals": 6,
+   "pool": 2466.4979,
+   "ageMin": 4
+  },
+  {
+   "mint": "5yCFZ26VtaRa3YdVjMNnVQLrQQs7NzmsioYxAY4ppump",
+   "name": "Gilla VR",
+   "bird": "amber",
+   "reason": "nobody can create more or lock yours, but there's only $4.9k in the pool.",
+   "price": 0.00002279653865603312,
+   "decimals": 6,
+   "pool": 4918.5016,
+   "ageMin": 28403
+  },
+  {
+   "mint": "AxG89WzNC8ZvuWqCsMV9o1ooGUtrNkBSrV1F2Gtnpump",
+   "name": "Simpson",
+   "bird": "red",
+   "reason": "the price is already down 100%, and there's only $5 in the pool.",
+   "price": 4.211615014703768e-9,
+   "decimals": 6,
+   "pool": 4.6931,
+   "ageMin": 5
+  },
+  {
+   "mint": "9FjvbfKdFPehaVhW533ZdjmpUcF8TTSmHCYT1hAwpump",
+   "name": "You guys are getting paid?",
+   "bird": "red",
+   "reason": "the price is already down 100%, and there's only $2 in the pool.",
+   "price": 1.0542827417548285e-9,
+   "decimals": 6,
+   "pool": 1.6042,
+   "ageMin": 5
+  },
+  {
+   "mint": "9EkepGRf6VPQGtnuA4gyW1JB88s4d9D7bs1CYvYbpump",
+   "name": "winter arc",
+   "bird": "amber",
+   "reason": "there's only $1.0k in the pool, and it's only 4 minutes old.",
+   "price": 0.0000013204115527081707,
+   "decimals": 6,
+   "pool": 1046.8008,
+   "ageMin": 5
+  },
+  {
+   "mint": "BkjF3DFg5XxYGRz7ZjwxPLnecwYS6E2ydwsKz2Xypump",
+   "name": "NetCat",
+   "bird": "amber",
+   "reason": "liquidity is thin ($5.3k), and it's only 4 minutes old.",
+   "price": 0.000006707104684219541,
+   "decimals": 6,
+   "pool": 5311.9455,
+   "ageMin": 5
+  },
+  {
+   "mint": "6WbZ7VL5tjSobSFRQdnwqW6Dn3N9F3z4MA9wdSDqpump",
+   "name": "Doomed Rocket",
+   "bird": "amber",
+   "reason": "there's only $4.4k in the pool, and it's only 4 minutes old.",
+   "price": 0.000005543963665836043,
+   "decimals": 6,
+   "pool": 4369.354,
+   "ageMin": 5
+  },
+  {
+   "mint": "5kmR5T8TSL6kjjL17vpBnbrfiR1hnFArYHYG6Hst4D82",
+   "name": "FIGHT",
+   "bird": "red",
+   "reason": "there's no money left in the pool, and it's only 4 minutes old.",
+   "price": 0.000012170287433062034,
+   "decimals": 6,
+   "pool": 0.00004212136073,
+   "ageMin": 5
+  },
+  {
+   "mint": "639m8A9b3Sm1bBo1Mm36jv4jTUWQJUfJ21PwhkCepump",
+   "name": "PrettyWhenYourMouthIsFull",
+   "bird": "red",
+   "reason": "the price is already down 94%, and there's only $120 in the pool.",
+   "price": 1.1846874004131236e-7,
+   "decimals": 6,
+   "pool": 119.5859,
+   "ageMin": 5
+  },
+  {
+   "mint": "P1eWZ59TLKG2ZtH9uCEJmEedwFg1DtBMHQ1VEkjpump",
+   "name": "Internet Meme Exchange",
+   "bird": "amber",
+   "reason": "there's only $1.3k in the pool, and it's only 5 minutes old.",
+   "price": 0.0000016735344518724345,
+   "decimals": 6,
+   "pool": 1327.3094,
+   "ageMin": 5
+  },
+  {
+   "mint": "Cp6eoBKrkqNWgRkfPPHqkGpyK8TMQ28gXVJxF6Uypump",
+   "name": "RatChad",
+   "bird": "red",
+   "reason": "the price is already down 86%, and there's only $128 in the pool.",
+   "price": 2.326959455865826e-7,
+   "decimals": 6,
+   "pool": 128.4407,
+   "ageMin": 5
+  },
+  {
+   "mint": "8YRcSPFYL2qe288jUPeh6Pydspxb3Hf5d8sSxNgTZdyq",
+   "name": "1 Share And A Dream",
+   "bird": "red",
+   "reason": "there's no money left in the pool, and the price is already down 97%.",
+   "price": 8.331965630143233e-7,
+   "decimals": 6,
+   "pool": 0.197,
+   "ageMin": 5
+  },
+  {
+   "mint": "49zMe9gRrA7C5dCKDnX1tey7pk9dy9aw8kGKbJnzpump",
+   "name": "LUXCOIN",
+   "bird": "red",
+   "reason": "the price is already down 100%, and there's only $5 in the pool.",
+   "price": 4.56205765962225e-9,
+   "decimals": 6,
+   "pool": 4.8807,
+   "ageMin": 5
+  },
+  {
+   "mint": "5qdUic6NtuQhwNoquDRTmBKyhcNHCfes8FmW8Eacpump",
+   "name": "HODL",
+   "bird": "amber",
+   "reason": "there's only $3.5k in the pool, and it's only 5 minutes old.",
+   "price": 0.0000048290506735815,
+   "decimals": 6,
+   "pool": 3521.7902,
+   "ageMin": 5
+  },
+  {
+   "mint": "xRZyut75Myv3XHwnszuFxUGi6fp4ErKzqzVEGebpump",
+   "name": "Goblin Race",
+   "bird": "red",
+   "reason": "the price is already down 100%, and there's only under $1 in the pool.",
+   "price": 3.658316399009241e-10,
+   "decimals": 6,
+   "pool": 0.4979,
+   "ageMin": 5
+  },
+  {
+   "mint": "BhCNAxTSe3oENoE1YtT5os1GX1rSs1Z9p4D8QD14pump",
+   "name": "Feral Specter",
+   "bird": "amber",
+   "reason": "there's only $2.1k in the pool, and it's only 5 minutes old.",
+   "price": 0.000002828182636240093,
+   "decimals": 6,
+   "pool": 2137.9153,
+   "ageMin": 5
+  },
+  {
+   "mint": "53rLCq796w3LrvfGZM4vaMHMYiSjrjPRsKYyGrLvpump",
+   "name": "NetCat",
+   "bird": "amber",
+   "reason": "nobody can create more or lock yours, but just 3 wallets made all 12 trades.",
+   "price": 0.0000024418981857993907,
+   "decimals": 6,
+   "pool": 1924.9823,
+   "ageMin": 5
+  },
+  {
+   "mint": "EanXo27YDprhBNqeEKvniqwtZAtnwuGg3EiwghYUfMuH",
+   "name": "townsquare",
+   "bird": "red",
+   "reason": "there's no money left in the pool, and the price is down 100% today.",
+   "price": 5.508028619241124e-9,
+   "decimals": 6,
+   "pool": 0.0752,
+   "ageMin": 1469
+  },
+  {
+   "mint": "Aqdp7kBfi9aUmB5Eiu5ZFtM7TVFMnaUjuYTet1hhKAtj",
+   "name": "GTA 7 VII",
+   "bird": "red",
+   "reason": "there's no money left in the pool, and the developer holds 92% of it.",
+   "price": 0.005956753346693416,
+   "decimals": 6,
+   "pool": 0.1157,
+   "ageMin": 1744
+  },
+  {
+   "mint": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+   "name": "CASH",
+   "bird": "amber",
+   "reason": "there's $2.7M in the pool, but the top 10 wallets hold 79%.",
+   "price": 0.9984046057983538,
+   "decimals": 6,
+   "pool": 2671359.6074,
+   "ageMin": 322960
+  },
+  {
+   "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+   "name": "TwoStrangers",
+   "bird": "green",
+   "reason": "nobody can create more or lock yours, there's $92k in the pool, and ownership is spread out.",
+   "price": 0.0013543937871264736,
+   "decimals": 6,
+   "pool": 91983.878,
+   "ageMin": 2557
+  },
+  {
+   "mint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+   "name": "Jito Staked SOL",
+   "bird": "amber",
+   "reason": "there's $2.8M in the pool, but the issuer can create more tokens.",
+   "price": 75.85858325253938,
+   "decimals": 9,
+   "pool": 2804548.5012,
+   "ageMin": 1806734
+  },
+  {
+   "mint": "Da6GuzS2qRiVWVtKbCgqmkJQJXqqTi2nYqhphVtyYZZa",
+   "name": "Quantum Pepe",
+   "bird": "red",
+   "reason": "there's no money left in the pool, and the top 10 wallets hold 100%.",
+   "price": 0.0006924179326404386,
+   "decimals": 6,
+   "pool": 0.0058,
+   "ageMin": 1458
+  },
+  {
+   "mint": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+   "name": "Coinbase Wrapped BTC",
+   "bird": "amber",
+   "reason": "there's $2.8M in the pool, but the top 10 wallets hold 55%.",
+   "price": 46814.6546590141,
+   "decimals": 8,
+   "pool": 2846886.7139,
+   "ageMin": 322967
+  },
+  {
+   "mint": "AURA7HMWMRn7qrDYGPaN5LcQgXcpVV16ohCEnAebpURe",
+   "name": "AURA PURE",
+   "bird": "amber",
+   "reason": "liquidity is thin ($21k).",
+   "price": 0.00009912289742307584,
+   "decimals": 6,
+   "pool": 20927.515,
+   "ageMin": 16476
+  },
+  {
+   "mint": "BELyUhf66QdZzWaEUnqnc4kZrC6VSjmR6qfbrfVEoEsE",
+   "name": "You only have to get rich once",
+   "bird": "red",
+   "reason": "there's no money left in the pool, and the top 10 wallets hold 100%.",
+   "price": 0.00015499341384279198,
+   "decimals": 6,
+   "pool": 0.0174,
+   "ageMin": 1448
+  },
+  {
+   "mint": "JuprjznTrTSp2UFa3ZBUFgwdAmtZCq4MQCwysN55USD",
+   "name": "Jupiter USD",
+   "bird": "amber",
+   "reason": "there's $3.9M in the pool, but the top 10 wallets hold 89%.",
+   "price": 0.9986305863744677,
+   "decimals": 6,
+   "pool": 3860854.3695,
+   "ageMin": 489042
+  },
+  {
+   "mint": "2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH",
+   "name": "Global Dollar",
+   "bird": "amber",
+   "reason": "there's $17.1M in the pool, but the top 10 wallets hold 68%.",
+   "price": 0.9986090688235517,
+   "decimals": 6,
+   "pool": 17082820.0903,
+   "ageMin": 930704
+  },
+  {
+   "mint": "9HBzgqAC2kfWRtpD31pj2UnePe6Q68kJHYocJjXQs6sT",
+   "name": "GTA6 Coin Solana",
+   "bird": "red",
+   "reason": "there's no money left in the pool, and the developer holds 91% of it.",
+   "price": 0.0000738697020882059,
+   "decimals": 6,
+   "pool": 0.0058,
+   "ageMin": 1484
+  },
+  {
+   "mint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
+   "name": "Anthropic - Backpack Securities",
+   "bird": "red",
+   "reason": "the team can create unlimited new tokens, and the team can lock your tokens.",
+   "price": 114.60049535507093,
+   "decimals": 6,
+   "pool": 3022729.2721,
+   "ageMin": 31046
+  },
+  {
+   "mint": "DsBV5RBf1DwG4aq38WrkSjcnUQWprwZHp1QvSc59nPFu",
+   "name": "Muse",
+   "bird": "red",
+   "reason": "there's no money left in the pool, and the developer holds 97% of it.",
+   "price": 0.00014498239237292445,
+   "decimals": 6,
+   "pool": 0.0289,
+   "ageMin": 1492
+  },
+  {
+   "mint": "A5RibsKRabNKXRNDi7GULusJ8TSDLRT3AjfZo2EhTwhZ",
+   "name": "UK FINANCIAL MOONSHOT TOKEN",
+   "bird": "red",
+   "reason": "there's no money left in the pool, and the developer holds 84% of it.",
+   "price": 0.00014838637372171796,
+   "decimals": 6,
+   "pool": 0.0463,
+   "ageMin": 1707
+  },
+  {
+   "mint": "4kjruqGHDsSqkMdFfCjV7Vb62HPFhtXyWc2t6JpQzDnz",
+   "name": "GTA VI",
+   "bird": "amber",
+   "reason": "nobody can create more or lock yours, but key safety data is missing.",
+   "price": 0.001358066234,
+   "decimals": 9,
+   "pool": null,
+   "ageMin": null
+  },
+  {
+   "mint": "A3Z5xH2VYWwC6ZFngMZjKEo2XSVnVCz59wB9cs3F95Ua",
+   "name": "Artificial Chimp",
+   "bird": "red",
+   "reason": "there's no money left in the pool, and the developer holds 97% of it.",
+   "price": 0.0000306700958997339,
+   "decimals": 6,
+   "pool": 0.0009116488446,
+   "ageMin": 1450
+  },
+  {
+   "mint": "EsJjnwdLFFfaPUxHUQVDedTZempA5dvhF6XUqKMFPcGM",
+   "name": "GUNGUN",
+   "bird": "red",
+   "reason": "there's no money left in the pool, and the developer holds 96% of it.",
+   "price": 0.00009625501532108847,
+   "decimals": 6,
+   "pool": 0.002114398085,
+   "ageMin": 1491
+  },
+  {
+   "mint": "13SCWKExrzTvM9Fnjqm3eDrycYpV3qAm2ozTBqe5t6uZ",
+   "name": "TwoStrangers",
+   "bird": "red",
+   "reason": "there's no money left in the pool, and the top 10 wallets hold 100%.",
+   "price": 0.000020944137261072627,
+   "decimals": 6,
+   "pool": 0.001240990432,
+   "ageMin": 1554
+  },
+  {
+   "mint": "5gg3WcEUiLcffyfdio7MM1MLfsEvPm8qxrgW3HL5pump",
+   "name": "Hold My Fork",
+   "bird": "red",
+   "reason": "the top 10 wallets hold 100%, and the price is down 96% today.",
+   "price": 0.000001175327810124185,
+   "decimals": 6,
+   "pool": 1164.5552,
+   "ageMin": 1496
+  },
+  {
+   "mint": "5nthG8Fk1qsx7r3LiEWryYpWZakfXPkZCaYyRH8789vN",
+   "name": "Optimus",
+   "bird": "red",
+   "reason": "there's no money left in the pool, and the developer holds 95% of it.",
+   "price": 0.00010543559941846962,
+   "decimals": 6,
+   "pool": 0.002105777086,
+   "ageMin": 1504
+  },
+  {
+   "mint": "KpgtQw66eXS9pZXBDEzHLfjzgpSB3dCnST9BeDmopiB",
+   "name": "团结就是力量",
+   "bird": "red",
+   "reason": "there's no money left in the pool, and the top 10 wallets hold 100%.",
+   "price": 0.00002428744510729405,
+   "decimals": 6,
+   "pool": 0.001208679354,
+   "ageMin": 1523
+  },
+  {
+   "mint": "4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump",
+   "name": "SHRINCS",
+   "bird": "red",
+   "reason": "the price is down 81% today, and liquidity is thin ($19k).",
+   "price": 0.00004783348962469432,
+   "decimals": 6,
+   "pool": 19256.1166,
+   "ageMin": 1785
+  },
+  {
+   "mint": "YS6S2CS2uQJF1LBDZoCJuP9JeSDTvNxBuMhEzorTui4",
+   "name": "Starknet",
+   "bird": "red",
+   "reason": "there's no money left in the pool, and CoinGecko hasn't verified it.",
+   "price": 0.0003379977079900156,
+   "decimals": 6,
+   "pool": 0.0116,
+   "ageMin": 1504
+  },
+  {
+   "mint": "EhkREeLvTkhSz1CvNBGjGPvf5fKX2Kfw8V5AzUePFeWz",
+   "name": "Tweet.app",
+   "bird": "red",
+   "reason": "there's no money left in the pool, and the price is down 99% today.",
+   "price": 8.11606695193805e-8,
+   "decimals": 6,
+   "pool": 0.0001198090446,
+   "ageMin": 1441
+  },
+  {
+   "mint": "3hynB9UCvNEgTv6sba83Jrk27Hhp8yo2YD57HFM1pump",
+   "name": "United Bitcoin Fund",
+   "bird": "red",
+   "reason": "its owners look fake: 30 top wallets hold the exact same amount, and the price is down 100% today.",
+   "price": 0.0000013226418944921958,
+   "decimals": 6,
+   "pool": 1333.6508,
+   "ageMin": 1551
+  },
+  {
+   "mint": "HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump",
+   "name": "CLAWDE",
+   "bird": "red",
+   "reason": "the top 10 wallets hold 100%, and the price is down 100% today.",
+   "price": 0.0000015014089271431365,
+   "decimals": 6,
+   "pool": 1682.9043,
+   "ageMin": 1999
+  },
+  {
+   "mint": "CQAQvPVQVYJ5sP2bQSCRemkMMi9JzFvuw19MiexEpump",
+   "name": "UNITED GOLD RESERVE",
+   "bird": "red",
+   "reason": "its owners look fake: 30 top wallets hold the exact same amount, and the price is down 100% today.",
+   "price": 0.0000020490063000555634,
+   "decimals": 6,
+   "pool": 1862.5642,
+   "ageMin": 3209
+  },
+  {
+   "mint": "8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump",
+   "name": "The Cupsey Files",
+   "bird": "red",
+   "reason": "the top 10 wallets hold 100%, and the price is down 100% today.",
+   "price": 0.0000012067597959449112,
+   "decimals": 6,
+   "pool": 1372.4599,
+   "ageMin": 2067
+  },
+  {
+   "mint": "6s3ErX77pwZ2CUvzBGdDJ3wbHxaigYqz3fJBBbeHpump",
+   "name": "USOV",
+   "bird": "red",
+   "reason": "the top 10 wallets hold 100%, and the price is down 100% today.",
+   "price": 0.0000013637475694253942,
+   "decimals": 6,
+   "pool": 1348.0891,
+   "ageMin": 2016
+  },
+  {
+   "mint": "qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump",
+   "name": "HOLD Act",
+   "bird": "red",
+   "reason": "the top 10 wallets hold 100%, and the price is down 100% today.",
+   "price": 0.0000013137846260664207,
+   "decimals": 6,
+   "pool": 1497.0323,
+   "ageMin": 1969
+  },
+  {
+   "mint": "24wZwCMRFeqrgt7CyBsALmFgx3LxXWKEKZwPkQjYpump",
+   "name": "Naughty List",
+   "bird": "red",
+   "reason": "the price is down 99% today, and there's only $1.3k in the pool.",
+   "price": 0.0000012950009378287527,
+   "decimals": 6,
+   "pool": 1348.9877,
+   "ageMin": 14835
+  },
+  {
+   "mint": "H32GSqXu6qJkEQhE29qqeYa72G8DKykZBuXFXTsWHtGz",
+   "name": "Apple ｜ Official Team",
+   "bird": "red",
+   "reason": "the top 10 wallets hold 100%, and the price is down 98% today.",
+   "price": 0.0000011743868822353348,
+   "decimals": 6,
+   "pool": 1214.1291,
+   "ageMin": 1621
+  },
+  {
+   "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+   "name": "Pump",
+   "bird": "amber",
+   "reason": "nobody can create more or lock yours, but the top 10 wallets hold 60%.",
+   "price": 0.0023474197034576,
+   "decimals": 6,
+   "pool": 17508499.6562,
+   "ageMin": 322968
+  },
+  {
+   "mint": "CecmAEoQr9X2i9kktmEmzW1APyKVPtRmyQRaSZ5apump",
+   "name": "Hearing Rumors",
+   "bird": "red",
+   "reason": "the top 10 wallets hold 99%, and CoinGecko hasn't verified it.",
+   "price": 0.00004952863434656844,
+   "decimals": 6,
+   "pool": 41921.3101,
+   "ageMin": 1570
+  },
+  {
+   "mint": "8uVjw9q5F6WcxZ4jX99WXkjPskYfTRGuHjQYNd8ypump",
+   "name": "ASMLcompany",
+   "bird": "red",
+   "reason": "the top 10 wallets hold 100%, and the price is down 98% today.",
+   "price": 0.0000011890573038405752,
+   "decimals": 6,
+   "pool": 1199.2703,
+   "ageMin": 1494
+  },
+  {
+   "mint": "pAQkvqWRPAiDc2ipJYpmHitKkYQTkUKFERas52kpump",
+   "name": "UNITED GOLD RESERVE",
+   "bird": "red",
+   "reason": "its owners look fake: 30 top wallets hold the exact same amount, and the price is down 100% this hour.",
+   "price": 0.0000013514375265273022,
+   "decimals": 6,
+   "pool": 1370.5255,
+   "ageMin": 2462
+  },
+  {
+   "mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+   "name": "Wrapped BTC (Wormhole)",
+   "bird": "amber",
+   "reason": "there's $1.5M in the pool, but the top 10 wallets hold 62%.",
+   "price": 46824.91745494946,
+   "decimals": 8,
+   "pool": 1462006.3771,
+   "ageMin": 322968
+  },
+  {
+   "mint": "Ry6JNmyUZ4BehgEg64iGkVJjww4mmWuUXHFAdegpump",
+   "name": "UNITED GOLD RESERVE",
+   "bird": "red",
+   "reason": "the top 10 wallets hold 100%, and the price is down 100% today.",
+   "price": 0.0000012202835325970947,
+   "decimals": 6,
+   "pool": 1223.6568,
+   "ageMin": 3173
+  },
+  {
+   "mint": "9CyTbptgKwo5oEntoekbUQjWich1LrDAMp3PTbfpump",
+   "name": "Purr Mattress",
+   "bird": "red",
+   "reason": "the top 10 wallets hold 100%, and the price is down 99% today.",
+   "price": 0.0000013243339829728878,
+   "decimals": 6,
+   "pool": 1522.9031,
+   "ageMin": 1539
+  },
+  {
+   "mint": "jQ7iK2Ge9zcpdW3k9DpUmmfpNZCQRUiEYGhtpwCpump",
+   "name": "AU79",
+   "bird": "red",
+   "reason": "the top 10 wallets hold 100%, and the price is down 100% today.",
+   "price": 0.0000013466110765396819,
+   "decimals": 6,
+   "pool": 1400.4684,
+   "ageMin": 2147
+  },
+  {
+   "mint": "DE2NzoQFHybNmFpE5CTwtYcRfUeoYtGAEG9XtEi3pump",
+   "name": "American Oil Fund",
+   "bird": "red",
+   "reason": "the top 10 wallets hold 100%, and the price is down 100% today.",
+   "price": 0.00000122616789160548,
+   "decimals": 6,
+   "pool": 1237.771,
+   "ageMin": 2038
+  },
+  {
+   "mint": "WEwBpi7fLoByGDdkocz4G64pGBeX4PfNiBqz2Zwpump",
+   "name": "National Oil Asset Fund",
+   "bird": "red",
+   "reason": "the top 10 wallets hold 100%, and the price is down 100% today.",
+   "price": 0.0000010769106359964643,
+   "decimals": 6,
+   "pool": 1090.2998,
+   "ageMin": 2637
+  },
+  {
+   "mint": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
+   "name": "Jupiter Perps LP",
+   "bird": "amber",
+   "reason": "there's $987k in the pool, but the top 10 wallets hold 81%.",
+   "price": 3.2295569404990787,
+   "decimals": 6,
+   "pool": 986926.9802,
+   "ageMin": 322968
+  },
+  {
+   "mint": "Hx4ecnhGsxuA5AuUfprWG3rVCg8SRxD5oM5vLwLQpump",
+   "name": "Groktora",
+   "bird": "red",
+   "reason": "the top 10 wallets hold 100%, and the price is down 100% today.",
+   "price": 0.0000011332461142337,
+   "decimals": 6,
+   "pool": 1155.1676,
+   "ageMin": 1582
+  },
+  {
+   "mint": "bGSGYdk8AXktjLzSqAHCcvhSosaCc38XCz1CJ3epump",
+   "name": "SPCX48K",
+   "bird": "red",
+   "reason": "the top 10 wallets hold 100%, and the price is down 100% today.",
+   "price": 0.0000012967710885430497,
+   "decimals": 6,
+   "pool": 1306.0117,
+   "ageMin": 1473
+  },
+  {
+   "mint": "gFeRwNLcjHJ3wwiXcitnzeWjFp4dg1GPrZNkr3rpump",
+   "name": "UK FINANCIAL MOONSHOT TOKEN",
+   "bird": "red",
+   "reason": "the price is down 100% today, and there's only $1.1k in the pool.",
+   "price": 0.0000010823319303100748,
+   "decimals": 6,
+   "pool": 1093.0367,
+   "ageMin": 1720
+  },
+  {
+   "mint": "G3ggBWd6DoyvveR41qZpMpFBPECSHTraddtY6wxpump",
+   "name": "United States Oil Ventures",
+   "bird": "red",
+   "reason": "the top 10 wallets hold 100%, and the price is down 100% today.",
+   "price": 0.0000012182537145010965,
+   "decimals": 6,
+   "pool": 1221.6526,
+   "ageMin": 3166
+  },
+  {
+   "mint": "TgNPno6PUeXSrhraBRKa89F9U74pjcxGGVELiskpump",
+   "name": "UNITED GOLD RESERVE",
+   "bird": "red",
+   "reason": "the top 10 wallets hold 100%, and the price is down 100% today.",
+   "price": 0.0000015042736212201325,
+   "decimals": 6,
+   "pool": 1463.5482,
+   "ageMin": 2184
+  },
+  {
+   "mint": "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF",
+   "name": "OpenAI PreStocks",
+   "bird": "amber",
+   "reason": "there's $349k in the pool, but the top 10 wallets hold 61%.",
+   "price": 1431.2762476016833,
+   "decimals": 9,
+   "pool": 349302.3291,
+   "ageMin": 49790
+  },
+  {
+   "mint": "FBZjKfyDuWRBHqfq93w3WmCAvJGJCkPnueQ8Vtgppump",
+   "name": "USOV",
+   "bird": "red",
+   "reason": "its owners look fake: 30 top wallets hold the exact same amount, and the price is down 100% today.",
+   "price": 0.0000016085629748150709,
+   "decimals": 6,
+   "pool": 1627.6946,
+   "ageMin": 6234
+  },
+  {
+   "mint": "SKRbvo6Gf7GondiT3BbTfuRDPqLWei4j2Qy2NPGZhW3",
+   "name": "Seeker",
+   "bird": "amber",
+   "reason": "there's $466k in the pool, but the top 10 wallets hold 61%.",
+   "price": 0.008191825656977613,
+   "decimals": 6,
+   "pool": 465894.3007,
+   "ageMin": 467247
+  },
+  {
+   "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
+   "name": "Funny Money",
+   "bird": "green",
+   "reason": "nobody can create more or lock yours, there's $42k in the pool, and ownership is spread out.",
+   "price": 0.0004342168511578458,
+   "decimals": 6,
+   "pool": 42196.0065,
+   "ageMin": 13927
+  },
+  {
+   "mint": "9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump",
+   "name": "Universal Epic Income",
+   "bird": "amber",
+   "reason": "nobody can create more or lock yours, but liquidity is thin ($24k).",
+   "price": 0.0001196334629836725,
+   "decimals": 6,
+   "pool": 24406.3125,
+   "ageMin": 3415
+  },
+  {
+   "mint": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump",
+   "name": "Chadmas",
+   "bird": "amber",
+   "reason": "nobody can create more or lock yours, but its trust score is low.",
+   "price": 0.000298957493253283,
+   "decimals": 6,
+   "pool": 34982.4879,
+   "ageMin": 15853
+  },
+  {
+   "mint": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+   "name": "Quantum Pepe",
+   "bird": "amber",
+   "reason": "there's $55k in the pool, but the price is down 46% today.",
+   "price": 0.0002912827783423761,
+   "decimals": 6,
+   "pool": 55448.8229,
+   "ageMin": 1887
+  },
+  {
+   "mint": "6tydp7SbMdCXC2WbBHHBwhoP4x76YdwBwu4PypVdpump",
+   "name": "UNRUG",
+   "bird": "amber",
+   "reason": "nobody can create more or lock yours, but the top 10 wallets hold 72%.",
+   "price": 0.000052862893185102604,
+   "decimals": 6,
+   "pool": 13660.4008,
+   "ageMin": 6634
+  },
+  {
+   "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+   "name": "Tesla xStock",
+   "bird": "amber",
+   "reason": "there's $1.9M in the pool, but the top 10 wallets hold 67%.",
+   "price": 344.56364074029534,
+   "decimals": 8,
+   "pool": 1887047.9888,
+   "ageMin": 436025
+  },
+  {
+   "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+   "name": "SpaceX - Backpack Securities",
+   "bird": "amber",
+   "reason": "there's $2.7M in the pool, but the issuer can create more tokens.",
+   "price": 136.17155277591456,
+   "decimals": 6,
+   "pool": 2728578.5891,
+   "ageMin": 261531
+  },
+  {
+   "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
+   "name": "Justice For Poppy",
+   "bird": "green",
+   "reason": "nobody can create more or lock yours, there's $51k in the pool, and ownership is spread out.",
+   "price": 0.0004006678588994237,
+   "decimals": 6,
+   "pool": 50964.2392,
+   "ageMin": 5242
+  },
+  {
+   "mint": "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
+   "name": "STRK",
+   "bird": "amber",
+   "reason": "there's $192k in the pool, but the top 10 wallets hold 58%.",
+   "price": 0.042764080386672364,
+   "decimals": 9,
+   "pool": 191885.0984,
+   "ageMin": 474566
+  },
+  {
+   "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+   "name": "NVIDIA xStock",
+   "bird": "amber",
+   "reason": "there's $2.3M in the pool, but the top 10 wallets hold 65%.",
+   "price": 124.80210247289692,
+   "decimals": 8,
+   "pool": 2291174.7356,
+   "ageMin": 322967
+  },
+  {
+   "mint": "RBLXDGRD64AtRamHMFVcjqne3Ar7NLWtFtYNtsrf1cE",
+   "name": "Roblox - Backpack Securities",
+   "bird": "amber",
+   "reason": "there's $86k in the pool, but the top 10 wallets hold 68%.",
+   "price": 67.82123655017257,
+   "decimals": 6,
+   "pool": 86252.1955,
+   "ageMin": 133241
+  },
+  {
+   "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+   "name": "STONK",
+   "bird": "green",
+   "reason": "nobody can create more or lock yours, there's $930k in the pool, and ownership is spread out.",
+   "price": 0.05217654561717892,
+   "decimals": 9,
+   "pool": 929625.2721,
+   "ageMin": 184490
+  },
+  {
+   "mint": "2aTfXgjbNCpmt39gpS7jvtjhu5oTjUDS8kZEbhkF1ox2",
+   "name": "TwoStrangers",
+   "bird": "amber",
+   "reason": "there's $39k in the pool, but its trust score is low.",
+   "price": 0.00040879489024703443,
+   "decimals": 6,
+   "pool": 39331.1086,
+   "ageMin": 1783
+  },
+  {
+   "mint": "Xsf9mBktVB9BSU5kf4nHxPq5hCBJ2j2ui3ecFGxPRGc",
+   "name": "Gamestop xStock",
+   "bird": "amber",
+   "reason": "there's $232k in the pool, but the top 10 wallets hold 97%.",
+   "price": 21.774259130583836,
+   "decimals": 8,
+   "pool": 232046.5176,
+   "ageMin": 178215
+  },
+  {
+   "mint": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
+   "name": "Take-Two Interactive Software - Backpack Securities",
+   "bird": "amber",
+   "reason": "there's $230k in the pool, but the issuer can create more tokens.",
+   "price": 223.40341281961358,
+   "decimals": 6,
+   "pool": 229862.3065,
+   "ageMin": 134937
+  },
+  {
+   "mint": "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ",
+   "name": "Nasdaq xStock",
+   "bird": "amber",
+   "reason": "there's $2.3M in the pool, but the top 10 wallets hold 76%.",
+   "price": 627.7580334198535,
+   "decimals": 8,
+   "pool": 2284139.3365,
+   "ageMin": 322964
+  },
+  {
+   "mint": "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g",
+   "name": "HYPE",
+   "bird": "amber",
+   "reason": "there's $1.9M in the pool, but the issuer can create more tokens.",
+   "price": 58.938191899027025,
+   "decimals": 9,
+   "pool": 1916894.8535,
+   "ageMin": 603655
+  },
+  {
+   "mint": "AMC1qwR9KhiyrQBRPrxnfo4JfMeMZqEBvt5tgTytNNoc",
+   "name": "AMC Entertainment - Backpack Securities",
+   "bird": "amber",
+   "reason": "there's $36k in the pool, but the issuer can create more tokens.",
+   "price": 3.717699481412897,
+   "decimals": 6,
+   "pool": 35773.5333,
+   "ageMin": 140691
+  },
+  {
+   "mint": "D8rYGZiiBEtNuzGNRDTP2mToAvKPUZV7BFUhpDgxpump",
+   "name": "Dead Fresh Carlton",
+   "bird": "amber",
+   "reason": "nobody can create more or lock yours, but the price is down 55% today.",
+   "price": 0.000026309323951339507,
+   "decimals": 6,
+   "pool": 10387.4568,
+   "ageMin": 1777
+  },
+  {
+   "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+   "name": "OFFICIAL TRUMP",
+   "bird": "amber",
+   "reason": "nobody can create more or lock yours, but the top 10 wallets hold 88%.",
+   "price": 0.7283741450780913,
+   "decimals": 6,
+   "pool": 3229374.8627,
+   "ageMin": 996474
+  },
+  {
+   "mint": "4qsoLNAv7EwPSuGMaMqU76wyVT5Be4h7Sg2AMdF7pump",
+   "name": "ABR",
+   "bird": "amber",
+   "reason": "nobody can create more or lock yours, but the price is down 50% today.",
+   "price": 0.003376837695542856,
+   "decimals": 6,
+   "pool": 116533.5452,
+   "ageMin": 14657
+  },
+  {
+   "mint": "H48h6c9er45UCrRhTwwjFCgXjTTVVYnZCXqQf5TYpump",
+   "name": "UNITED GOLD RESERVE",
+   "bird": "red",
+   "reason": "its owners look fake: 30 top wallets hold the exact same amount, and CoinGecko hasn't verified it.",
+   "price": 0.2635467209723376,
+   "decimals": 6,
+   "pool": 1036696.3362,
+   "ageMin": 3408
+  },
+  {
+   "mint": "2BrESBScrGgefRfCbSJMRTgmYELerkpC2Mmi988Vpump",
+   "name": "UBF",
+   "bird": "red",
+   "reason": "its owners look fake: 30 top wallets hold the exact same amount, and the price is down 100% today.",
+   "price": 0.000002295186908692474,
+   "decimals": 6,
+   "pool": 95776552.9584,
+   "ageMin": 1504
+  },
+  {
+   "mint": "HbFz9wBbcxzToVUbGzyNFQ4Wyc3ge6hebSHTewQxpump",
+   "name": "GORF",
+   "bird": "red",
+   "reason": "the developer holds 100% of it, and the top 10 wallets hold 100%.",
+   "price": 0.09336244097030591,
+   "decimals": 6,
+   "pool": 616224.1926,
+   "ageMin": 1751
+  },
+  {
+   "mint": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+   "name": "SpaceX xStock",
+   "bird": "amber",
+   "reason": "there's $1.8M in the pool, but the top 10 wallets hold 74%.",
+   "price": 136.5743565455374,
+   "decimals": 8,
+   "pool": 1774258.8776,
+   "ageMin": 261522
+  },
+  {
+   "mint": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
+   "name": "SP500 xStock",
+   "bird": "amber",
+   "reason": "there's $272k in the pool, but the top 10 wallets hold 64%.",
+   "price": 706.5910166794009,
+   "decimals": 8,
+   "pool": 271895.2893,
+   "ageMin": 257400
+  },
+  {
+   "mint": "D4BPL1zvhhJbxUdgi2qVUtjx4jeQWyUr2PAUjKc9rN5x",
+   "name": "TheMuskToken",
+   "bird": "amber",
+   "reason": "there's $105k in the pool, but CoinGecko hasn't verified it.",
+   "price": 1.5679513993987377,
+   "decimals": 6,
+   "pool": 105043.1087,
+   "ageMin": 322968
+  },
+  {
+   "mint": "XX8ht4EjoNfadGnTWBtMb4em7ShAWiAGEqnvudYpump",
+   "name": "USOV",
+   "bird": "red",
+   "reason": "its owners look fake: 30 top wallets hold the exact same amount, and CoinGecko hasn't verified it.",
+   "price": 0.9478296926035777,
+   "decimals": 6,
+   "pool": 1964944.5318,
+   "ageMin": 1950
+  },
+  {
+   "mint": "YMZtKPKNp7e8oWVPNCn66UCA6ozPjMuVBU97Mm9pump",
+   "name": "GOTF",
+   "bird": "red",
+   "reason": "its owners look fake: 30 top wallets hold the exact same amount, and CoinGecko hasn't verified it.",
+   "price": 0.39888087727896354,
+   "decimals": 6,
+   "pool": 1275438.4535,
+   "ageMin": 7400
+  },
+  {
+   "mint": "gF9dBuFerSNcD4F37EZnXqKouPxejU1pjMzM32Ppump",
+   "name": "National Oil Asset Fund",
+   "bird": "red",
+   "reason": "its owners look fake: 30 top wallets hold the exact same amount, and it's flagged as not safe for work.",
+   "price": 0.5539259068128292,
+   "decimals": 6,
+   "pool": 1502770.1798,
+   "ageMin": 5940
+  },
+  {
+   "mint": "YjxT5aZyL917M8e192KkT2G5KQVDw7eQRZYS54ypump",
+   "name": "Digital Oil Fund",
+   "bird": "red",
+   "reason": "its owners look fake: 30 top wallets hold the exact same amount, and CoinGecko hasn't verified it.",
+   "price": 0.020352539141101803,
+   "decimals": 6,
+   "pool": 287417.6551,
+   "ageMin": 2499
+  },
+  {
+   "mint": "gyba3G6nPiyysEXipzJUJwFZ2j7ZSRYBhMwkMnypump",
+   "name": "GOTF",
+   "bird": "red",
+   "reason": "its owners look fake: 30 top wallets hold the exact same amount, and CoinGecko hasn't verified it.",
+   "price": 0.136736377858305,
+   "decimals": 6,
+   "pool": 746129.6487,
+   "ageMin": 2704
+  }
+ ]
+}
