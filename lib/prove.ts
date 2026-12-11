@@ -19,11 +19,11 @@ async function tokenAccount(owner: string, mint: string, program: Address): Prom
   return key;
 }
 
-/** Recent traders who still hold the token, checked 50 wallets per request. */
-async function holders(mint: string): Promise<{ owner: string; amount: bigint }[]> {
+/** Recent traders who still hold the token, checked 50 wallets per request until one owns enough for the whole test. */
+async function holders(mint: string, wanted: bigint): Promise<{ owner: string; amount: bigint }[]> {
   const wallets = (await recentTraders(mint)).slice(0, 150);
   const out: { owner: string; amount: bigint }[] = [];
-  for (let at = 0; at < wallets.length && out.length < 4; at += 50) {
+  for (let at = 0; at < wallets.length && !out.some((h) => h.amount >= wanted); at += 50) {
     const keys = await Promise.all(wallets.slice(at, at + 50).flatMap((w) => PROGRAMS.map((p) => tokenAccount(w, mint, p))));
     const r = await rpc("getMultipleAccounts", [keys, { encoding: "jsonParsed" }]);
     for (const a of r.value) {
@@ -40,7 +40,7 @@ async function run(mint: string, usd: number): Promise<Proof> {
   if (!price || decimals === null) return { status: "no-wallet" };
   const wanted = BigInt(Math.floor((usd / price) * 10 ** decimals));
   let last: Proof = { status: "no-wallet" };
-  for (const c of await holders(mint)) {
+  for (const c of await holders(mint, wanted)) {
     const amount = c.amount < wanted ? c.amount : wanted;
     const built = await swapTransaction(mint, amount, c.owner).catch(() => null);
     if (!built || built === "no-route") { last = { status: built ?? "unavailable" }; continue; }
