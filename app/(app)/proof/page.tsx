@@ -59,8 +59,8 @@ export default function Page() {
             <div className="bar"><h3>{day(x.at)}</h3><a className="link" href={`https://solscan.io/tx/${x.signature}`} target="_blank" rel="noreferrer">See the stamp on Solana</a></div>
             <dl className="rows">
               {x.checks.map((c) => {
-                const [g, , r] = c.levels, low = c.levels.reduce((t, l) => t + l.bad, 0);
-                return <div key={c.hours}><dt>{c.after === 1 ? "One hour" : `${c.after} hours`} later</dt><dd>{g.full} of {g.total} singing birds still paid $90 or more. {r.bad} of the {low} that paid under half were hanging.</dd></div>;
+                const [g, s, r] = c.levels, low = g.bad + s.bad + r.bad, none = g.none + s.none + r.none;
+                return <div key={c.hours}><dt>{c.after === 1 ? "One hour" : `${c.after} hours`} later</dt><dd>{g.full} of {g.total} singing birds still paid $90 or more. {r.bad === low ? `All ${low}` : `${r.bad} of the ${low}`} that paid under half were hanging. {none > 0 && `${none} found no buyer: ${r.none} hanging, ${s.none} shivering and ${g.none} singing.`}</dd></div>;
               })}
               {(x.checks.at(-1)?.hours ?? 0) < 24 && <div><dt>Next check</dt><dd className="mute">{x.checks.length ? `${[6, 24].find((h) => h > x.checks.at(-1)!.hours)} hours` : "One hour"} after the stamp</dd></div>}
               <div><dt>Tokens judged</dt><dd className="num">{x.tokens}, with version {x.rules} of the rules</dd></div>
