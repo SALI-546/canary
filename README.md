@@ -8,7 +8,7 @@ Canary checks any Solana token and answers in one plain sentence, with a bird. A
 
 ![Canary's home page: a token listed at $1,000 that really sells for 8 cents](docs/home.png)
 
-Built for the CoinGecko API × Superteam Solana hackathon, Consumer Apps track.
+Built from scratch in December 2026 for the CoinGecko API × Superteam Solana hackathon, Consumer Apps track.
 
 ## The problem
 
@@ -115,6 +115,8 @@ On 10 December 2026 we asked what $100 of 127 tokens would really sell for and c
 Three of those 11 singing birds were worth almost nothing by the next morning, although they had passed every check: nobody could create more, the pool held up to $2 million, ownership was spread out, and the one we could still read had a trust score of 83.
 
 They came from a family of tokens whose top wallets hold the exact same amount, which is what one person with thousands of wallets looks like. CoinGecko's holder data gives it away: when wallets 21 to 40 hold exactly twice as much as wallets 11 to 20, all thirty hold the same.
+
+![A token with $2.8 million in its pool and a red verdict, because its owners look fake](docs/fake-crowd.png)
 
 Canary now checks for that. On 11 December we took 156 busy tokens. Our old rules called 25 of them clean, and 14 of those had a fake crowd ([data](public/proof-fake-crowds.json)). All 14 are red now, and only tokens CoinGecko has verified or lists can be green.
 
