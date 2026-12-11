@@ -49,7 +49,8 @@ test("USDC is never red", () => {
 test("implausible newborn liquidity is not good news", () => {
   const r = v({ ageMin: 2, liquidity: 12_200_000 });
   assert.equal(r.level, "amber");
-  assert.ok(!r.good.some((g) => g.includes("liquidity")));
+  assert.ok(!r.good.some((g) => g.includes("pool")));
+  assert.ok(r.unknown.some((u) => u.includes("not believable")));
 });
 test("a verified stablecoin with concentrated holders is not red", () => {
   assert.equal(v({ mint: "yes", freeze: "yes", top10: 99, holders: 60_000, liquidity: 9_900_000 }).level, "amber");
@@ -76,4 +77,51 @@ test("a token nobody vouches for is never green", () => {
 });
 test("being official doesn't excuse two serious problems", () => {
   assert.equal(v({ listed: true, liquidity: 12_000, dev: 45, changeH24: -70 }).level, "red");
+});
+test("a sale we couldn't price is never green", () => {
+  const r = v({ exit: null });
+  assert.equal(r.level, "amber");
+  assert.equal(r.sentence, "nobody can create more or lock yours, but we couldn't test a sale just now.");
+  assert.ok(r.unknown.some((u) => u.startsWith("Sell test")));
+  assert.equal(v({ exit: 0.97 }).level, "green");
+});
+test("an official token isn't condemned for one quiet pool", () => {
+  const big = { listed: true, top10: 77, holders: 400_000, liquidity: 900_000, buys: 6, sells: 6, traders: 2 } as const;
+  assert.equal(v(big).lead, "Know the catch");
+  assert.equal(v({ ...big, verified: false, listed: false, holders: 900 }).level, "red"); // same figures, nobody vouching
+});
+test("clean and its sentence agree about the top 10", () => {
+  assert.equal(v({ top10: 44.4 }).level, "green");
+  const r = v({ top10: 44.6 });
+  assert.equal(r.level, "amber");
+  assert.equal(r.sentence, "nobody can create more or lock yours, but the top 10 wallets hold 45%.");
+});
+test("a low trust score keeps even a verified token from green", () => assert.equal(v({ score: 29 }).level, "amber"));
+test("less than a day of trading is never green", () => {
+  assert.equal(v({ ageMin: 900 }).sentence, "nobody can create more or lock yours, but its main pool opened only 15 hours ago.");
+  assert.equal(v({ ageMin: 900, verified: false }).sentence, "nobody can create more or lock yours, but it's only 15 hours old.");
+});
+test("whatever keeps a token from green is explained", () => {
+  for (const o of [{ score: null }, { ageMin: null }, { changeH24: null }] as Partial<Signals>[]) {
+    const r = v({ exit: 1, ...o });
+    assert.equal(r.level, "amber");
+    assert.ok(r.unknown.length > v({ exit: 1 }).unknown.length, JSON.stringify(o));
+  }
+  const listed = v({ exit: 1, verified: false, listed: true, score: 52 });
+  assert.equal(listed.level, "amber");
+  assert.equal(listed.sentence, "nobody can create more or lock yours, but CoinGecko hasn't verified it.");
+});
+test("a level always matches the rounded figure it prints", () => {
+  assert.equal(v({ exit: 0.796 }).level, "green");
+  assert.equal(v({ exit: 0.4996 }).level, "amber");
+  assert.equal(v({ score: 39.6 }).level, "green");
+  assert.equal(v({ dev: 9.6 }).sentence, "nobody can create more or lock yours, but the developer still holds 10%.");
+});
+test("a sale far above the listed price is not a pass", () => {
+  const r = v({ exit: 3 });
+  assert.equal(r.level, "amber");
+  assert.ok(!r.good.some((g) => g.includes("listed price")));
+});
+test("money spread over several pools is described that way", () => {
+  assert.equal(v({ allPools: true, listed: true }).sentence, "nobody can create more or lock yours, there's $115k across its pools, and ownership is spread out.");
 });

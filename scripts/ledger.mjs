@@ -38,7 +38,7 @@ const cg = async (p) => (await json(CG + p, { "x-cg-pro-api-key": KEY })).body;
 // Fixed in advance: the busiest pools at least a day old in four sizes, plus tokens minutes old.
 const old = (min, max) => `/pools/megafilter?networks=solana&pool_created_hour_min=24&sort=h24_tx_count_desc` + (min ? `&reserve_in_usd_min=${min}` : "") + (max ? `&reserve_in_usd_max=${max}` : "");
 const PATHS = ["/networks/solana/new_pools?page=6", ...[[0, 1000], [1000, 10_000], [10_000, 100_000], [100_000, 0]].flatMap(([a, b]) => [old(a, b) + "&page=1", old(a, b) + "&page=2"])];
-const CLAIM = "Verdicts use CoinGecko data only. Later we ask Jupiter what each token's $100 worth (at the price saved here) sells for. We expect singing birds (green) to still be sellable, and tokens that pay under half their listed price to be mostly fallen birds (red). Every token is reported, including misses.";
+const CLAIM = "Verdicts use CoinGecko's data, plus a live Jupiter sale quote for any token about to be called green. Later we ask Jupiter again what each token's $100 worth (at the price saved here) sells for. We expect singing birds (green) to still be sellable, and tokens that pay under half their listed price to be mostly fallen birds (red). Every token is reported, including misses.";
 
 async function snapshot() {
   const mints = new Set();
