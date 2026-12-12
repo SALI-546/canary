@@ -1,5 +1,5 @@
 {
- "verdicts": 311,
+ "verdicts": 413,
  "snapshots": [
   {
    "id": "2026-12-10T1841",
@@ -183,6 +183,39 @@
        "unknown": 0
       }
      ]
+    },
+    {
+     "hours": 24,
+     "after": 32,
+     "levels": [
+      {
+       "name": "green",
+       "total": 4,
+       "full": 3,
+       "part": 0,
+       "bad": 1,
+       "none": 0,
+       "unknown": 0
+      },
+      {
+       "name": "amber",
+       "total": 43,
+       "full": 30,
+       "part": 6,
+       "bad": 2,
+       "none": 5,
+       "unknown": 0
+      },
+      {
+       "name": "red",
+       "total": 55,
+       "full": 13,
+       "part": 3,
+       "bad": 16,
+       "none": 23,
+       "unknown": 0
+      }
+     ]
     }
    ]
   },
@@ -193,6 +226,82 @@
    "tokens": 106,
    "sha256": "a11f46a96cb2b2763add0f1c357017bae7a99805e2de2f6d351f98e43a8de942",
    "signature": "U6vxyf1Yq2b6uej29LTqSRuVKDTEcUKMGfhDUoujtCttqqWQmGzt5eiz1g1j7hvBCFyAdVwLLFf36b6xdZWoFt1",
+   "checks": [
+    {
+     "hours": 1,
+     "after": 1,
+     "levels": [
+      {
+       "name": "green",
+       "total": 7,
+       "full": 4,
+       "part": 3,
+       "bad": 0,
+       "none": 0,
+       "unknown": 0
+      },
+      {
+       "name": "amber",
+       "total": 43,
+       "full": 32,
+       "part": 8,
+       "bad": 1,
+       "none": 2,
+       "unknown": 0
+      },
+      {
+       "name": "red",
+       "total": 56,
+       "full": 21,
+       "part": 3,
+       "bad": 5,
+       "none": 27,
+       "unknown": 0
+      }
+     ]
+    },
+    {
+     "hours": 6,
+     "after": 18,
+     "levels": [
+      {
+       "name": "green",
+       "total": 7,
+       "full": 5,
+       "part": 2,
+       "bad": 0,
+       "none": 0,
+       "unknown": 0
+      },
+      {
+       "name": "amber",
+       "total": 43,
+       "full": 31,
+       "part": 7,
+       "bad": 3,
+       "none": 2,
+       "unknown": 0
+      },
+      {
+       "name": "red",
+       "total": 56,
+       "full": 14,
+       "part": 2,
+       "bad": 11,
+       "none": 29,
+       "unknown": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2026-12-12T1433",
+   "at": "2026-12-12T14:33:51.312Z",
+   "rules": 5,
+   "tokens": 102,
+   "sha256": "71f97915b429a2276593b616514e964fdddd4f2bb145ab97194e5aed9d7163e5",
+   "signature": "2aAwXN3RK6FLmzftF6gjTkBCgyJeTJyxReEw96g7yxtmNFwy2ELz7K5sbwP2bRjtwqreXMPfbfZp6g1XWuUqam6q",
    "checks": []
   }
  ]
