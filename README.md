@@ -4,7 +4,7 @@
 
 Canary checks any Solana token and answers in one plain sentence, with a bird. A singing bird means the checks found nothing alarming. A shivering bird means it's risky. A bird hanging upside down means don't touch.
 
-**[Open Canary](https://askcanary.vercel.app)** · **[Watch the demo](https://www.youtube.com/watch?v=HBGVzTlEsTM)** · no account, no wallet, nothing to install
+**[Open Canary](https://askcanary.vercel.app)** · **[Watch the demo](https://www.youtube.com/watch?v=dS8v2Bh453g)** · no account, no wallet, nothing to install
 
 ![Canary's home page: a token listed at $1,000 that really sells for 8 cents](docs/home.png)
 
